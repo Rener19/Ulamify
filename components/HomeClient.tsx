@@ -29,11 +29,62 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ ingredients }),
       });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || "Something went wrong");
-      setAiResults(data.recipes);
-      // Scroll to results
-      document.getElementById("ai-results")?.scrollIntoView({ behavior: "smooth" });
+      
+      if (!res.ok) {
+        const data = await res.json().catch(() => ({}));
+        throw new Error(data.error || "Something went wrong");
+      }
+
+      const reader = res.body?.getReader();
+      if (!reader) throw new Error("Could not connect to stream");
+
+      const decoder = new TextDecoder();
+      let buffer = "";
+
+      // Initialize empty array so the results section appears immediately
+      setAiResults([]);
+      setTimeout(() => {
+        document.getElementById("ai-results")?.scrollIntoView({ behavior: "smooth" });
+      }, 100);
+
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+
+        buffer += decoder.decode(value, { stream: true });
+        
+        // The server now sends full AiRecipe objects perfectly formatted as JSONL (one per line)
+        const lines = buffer.split("\n");
+        buffer = lines.pop() || "";
+        
+        const newResults: AiRecipe[] = [];
+        for (const line of lines) {
+          const trimmed = line.trim();
+          if (trimmed.startsWith("{")) {
+            try {
+              const recipe: AiRecipe = JSON.parse(trimmed);
+              newResults.push(recipe);
+            } catch (e) {
+              // Ignore partial/malformed lines
+            }
+          }
+        }
+        
+        if (newResults.length > 0) {
+          setAiResults((prev) => {
+            // Merge newly arrived recipes with the ones we already have, avoiding duplicates by ID
+            const existing = prev || [];
+            const merged = [...existing];
+            for (const r of newResults) {
+              if (!merged.some(m => m.id === r.id)) {
+                merged.push(r);
+              }
+            }
+            return merged;
+          });
+        }
+      }
+
     } catch (err) {
       setAiError((err as Error).message);
     } finally {
