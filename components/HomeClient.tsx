@@ -1,11 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect, useRef, useMemo } from "react";
 import { RecipeCard } from "@/components/RecipeCard";
 import { IngredientInput } from "@/components/IngredientInput";
 import { RecipeDrawer } from "@/components/RecipeDrawer";
 import styles from "./HomeClient.module.css";
 import type { Recipe, AiRecipe } from "@/lib/types";
+import { seededShuffle } from "@/lib/utils";
 
 interface HomeClientProps {
   dailyRecipe: Recipe;
@@ -17,6 +18,43 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
   const [aiLoading, setAiLoading] = useState(false);
   const [aiError, setAiError] = useState<string | null>(null);
   const [selectedRecipe, setSelectedRecipe] = useState<Recipe | AiRecipe | null>(null);
+
+  // Browse section state
+  const [allRecipes, setAllRecipes] = useState<Recipe[] | null>(null);
+  const [searchQuery, setSearchQuery] = useState("");
+  const [page, setPage] = useState(0);
+  const [seed, setSeed] = useState(0);
+  const browseRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    // Generate a random seed on client mount for deterministic shuffling
+    setSeed(Math.floor(Math.random() * 1000000));
+    
+    // Fetch all recipes for fast client-side searching
+    fetch("/recipes.json")
+      .then((r) => r.json())
+      .then((data) => setAllRecipes(data))
+      .catch(console.error);
+  }, []);
+
+  const filteredRecipes = useMemo(() => {
+    if (!allRecipes) return initialRecipes;
+
+    if (searchQuery.trim()) {
+      const q = searchQuery.toLowerCase();
+      return allRecipes.filter((r) => 
+        r.name.toLowerCase().includes(q) || 
+        r.ingredientNames.some(i => i.toLowerCase().includes(q))
+      );
+    }
+
+    const shuffled = seededShuffle(allRecipes, seed);
+    return shuffled.filter(r => r.id !== dailyRecipe.id);
+  }, [allRecipes, initialRecipes, searchQuery, seed, dailyRecipe.id]);
+
+  const browseRecipes = useMemo(() => {
+    return filteredRecipes.slice(page * 16, (page + 1) * 16);
+  }, [filteredRecipes, page]);
 
   async function handleSearch(ingredients: string[]) {
     setAiLoading(true);
@@ -98,10 +136,9 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
       <section className={styles.hero} aria-labelledby="hero-heading">
         <div className={`container ${styles.heroInner}`}>
           <div className={styles.heroText}>
-            <p className={styles.heroEyebrow}>Ulam ng Araw 🍲</p>
             <h1 id="hero-heading" className={styles.heroTitle}>
-              Ano ang ulam<br />
-              <em>ngayon?</em>
+              Today's Ulam<br />
+              <em>Suggestion</em>
             </h1>
             <p className={styles.heroSubtitle}>
               Everyday Filipino recipe discovery — powered by AI.
@@ -189,12 +226,12 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
                         key={recipe.id}
                         className={styles.aiResultItem}
                         style={{ animationDelay: `${i * 60}ms` }}
-                        onClick={() => setSelectedRecipe(recipe)}
-                        role="button"
-                        tabIndex={0}
-                        onKeyDown={(e) => e.key === "Enter" && setSelectedRecipe(recipe)}
                       >
-                        <RecipeCard recipe={recipe} featured={i === 0} />
+                        <RecipeCard 
+                          recipe={recipe} 
+                          variant="default"
+                          onSelect={setSelectedRecipe} 
+                        />
                         {recipe.aiReason && (
                           <p className={styles.aiReason}>
                             <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -221,27 +258,84 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
       {/* Browse section */}
       <section className={`${styles.browseSection} section`} aria-labelledby="browse-heading">
         <div className="container">
-          <h2 id="browse-heading" className={styles.sectionTitle}>
-            Browse Recipes
-          </h2>
-          <p className={styles.sectionDesc}>
-            Explore {1988}+ authentic Filipino dishes from our collection.
-          </p>
-          <div className={styles.grid}>
-            {initialRecipes.map((recipe, i) => (
+          <div className={styles.browseHeader}>
+            <div className={styles.browseTitleArea}>
+              <h2 id="browse-heading" className={styles.sectionTitle}>
+                Browse Recipes
+              </h2>
+              <p className={styles.sectionDesc}>
+                Explore {allRecipes ? allRecipes.length : 1885}+ authentic Filipino dishes from our collection.
+              </p>
+            </div>
+            
+            {/* Search Bar */}
+            <div className={styles.browseSearch}>
+              <div className={styles.searchInputWrapper}>
+                <svg className={styles.searchIcon} width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <input
+                  type="search"
+                  placeholder="Search recipes..."
+                  value={searchQuery}
+                  onChange={(e) => {
+                    setSearchQuery(e.target.value);
+                    setPage(0);
+                  }}
+                  className={styles.searchInput}
+                  aria-label="Search recipes"
+                />
+              </div>
+            </div>
+          </div>
+
+          {browseRecipes.length === 0 && searchQuery.trim() && (
+            <div className={styles.noResults}>
+              <p>No recipes found matching "{searchQuery}"</p>
+            </div>
+          )}
+
+          <div ref={browseRef} className={styles.grid}>
+            {browseRecipes.map((recipe, i) => (
               <div
                 key={recipe.id}
                 className={styles.gridItem}
                 style={{ animationDelay: `${i * 40}ms` }}
-                onClick={() => setSelectedRecipe(recipe)}
-                role="button"
-                tabIndex={0}
-                onKeyDown={(e) => e.key === "Enter" && setSelectedRecipe(recipe)}
               >
-                <RecipeCard recipe={recipe} />
+                <RecipeCard 
+                  recipe={recipe} 
+                  variant="default"
+                  onSelect={setSelectedRecipe} 
+                />
               </div>
             ))}
           </div>
+
+          {/* Pagination Controls */}
+          {allRecipes && filteredRecipes.length > 16 && (
+            <div className={styles.pagination}>
+              <button 
+                className={`btn ${styles.pageBtn}`} 
+                disabled={page === 0}
+                onClick={() => setPage(p => Math.max(0, p - 1))}
+              >
+                ← Previous
+              </button>
+              <span className={styles.pageInfo}>Page {page + 1} of {Math.ceil(filteredRecipes.length / 16)}</span>
+              <button 
+                className={`btn btn-primary ${styles.pageBtn}`} 
+                disabled={page >= Math.floor((filteredRecipes.length - 1) / 16)}
+                onClick={() => {
+                  setPage(p => p + 1);
+                  const y = browseRef.current ? browseRef.current.getBoundingClientRect().top + window.scrollY - 80 : 0;
+                  window.scrollTo({ top: y, behavior: 'smooth' });
+                }}
+              >
+                Next Page →
+              </button>
+            </div>
+          )}
         </div>
       </section>
 

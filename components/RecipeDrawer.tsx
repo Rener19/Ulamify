@@ -14,12 +14,43 @@ export function RecipeDrawer({ recipe, onClose }: RecipeDrawerProps) {
 
   useEffect(() => {
     function handleKey(e: KeyboardEvent) {
-      if (e.key === "Escape") onClose();
+      if (e.key === "Escape") {
+        onClose();
+        return;
+      }
+      
+      if (e.key === "Tab" && drawerRef.current) {
+        // Find all focusable elements inside the drawer
+        const focusable = drawerRef.current.querySelectorAll<HTMLElement>(
+          'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
+        );
+        
+        if (focusable.length === 0) return;
+        
+        const firstElement = focusable[0];
+        const lastElement = focusable[focusable.length - 1];
+
+        if (e.shiftKey) {
+          // If Shift+Tab and on first element, wrap to last
+          if (document.activeElement === firstElement) {
+            e.preventDefault();
+            lastElement.focus();
+          }
+        } else {
+          // If Tab and on last element, wrap to first
+          if (document.activeElement === lastElement) {
+            e.preventDefault();
+            firstElement.focus();
+          }
+        }
+      }
     }
+
     if (recipe) {
       document.addEventListener("keydown", handleKey);
       document.body.style.overflow = "hidden";
-      drawerRef.current?.focus();
+      // Slight delay to ensure it renders before focusing
+      setTimeout(() => drawerRef.current?.focus(), 50);
     } else {
       document.body.style.overflow = "";
     }

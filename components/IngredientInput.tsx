@@ -20,6 +20,7 @@ export function IngredientInput({ onSearch, loading = false }: IngredientInputPr
   const [ingredients, setIngredients] = useState<string[]>([]);
   const [inputValue, setInputValue] = useState("");
   const [showSuggestions, setShowSuggestions] = useState(false);
+  const [activeIndex, setActiveIndex] = useState(-1);
   const inputRef = useRef<HTMLInputElement>(null);
 
   const filteredSuggestions = inputValue.length >= 1
@@ -44,9 +45,20 @@ export function IngredientInput({ onSearch, loading = false }: IngredientInputPr
   }
 
   function handleKeyDown(e: KeyboardEvent<HTMLInputElement>) {
-    if ((e.key === "Enter" || e.key === ",") && inputValue.trim()) {
+    if (e.key === "ArrowDown") {
       e.preventDefault();
-      addIngredient(inputValue);
+      if (!showSuggestions) setShowSuggestions(true);
+      setActiveIndex((prev) => (prev < filteredSuggestions.length - 1 ? prev + 1 : prev));
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      setActiveIndex((prev) => (prev > 0 ? prev - 1 : -1));
+    } else if ((e.key === "Enter" || e.key === ",") && inputValue.trim()) {
+      e.preventDefault();
+      if (activeIndex >= 0 && activeIndex < filteredSuggestions.length && showSuggestions) {
+        addIngredient(filteredSuggestions[activeIndex]);
+      } else {
+        addIngredient(inputValue);
+      }
     } else if (e.key === "Backspace" && !inputValue && ingredients.length > 0) {
       setIngredients((prev) => prev.slice(0, -1));
     }
@@ -83,43 +95,58 @@ export function IngredientInput({ onSearch, loading = false }: IngredientInputPr
           </span>
         ))}
 
-        <input
-          ref={inputRef}
-          id="ingredient-input"
-          type="text"
-          className={styles.input}
-          placeholder={ingredients.length === 0 ? "Type ingredients, e.g. pork, garlic…" : "Add more…"}
-          value={inputValue}
-          onChange={(e) => {
-            setInputValue(e.target.value);
-            setShowSuggestions(true);
-          }}
-          onFocus={() => setShowSuggestions(true)}
-          onBlur={() => setTimeout(() => setShowSuggestions(false), 150)}
-          onKeyDown={handleKeyDown}
-          autoComplete="off"
-          aria-label="Add ingredient"
+        <label htmlFor="ingredient-input" className="visually-hidden">
+          Add ingredients to search
+        </label>
+        
+        <div
+          role="combobox"
           aria-expanded={showSuggestions}
-          aria-autocomplete="list"
-        />
+          aria-haspopup="listbox"
+          aria-owns="ingredient-suggestions"
+          className={styles.inputWrapper}
+        >
+          <input
+            ref={inputRef}
+            id="ingredient-input"
+            type="text"
+            className={styles.input}
+            placeholder={ingredients.length === 0 ? "Type ingredients, e.g. pork, garlic…" : "Add more…"}
+            value={inputValue}
+            onChange={(e) => {
+              setInputValue(e.target.value);
+              setShowSuggestions(true);
+              setActiveIndex(-1);
+            }}
+            onFocus={() => setShowSuggestions(true)}
+            onBlur={() => setTimeout(() => setShowSuggestions(false), 150)}
+            onKeyDown={handleKeyDown}
+            autoComplete="off"
+            aria-autocomplete="list"
+            aria-controls="ingredient-suggestions"
+            aria-activedescendant={activeIndex >= 0 ? `suggestion-${activeIndex}` : undefined}
+          />
+        </div>
+        
+        {/* Suggestions dropdown */}
+        {showSuggestions && filteredSuggestions.length > 0 && (
+          <ul id="ingredient-suggestions" className={styles.suggestions} role="listbox" aria-label="Ingredient suggestions">
+            {filteredSuggestions.map((s, i) => (
+              <li
+                key={s}
+                id={`suggestion-${i}`}
+                role="option"
+                aria-selected={activeIndex === i}
+                className={`${styles.suggestion} ${activeIndex === i ? styles.suggestionActive : ""}`}
+                onMouseDown={() => addIngredient(s)}
+                onMouseEnter={() => setActiveIndex(i)}
+              >
+                {s}
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
-
-      {/* Suggestions dropdown */}
-      {showSuggestions && filteredSuggestions.length > 0 && (
-        <ul className={styles.suggestions} role="listbox" aria-label="Ingredient suggestions">
-          {filteredSuggestions.map((s) => (
-            <li
-              key={s}
-              role="option"
-              aria-selected={false}
-              className={styles.suggestion}
-              onMouseDown={() => addIngredient(s)}
-            >
-              {s}
-            </li>
-          ))}
-        </ul>
-      )}
 
       {/* Quick add popular chips */}
       {ingredients.length === 0 && !inputValue && (

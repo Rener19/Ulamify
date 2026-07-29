@@ -84,7 +84,7 @@ export async function POST(req: NextRequest) {
     }
 
     // Only send the absolute bare minimum to save tokens and speed up inference
-    const candidateSummary = candidates.slice(0, 15).map((r) => ({
+    const candidateSummary = candidates.slice(0, 20).map((r) => ({
       name: r.name,
       ingredients: r.ingredientNames,
     }));
@@ -96,10 +96,10 @@ export async function POST(req: NextRequest) {
 Candidates:
 ${JSON.stringify(candidateSummary)}
 
-Pick the TOP 5 best matching recipes from the candidates.
+Pick the TOP 8 best matching recipes from the candidates.
 For each, explain WHY it matches in 1 conversational Filipino-friendly sentence, and list missing ingredients.
 
-OUTPUT FORMAT CRITICAL: You must return exactly 5 lines of output. Each line must be a valid JSON object. Do NOT wrap in an array. Do NOT use markdown code blocks. Just 5 lines of raw JSON objects separated by newlines.
+OUTPUT FORMAT CRITICAL: You must return exactly 8 lines of output. Each line must be a valid JSON object. Do NOT wrap in an array. Do NOT use markdown code blocks. Just 8 lines of raw JSON objects separated by newlines.
 Example format:
 {"name": "Recipe Name 1", "reason": "...", "missingIngredients": ["a"]}
 {"name": "Recipe Name 2", "reason": "...", "missingIngredients": ["b"]}`;

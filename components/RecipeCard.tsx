@@ -8,10 +8,12 @@ import type { Recipe } from "@/lib/types";
 interface RecipeCardProps {
   recipe: Recipe;
   featured?: boolean;
+  variant?: "default" | "hero";
   onFavoriteChange?: (id: string, isFav: boolean) => void;
+  onSelect?: (recipe: Recipe) => void;
 }
 
-export function RecipeCard({ recipe, featured = false, onFavoriteChange }: RecipeCardProps) {
+export function RecipeCard({ recipe, featured = false, variant = "default", onFavoriteChange, onSelect }: RecipeCardProps) {
   const [fav, setFav] = useState(false);
   const [favAnimating, setFavAnimating] = useState(false);
 
@@ -36,15 +38,26 @@ export function RecipeCard({ recipe, featured = false, onFavoriteChange }: Recip
 
   return (
     <article
-      className={`${styles.card} ${featured ? styles.featured : ""}`}
+      className={`${styles.card} ${featured ? styles.featured : ""} ${variant === "hero" ? styles.heroCard : ""}`}
       aria-label={recipe.name}
+      itemScope
+      itemType="https://schema.org/Recipe"
     >
       {/* Color accent strip derived from recipe id for visual variety */}
       <div className={styles.accentStrip} aria-hidden="true" />
 
       <div className={styles.body}>
         <header className={styles.header}>
-          <h3 className={styles.title}>{recipe.name}</h3>
+          <h3 className={styles.title}>
+            <button
+              className={styles.cardAction}
+              onClick={() => onSelect?.(recipe)}
+              aria-expanded={false}
+              itemProp="name"
+            >
+              {recipe.name}
+            </button>
+          </h3>
           <button
             id={`fav-btn-${recipe.id}`}
             className={`${styles.favBtn} ${fav ? styles.favActive : ""} ${favAnimating ? styles.favPop : ""}`}
@@ -72,7 +85,7 @@ export function RecipeCard({ recipe, featured = false, onFavoriteChange }: Recip
         {previewIngredients.length > 0 && (
           <div className={styles.tags} aria-label="Key ingredients">
             {previewIngredients.map((ing) => (
-              <span key={ing} className="tag">
+              <span key={ing} className="tag" itemProp="recipeIngredient">
                 {ing}
               </span>
             ))}

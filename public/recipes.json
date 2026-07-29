@@ -19278,56 +19278,6 @@
     ]
   },
   {
-    "id": "pancit-canton-recipe",
-    "name": "Pancit Canton Recipe",
-    "prepTime": "10 minutes",
-    "cookTime": "40 minutes",
-    "totalTime": "50 minutes",
-    "servings": 6,
-    "ingredients": [
-      "1 lb flour sticks or pancit canton, about 500 grams",
-      "2 tbsp oyster sauce",
-      "1 tbsp garlic minced",
-      "1 tsp ground black pepper",
-      "4 cups chicken stock",
-      "1 tbsp salt",
-      "4 tbsp soy sauce",
-      "1/2 head cabbage chopped",
-      "2 cups carrots julienned",
-      "2 cups pork thinly sliced",
-      "1 cup sliced chorizo",
-      "8 pieces medium sized shrimps optional",
-      "1 cup parsley chopped finely",
-      "1 cup onion sliced",
-      "1 1/2 cups snow peas",
-      "2 tbsp cooking oil"
-    ],
-    "instructions": [
-      "In a pan, heat the oil then saut the garlic and onion",
-      "Add the pork and cook until the outer part turns light brown",
-      "Add the soy sauce and cook for 5 minutes",
-      "Put in the chorizo, oyster sauce, and chicken stock and simmer for 20 minutes",
-      "While simmering, blanch all the vegetables in a separate pot",
-      "Put in the parsley and shrimp on the pan where the pork, chorizo, and other ingredients are cooked",
-      "Add salt and pepper to taste then let cook for 2 minutes",
-      "Put in the Flour sticks and cook until the liquid has been absorbed by the noodles",
-      "Add all the blanched vegetables and mix with the rest of the ingredients",
-      "Serve hot. Share and enjoy!"
-    ],
-    "ingredientNames": [
-      "pancit canton",
-      "oyster sauce",
-      "chicken stock",
-      "cabbage",
-      "carrot",
-      "pork",
-      "chorizo",
-      "shrimp",
-      "parsley",
-      "snow pea"
-    ]
-  },
-  {
     "id": "sisig-recipe",
     "name": "Sisig Recipe",
     "prepTime": "15 minutes",
@@ -19668,41 +19618,6 @@
       "whole pepper corn",
       "tomato sauce",
       "garbanzo"
-    ]
-  },
-  {
-    "id": "chicken-tinola-recipe",
-    "name": "Chicken Tinola Recipe",
-    "prepTime": "10 minutes",
-    "cookTime": "1 hour",
-    "totalTime": "1 hour 10 minutes",
-    "servings": 6,
-    "ingredients": [
-      "1 whole chicken cut into serving pieces",
-      "36 ounces rice washing",
-      "1/2 green papaya cut into wedges",
-      "1 tbsp garlic minced",
-      "1 onion chopped",
-      "1 thumb  ginger cut into strips",
-      "2 tbsp fish sauce",
-      "1 1/2 cups hot pepper leaves"
-    ],
-    "instructions": [
-      "Saut the garlic, onion, and ginger",
-      "Put-in the chicken and cook until color turns light brown",
-      "Add the fish sauce and mix well",
-      "Pour-in the rice washing and put to a boil. Simmer for 45 minutes.",
-      "Add the green papaya wedges and simmer for 5 minutes",
-      "Add the hot pepper leaves",
-      "Add salt and pepper to taste",
-      "Serve hot. Share and enjoy!"
-    ],
-    "ingredientNames": [
-      "whole chicken",
-      "rice water",
-      "green papaya",
-      "thumb ginger",
-      "hot pepper leave"
     ]
   },
   {
@@ -20508,50 +20423,6 @@
       "red chily",
       "ginger",
       "lime juice"
-    ]
-  },
-  {
-    "id": "sinigang-sa-miso",
-    "name": "Sinigang Sa Miso",
-    "prepTime": "15 minutes",
-    "cookTime": "30 minutes",
-    "totalTime": "45 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 lbs bangus milkfish, cleaned and sliced",
-      "2 teaspoons salt",
-      "3 tablespoons cooking oil",
-      "1 yellow onion cut into wedges",
-      "2 tomatoes cut into wedges",
-      "2 tablespoons miso paste",
-      "2 quarts water",
-      "25 g tamarind soup base mix such as Maggi Magic Sinigang sa Sampaloc",
-      "4 pieces long green pepper",
-      "12 string beans cut into 2-inch pieces",
-      "10 okra",
-      "1 bunch fresh kangkong leaves water spinach",
-      "Fish sauce and ground black pepper to taste"
-    ],
-    "instructions": [
-      "Prepare the fish: Rub salt all over the bangus slices. Let it sit for 10 minutes. This helps remove excess moisture and enhances the flavor.",
-      "Fry the fish: Heat oil in a pot over medium heat. Fry each side of the fish for 1-2 minutes until lightly browned. Remove the fish from the pot and set aside.",
-      "Saut aromatics: Using the remaining oil in the pot, add onion, half of the tomatoes, and miso paste. Saut for 2 minutes to blend flavors and soften the vegetables.",
-      "Create the broth: Return the fried fish to the pot and pour in water. Bring to a boil.",
-      "Simmer: Cover and cook using low to medium heat for 10 minutes.",
-      "Add souring agent: Stir in the tamarind soup base mix. Cook for 2 minutes.",
-      "Cook vegetables: Add green peppers, string beans, and okra. Stir, cover, and cook for 5-7 minutes.",
-      "Season: Add fish sauce and ground black pepper to taste. Stir well to combine.",
-      "Finish with greens: Add the kangkong leaves to the pot. Cover and turn off the heat. Let it steep for 5 minutes to wilt the greens perfectly.",
-      "Serve: Transfer to a serving bowl and enjoy hot with steamed rice!"
-    ],
-    "ingredientNames": [
-      "bangus milkfish",
-      "tomato",
-      "miso paste",
-      "long green pepper",
-      "sitaw",
-      "okra",
-      "kangkong"
     ]
   },
   {
@@ -21488,42 +21359,6 @@
     ]
   },
   {
-    "id": "adobo-pork-chops",
-    "name": "Adobo Pork Chops",
-    "prepTime": "10 minutes",
-    "cookTime": "1 hours",
-    "totalTime": "1 hours 10 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 lbs pork chops",
-      "4 tablespoons dark soy sauce",
-      "5 cloves garlic crushed",
-      "3 tablespoons white or cane vinegar",
-      "2 teaspoons whole peppercorn",
-      "4-5 pieces dried bay leaves",
-      "1 cup water",
-      "Salt to taste if necessary",
-      "3 tablespoons cooking oil"
-    ],
-    "instructions": [
-      "Heat cooking oil in a wide and deep pan over medium-high heat.",
-      "Pan fry the pork chops, turning once, until each side turns light to medium brown (about 3-5 minutes per side depending on thickness).",
-      "Add the aromatics - garlic, peppercorns, and bay leaves. Continue cooking until the garlic turns light brown (2-3 minutes).",
-      "Pour in water and soy sauce. Bring the mixture to a boil.",
-      "Cover and simmer until the liquid reduces by half (approximately 40-50 minutes). Add more water if needed to maintain some sauce.",
-      "Add vinegar and allow the liquid to come to a boil. Stir and continue to cook uncovered for 10 minutes.",
-      "Taste and adjust seasoning if needed. The soy sauce typically provides enough saltiness, but you can add salt according to your preference.",
-      "Serve hot with steamed white rice."
-    ],
-    "ingredientNames": [
-      "pork",
-      "dark soy sauce",
-      "cane vinegar",
-      "whole peppercorn",
-      "dried bay leave"
-    ]
-  },
-  {
     "id": "chicken-adobo-ala-humba-recipe",
     "name": "Chicken Adobo ala Humba Recipe",
     "prepTime": "15 minutes",
@@ -22330,29 +22165,6 @@
       "salt asin",
       "black pepper paminta",
       "oil mantika"
-    ]
-  },
-  {
-    "id": "crispy-adobo-flakes-recipe",
-    "name": "Crispy Adobo Flakes Recipe",
-    "prepTime": "10 minutes",
-    "cookTime": "10 minutes",
-    "totalTime": "20 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1 lb cooked pork adobo with sauce",
-      "1/2 to 1 cup cooking oil"
-    ],
-    "instructions": [
-      "Shred the pork adobo slices along the grain using two forks or your fingers.",
-      "Mix the flaked pork thoroughly with its sauce to maximize flavor absorption. Let it sit for 10 minutes.",
-      "Heat a frying pan and pour in the cooking oil.",
-      "When the oil becomes hot, carefully add the shredded pork and fry over medium heat until the texture becomes crisp (about 5-7 minutes), stirring occasionally to ensure even crisping.",
-      "Turn off heat then transfer the fried pork to a plate lined with paper towels to absorb excess oil.",
-      "Once drained, transfer to a serving plate and serve hot with sinamak (spiced vinegar) and garlic fried rice."
-    ],
-    "ingredientNames": [
-      "cooked pork adobo"
     ]
   },
   {
@@ -23538,43 +23350,6 @@
       "bay leaf dahon ng laurel",
       "salt asin",
       "liver spread"
-    ]
-  },
-  {
-    "id": "corned-beef-sinigang",
-    "name": "Corned Beef Sinigang",
-    "prepTime": "15 minutes",
-    "cookTime": "25 minutes",
-    "totalTime": "40 minutes",
-    "servings": 4,
-    "ingredients": [
-      "5 cups water tubig",
-      "1 can 11.5 ounces chunky corned beef (de-latang corned beef)",
-      "1/2 package tamarind soup base mix about .70 ounce (sampaloc mix)",
-      "1 tablespoon fish sauce patis",
-      "Salt to taste asin",
-      "1 small onion peeled and quartered (sibuyas)",
-      "2 Roma tomatoes quartered (kamatis)",
-      "1 6- inch daikon radish peeled and cut into 1-inch thickness (labanos)",
-      "2 bunches bok choy ends trimmed (pechay)"
-    ],
-    "instructions": [
-      "Bring a large pot of water to a boil over medium heat with quartered onions and tomatoes. Once boiling, add the daikon radish slices and cook for 3 to 5 minutes until they become slightly tender but still have a bite.",
-      "Pour in the tamarind soup base mix and stir until it completely dissolves in the broth.",
-      "Add the trimmed bok choy and let it cook for just 1 minute until bright green.",
-      "Gently add the chunky corned beef, breaking it into large pieces with a wooden spoon, and cook for 2 to 3 minutes until heated through.",
-      "Season with fish sauce and salt to taste, being careful with the salt since corned beef is already salty.",
-      "Serve the soup piping hot in bowls with steamed rice on the side. For extra flavor, prepare a small dish of fish sauce with calamansi as a dipping sauce.",
-      "The entire cooking process takes about 25 minutes from start to finish, and you'll know it's ready when the vegetables are tender-crisp and the broth has a perfect balance of sour and savory flavors. Remember not to overcook the vegetables to maintain their texture and nutrients. Let the soup rest for 5 minutes before serving to allow the flavors to fully develop."
-    ],
-    "ingredientNames": [
-      "water tubig",
-      "chunky",
-      "tamarind soup base",
-      "fish sauce fish sauce",
-      "roma tomato",
-      "6 daikon radish",
-      "bok choy"
     ]
   },
   {
@@ -30132,46 +29907,6 @@
     ]
   },
   {
-    "id": "lechon-paksiw-recipe",
-    "name": "Lechon Paksiw Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "40 minutes",
-    "totalTime": "55 minutes",
-    "servings": 6,
-    "ingredients": [
-      "1 tablespoon oil",
-      "3/4 cup vinegar",
-      "2 cups water",
-      "1 large onion, peeled and sliced thinly",
-      "1 head garlic, peeled and minced",
-      "2 cups (homemade or store-bought) lechon sauce",
-      "3/4 cup brown sugar",
-      "1/2 cup liver spread",
-      "2 to 3 pounds (about 4 cups) leftover lechon or lechon kawali, chopped into an inch pieces",
-      "3 bay leaves",
-      "salt and pepper to taste"
-    ],
-    "instructions": [
-      "Heat oil in a pot.",
-      "Saute garlic and onion until limp",
-      "Add vinegar and water and bring to a boil, uncovered and without stirring, for about 3 to 5 minutes.",
-      "Add lechon sauce and sugar. Stir.",
-      "Add leftover lechon or lechon kawali and bay leaves.",
-      "Lower heat, cover and continue to cook for about 15 to 20 minutes or until meat is tender. Add more water in 1/2 cup increments as needed.",
-      "Add liver spread and stir until well distributed.",
-      "Season with salt to taste and generously with pepper.",
-      "Continue to cook for about 8 to 10 minutes or until sauce has thickened slightly."
-    ],
-    "ingredientNames": [
-      "lechon sauce",
-      "brown sugar",
-      "liver spread",
-      "leftover lechon",
-      "bay leave",
-      "salt and pepper"
-    ]
-  },
-  {
     "id": "tocino-recipe",
     "name": "Tocino Recipe",
     "prepTime": "3 days",
@@ -30205,109 +29940,6 @@
       "onion powder",
       "natural food coloring",
       "pineapple juice"
-    ]
-  },
-  {
-    "id": "dinuguan-recipe",
-    "name": "Dinuguan Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "45 minutes",
-    "totalTime": "1 hour",
-    "servings": 4,
-    "ingredients": [
-      "1 lb pork belly cut into cubes",
-      "1 cup vinegar",
-      "2 pcs long green pepper",
-      "1 1/2 tbsp brown sugar",
-      "1 medium sized onion chopped finely",
-      "1 tbsp garlic minced",
-      "1 tbsp cooking oil",
-      "1 cup water",
-      "10 oz pork blood"
-    ],
-    "instructions": [
-      "Saut the garlic and onion in a pre -heated oil",
-      "Add the pork and cook until its tender",
-      "Add water, vinegar and the pork blood. Simmer until thick or for 30 minutes.",
-      "Put the brown sugar in followed by the long green pepper and simmer for 2 minutes",
-      "Serve hot"
-    ],
-    "ingredientNames": [
-      "pork",
-      "long green pepper",
-      "brown sugar",
-      "pork blood"
-    ]
-  },
-  {
-    "id": "skinless-longganisa-recipe",
-    "name": "Skinless Longganisa Recipe",
-    "prepTime": "20 minutes",
-    "cookTime": "10 minutes",
-    "totalTime": "30 minutes",
-    "servings": 1,
-    "ingredients": [
-      "1/2 kl Ground Pork",
-      "1/2 cup Minced Garlic",
-      "1 tbsp Paprika",
-      "1 tbsp Ground Black Pepper",
-      "1 tspn Salt",
-      "1/4 cup Brown Sugar",
-      "1 tbsp Soy Sauce",
-      "2 tbsp Cornstarch",
-      "1/2 cup Water"
-    ],
-    "instructions": [
-      "In a mixing bowl, mix all the ingredients well together.",
-      "Refrigerate the mixture for 2 hours.",
-      "Remove from fridge. Place in the cling wrap and mold. Wrap like a candy and freeze for an hour.",
-      "Heat pan in medium heat and remove longganisa from the plastic wrapper.",
-      "Add 1/2 cup of water to the pan and cook the longganisa for 1 to 2 minutes.",
-      "Cover and simmer for 1 minute.",
-      "Add 1 tbsp cooking oil and fry for another minute.",
-      "Serve and enjoy."
-    ],
-    "ingredientNames": [
-      "kl pork",
-      "paprika",
-      "tspn salt",
-      "brown sugar",
-      "cornstarch"
-    ]
-  },
-  {
-    "id": "tortang-giniling-recipe",
-    "name": "Tortang Giniling Recipe",
-    "prepTime": "10",
-    "cookTime": "20",
-    "totalTime": "30 minutes",
-    "servings": 3,
-    "ingredients": [
-      "1 tbsp Cooking Oil",
-      "1 tsp Black Pepper",
-      "1 tsp ground salt",
-      "1 diced tomato",
-      "1 chopped red onion",
-      "4 cloves garlic",
-      "1 small potato  thinly diced",
-      "Scallions  chopped",
-      "1/4 kg ground pork",
-      "3 medium sized eggs"
-    ],
-    "instructions": [
-      "Beat the eggs in a bowl.",
-      "Heat pan in medium heat, add oil, saute garlic and onion. Add ground pork and cook for 5 mins.",
-      "Add tomato and cook for 1-2 minutes.",
-      "Add potato, pepper and salt. Mix and cook for another 5-7 mins or until potato is well cooked.",
-      "Pour beaten eggs and cook for 1-2 minutes. Flip and cook the other side.",
-      "Sprinkle scallions and pepper. Serve and enjoy!"
-    ],
-    "ingredientNames": [
-      "tomato",
-      "potato",
-      "green onion",
-      "pork",
-      "egg"
     ]
   },
   {
@@ -31035,47 +30667,6 @@
     ]
   },
   {
-    "id": "bicol-express-recipe",
-    "name": "Bicol Express Recipe",
-    "prepTime": "15 mins",
-    "cookTime": "50 mins",
-    "totalTime": "1 hour 5 mins",
-    "servings": 4,
-    "ingredients": [
-      "1/2 lb. pork belly, diced",
-      "2 cups thin coconut milk",
-      "2 tablespoon fresh alamang (shrimp paste)",
-      "10 pieces Thai chili pepper, stemmed and minced",
-      "6 pieces long chili (siling haba, siling panigang), sliced",
-      "3 cloves garlic, minced",
-      "1 medium-sized onion, minced",
-      "1 cup thick coconut cream",
-      "3 tablespoon minced ginger",
-      "salt and pepper to taste"
-    ],
-    "instructions": [
-      "Heat a pan and then pour-in the cooking oil.",
-      "Saut the garlic, onion, and ginger.",
-      "Add the pork and cook for 8 minutes or until the color becomes light brown.",
-      "Mix then coconut milk and alamang (shrimp paste).",
-      "Bring to a boil, lower heat and then simmer for 10 minutes.",
-      "Add chili peppers and cook until half the liquid has evaporated.",
-      "Add the long chili (siling haba/panigang).",
-      "Pour in thick coconut cream and continue cooking until oil comes out from the cream.",
-      "Add salt and ground black pepper to taste.",
-      "Serve hot."
-    ],
-    "ingredientNames": [
-      "pork",
-      "thin coconut milk",
-      "thai chili pepper",
-      "long chili",
-      "thick coconut cream",
-      "ginger",
-      "salt and pepper"
-    ]
-  },
-  {
     "id": "filipino-pork-barbecue-recipe",
     "name": "Filipino Pork Barbecue Recipe",
     "prepTime": "7 hours",
@@ -31159,59 +30750,6 @@
       "bay leave",
       "dark soy sauce",
       "brown sugar"
-    ]
-  },
-  {
-    "id": "pork-afritada-recipe",
-    "name": "Pork Afritada Recipe",
-    "prepTime": "30 mins",
-    "cookTime": "50 mins",
-    "totalTime": "1 hour 20 mins",
-    "servings": 4,
-    "ingredients": [
-      "500 grams pork belly",
-      "2 tablespoons cooking oil",
-      "150 grams garlicky sausages sliced into rings",
-      "1/3 cup finely chopped onion",
-      "1 teaspoon minced garlic",
-      "1 bay leaf",
-      "1 sprig oregano stripped",
-      "2 cups chopped tomatoes",
-      "patis (fish sauce) to taste",
-      "pepper",
-      "1 tablespoon soy sauce",
-      "2 potatoes peeled and cut into wedges",
-      "1 carrot peeled and cut into wedges",
-      "2 bell peppers diced",
-      "1/3 cup sweet peas"
-    ],
-    "instructions": [
-      "Cut the pork belly into two-inch pieces.",
-      "Heat the cooking oil in a pan.",
-      "Over high heat, brown the pork pieces in the hot oil.",
-      "Lower the heat to medium.",
-      "Add the sliced sausages, chopped onion, minced garlic, bay leaf, and oregano.",
-      "Season with fish sauce and pepper.",
-      "Cook, stirring often until the onion bits soften.",
-      "Pour in the chopped tomatoes and soy sauce. Stir.",
-      "Bring to the boil, lower the heat and simmer for 45 minutes or until the pork is tender.",
-      "If the sauce dries out before the pork is done, add bone broth, half a cup at a time.",
-      "Add the potato and carrot wedges along with the bell peppers. Stir.",
-      "Cover the pan and simmer for another 15 minutes.",
-      "Taste the sauce (the vegetables will soak up the saltiness) and adjust the seasonings.",
-      "Stir in the bell peppers and green peas. Simmer for another five minutes.",
-      "Serve."
-    ],
-    "ingredientNames": [
-      "pork",
-      "garlicky sausage",
-      "bay leaf",
-      "oregano",
-      "tomato",
-      "potato",
-      "carrot",
-      "bell pepper",
-      "sweet pea"
     ]
   },
   {
@@ -31366,47 +30904,6 @@
     ]
   },
   {
-    "id": "batangas-bulalo-recipe",
-    "name": "Batangas Bulalo Recipe",
-    "prepTime": "15 mins",
-    "cookTime": "4 hours",
-    "totalTime": "4 hours 15 mins",
-    "servings": 3,
-    "ingredients": [
-      "3 to 4 lbs. beef shank (with extra bones)",
-      "4 pieces medium red onions, sliced",
-      "1 tablespoon whole peppercorn",
-      "1 1/2 tablespoons rock salt or coarse sea salt",
-      "4 to 5 tablespoons fish sauce",
-      "8 to 10 cups water",
-      "1 small cabbage",
-      "3 bunches of baby bok choy",
-      "5 to 7 pieces chili peppers",
-      "4 tablespoons fish sauce",
-      "1 piece lemon or 3 pieces calamansi"
-    ],
-    "instructions": [
-      "In a large pot, bring water to boil, then add the marrow bones and beef shanks, cover it. Continue boiling until there is no blood coming out from the meat and bones. Then removed the meat and bones from the pot, cleaned it under cold water to remove the excess blood and scums.",
-      "Dump the water in the pot out and clean the pot.",
-      "This is to make sure the pot is clean and to guarantee the soup is nice and clear.",
-      "With the same pot return the cleaned meat and bones, then add water, onion, garlic, peppercorn and patis (fish sauce) then cover it.",
-      "Bring it to boil and make sure to scoop out the scums and oil that is floating over the soup. Reduce the heat from medium to low for about 4-5 hours, simmer until the meat on the shanks is tender but not falling off the bones.",
-      "Avoid stirring it helps to keep the marrow inside the bone.",
-      "When the meat is almost soft enough, add corn and simmer for few minutes.",
-      "Salt to taste, then add cabbage, bok choy, and remaining ingredients.",
-      "Serve while hot."
-    ],
-    "ingredientNames": [
-      "extra bone",
-      "whole peppercorn",
-      "coarse sea salt",
-      "cabbage",
-      "baby bok choy",
-      "chili pepper",
-      "calamansi"
-    ]
-  },
-  {
     "id": "beef-adobo-recipe-adobong-baka",
     "name": "Beef Adobo Recipe (Adobong Baka)",
     "prepTime": "15 mins",
@@ -31471,61 +30968,6 @@
     "ingredientNames": [
       "pork",
       "calamansi"
-    ]
-  },
-  {
-    "id": "pancit-malabon-recipe",
-    "name": "Pancit Malabon Recipe",
-    "prepTime": "20 minutes",
-    "cookTime": "40 minutes",
-    "totalTime": "1 hour",
-    "servings": 6,
-    "ingredients": [
-      "1 kilo thick rice noodles",
-      "6 tbsp achuete oil",
-      "6 cups shrimp stock",
-      "2 tbsp minced garlic",
-      "1 cup all-purpose flour",
-      "1 cup of water",
-      "2 tbsp fish sauce",
-      "salt and pepper to taste",
-      "2 cup napa cabbage, shredded",
-      "1/2 kilo pork belly",
-      "4 hard-boiled eggs, sliced",
-      "1 1/2 cup shrimps, head on",
-      "1/2 cup spring onions, chopped finely",
-      "46 pcs calamansi, sliced",
-      "4 tbsp fried garlic bits",
-      "1 cup smoked tinapa, flakes (optional)",
-      "1 cup chicharon, crushed (optional)"
-    ],
-    "instructions": [
-      "Cook rice noodles according to package instructions. If using traditional Pancit Malabon rice noodles, soak it overnight.",
-      "Combine noodles, sauce, cabbage, crushed chicharon, and tinapa flakes. Toss, then transfer to a plate.",
-      "Top it with shrimps, pork, egg slices, spring onions, and fried garlic. Serve with sliced calamansi.",
-      "Dissolve 1 cup of flour in 1 cup of water. Set aside.",
-      "To cook the shrimp stock coarsely chop reserved shrimp heads. In a pot over medium heat, combine shrimp heads and 6 cups water (including the reserved liquid from boiling the shrimp). Bring to a boil, skimming any foam that rises to top. Lower heat and simmer for about 10 minutes to extract flavor. Using a fine mesh strainer, strain liquid and discard shrimp solids.",
-      "Heat achuete oil in a pan. Saute garlic.",
-      "Add shrimp stock. Bring to boil. Pour in water with dissolved flour. Add salt and pepper to taste. Add fish sauce. Set aside.",
-      "In a small pot over medium heat, bring about 2 cups water to a boil. Add cabbage and cook for about 30 to 35 seconds or until tender yet crisp. With a slotted spoon, remove from pot and submerge into a bowl of iced water. Drain well and set aside.",
-      "In a pan over medium heat, add pork belly and cook, stirring occasionally, until lightly browned and crisp. Remove from pan and drain on paper towels.",
-      "In a pot over medium heat, bring 1 cup of water to a boil. Add shrimp (with heads removed) and cook for about 1 to 2 minutes or until color changes. With a slotted spoon, remove shrimp from pot and set aside. Peel when it cools down. Reserve liquid.",
-      "In a pan over medium heat, add 1 tablespoon oil. Add tinapa flakes and cook, stirring regularly, for about 1 to 2 minutes or until lightly browned and heated through. Remove from pan and set aside."
-    ],
-    "ingredientNames": [
-      "thick rice noodle",
-      "shrimp stock",
-      "all purpose flour",
-      "salt and pepper",
-      "napa cabbage",
-      "pork",
-      "hard boiled egg",
-      "shrimp",
-      "green onion",
-      "calamansi",
-      "fried garlic bit",
-      "smoked tinapa",
-      "chicharon"
     ]
   },
   {
@@ -32038,43 +31480,6 @@
     ]
   },
   {
-    "id": "ginataang-langka-recipe",
-    "name": "Ginataang Langka Recipe",
-    "prepTime": "5 mins",
-    "cookTime": "15 mins",
-    "totalTime": "20 mins",
-    "servings": 4,
-    "ingredients": [
-      "1/2 kg. Unripened Jackfruit",
-      "2 cups Coconut Milk",
-      "1 cup Coconut Cream",
-      "5 cloves Garlic, minced",
-      "1 medium Onion, diced",
-      "1 tablespoon Shrimp Paste",
-      "4 cloves Garlic, minced",
-      "1 medium Onion, chopped",
-      "23 Long Chili Peppers",
-      "Salt and Pepper",
-      "Cooking Oil"
-    ],
-    "instructions": [
-      "In a Pan, saute the garlic and onion.",
-      "Mix in the shrimp paste and jackfruit and cook for 1-2 minutes.",
-      "Add the coconut milk and bring to a boil then turn the heat down to simmer until the vegetable is slightly tender, about 10  15 minutes.",
-      "Stir in the coconut cream to thicken the sauce, together with the long chili peppers.",
-      "Season with salt (as needed) and ground pepper to taste.",
-      "Adjust the ingredients according to taste.",
-      "Best Served with Rice"
-    ],
-    "ingredientNames": [
-      "jackfruit",
-      "coconut milk",
-      "coconut cream",
-      "long chili pepper",
-      "salt and pepper"
-    ]
-  },
-  {
     "id": "adobong-kangkong-recipe",
     "name": "Adobong Kangkong Recipe",
     "prepTime": "10 mins",
@@ -32561,51 +31966,6 @@
     ]
   },
   {
-    "id": "lechon-manok-recipe",
-    "name": "Lechon Manok Recipe",
-    "prepTime": "2 hours",
-    "cookTime": "1 hour 20 mins",
-    "totalTime": "3 hours 20 mins",
-    "servings": 5,
-    "ingredients": [
-      "1 Whole Chicken (dressed/cleaned)",
-      "1 8 oz Sprite",
-      "3 tbsp of white or brown sugar",
-      "35 cloves of garlic, minced",
-      "3 tbsp of garlic powder",
-      "1 medium-sized Onion, sliced",
-      "3 Tbsp. of Lemon or Calamansi juice",
-      "1 thumb size Ginger",
-      "1 or 2 stalks of Lemon Grass (Tanglad)",
-      "Ground Black Pepper",
-      "3 bay leaves",
-      "1 stick of Butter",
-      "Salt to taste",
-      "3 Tbsp. Soy Sauce"
-    ],
-    "instructions": [
-      "Marinate the whole chicken in Sprite, soy sauce, calamansi juice, garlic, minced ginger, onions, pepper and sugar for an hour or more or Overnight",
-      "Preheat the oven to 325F. 250C if using turbo oven",
-      "Stuffed the Chicken cavity with the following tanglad (lemongrass) tied together, garlic powder, bay leaves and Peppers.",
-      "Put the marinade mix inside the chicken.",
-      "Rub the chickens skin with butter, salt, pepper, and garlic powder",
-      "Roast the chicken for 1 hour and 30 minutes or until the chicken is golden brown.",
-      "While roasting brush the chickens skin, with butter.",
-      "Best Served with Sawsawan (Sauce / Mang Tomas)"
-    ],
-    "ingredientNames": [
-      "whole chicken",
-      "sprite",
-      "brown sugar",
-      "garlic powder",
-      "calamansi juice",
-      "thumb size ginger",
-      "stalks lemon grass",
-      "bay leave",
-      "butter"
-    ]
-  },
-  {
     "id": "chicken-kaldereta-recipe-kalderetang-manok",
     "name": "Chicken Kaldereta Recipe (Kalderetang Manok)",
     "prepTime": "15 mins",
@@ -32689,52 +32049,6 @@
       "bread crumb",
       "olive oil",
       "sweet relish"
-    ]
-  },
-  {
-    "id": "chicken-afritada-recipe",
-    "name": "Chicken Afritada Recipe",
-    "prepTime": "35 mins",
-    "cookTime": "45 mins",
-    "totalTime": "1 hour 20 mins",
-    "servings": 5,
-    "ingredients": [
-      "1 1/2 lbs Chicken (Bite Size)",
-      "1 large potato, chunks",
-      "1 large carrot, chunks",
-      "1 medium red bell pepper, chunks",
-      "1 medium onion, chunks",
-      "1/4 cup green peas",
-      "4 cloves garlic, minced",
-      "1/2 can 8 oz tomato sauce",
-      "1 1/4 cup water",
-      "1 tbsp fish sauce",
-      "Salt",
-      "Cooking oil"
-    ],
-    "instructions": [
-      "Heat cooking oil in a pan.",
-      "Saute potatoes, carrots and bell pepper and set aside",
-      "Using the same pan, saute garlic and onion",
-      "Add the Chicken",
-      "Simmer for 10-15 minutes or until tender. (requires occasional stirring).",
-      "Add the fish sauce and cook for 3 minutes.",
-      "Add water when it starts to dry up.",
-      "Bring to a boil.",
-      "Add the tomato sauce and let it simmer.",
-      "Add all the vegetables and simmer for another 5 minutes.",
-      "Adjust according to taste",
-      "Remove from heat and transfer to a serving bowl.",
-      "Serve."
-    ],
-    "ingredientNames": [
-      "chicken",
-      "potato",
-      "carrot",
-      "bell pepper",
-      "chunk",
-      "green pea",
-      "tomato sauce"
     ]
   },
   {
@@ -33420,40 +32734,6 @@
     ]
   },
   {
-    "id": "bistek-tagalog-filipino-beef-steak",
-    "name": "Bistek Tagalog (Filipino Beef Steak)",
-    "prepTime": "15 minutes",
-    "cookTime": "1 hour",
-    "totalTime": "1 hour 45 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 pounds top round or sirloin, sliced thinly",
-      "2 lemons, juiced (about 1/4 cup juice)",
-      "1/4 cup soy sauce",
-      "1 onion, peeled and sliced thinly",
-      "1 head garlic, peeled and minced",
-      "1/4 teaspoon pepper",
-      "3 tablespoons canola oil",
-      "1 cup water",
-      "salt to taste",
-      "1 onion, peeled and sliced into rings"
-    ],
-    "instructions": [
-      "In a bowl, combine beef, lemon juice, soy sauce, sliced onions, garlic,and pepper. Massage marinade into the meat and marinate for about 30 minutes.",
-      "Remove meat, onions, and garlic from marinade, squeezing and reserving excess liquid.",
-      "In a pan over high heat, heat oil. Add beef and cook for about 3 to 5 minutes per side or until lightly browned. Spoon out and reserve released meat juices during frying. Remove meat.",
-      "In the pan, add onions and garlic, and cook, stirring regularly, until softened. Return browned beef to pan.",
-      "Add reserved marinade and meat juices. Add water and bring to a boil.",
-      "Cover, lower heat, and simmer for about 40 to 50 minutes or until meat is fork-tender and liquid is reduced. Season with salt to taste.",
-      "Turn off heat. Garnish with onion rings, if desired, and cover to allow onions to cook slightly in the steam. Serve hot."
-    ],
-    "ingredientNames": [
-      "sirloin",
-      "lemon",
-      "canola oil"
-    ]
-  },
-  {
     "id": "shrimp-with-oyster-sauce",
     "name": "Shrimp with Oyster Sauce",
     "prepTime": "10 minutes",
@@ -34135,50 +33415,6 @@
     ]
   },
   {
-    "id": "crispy-pata",
-    "name": "Crispy Pata",
-    "prepTime": "10 minutes",
-    "cookTime": "2 hours 20 minutes",
-    "totalTime": "10 hours 30 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1 whole pork leg",
-      "1 cup vinegar",
-      "1 can (12 ounces) 7-up or Sprite",
-      "1 head garlic, peeled and minced",
-      "1 tablespoon peppercorns",
-      "3 bay leaves",
-      "salt",
-      "5 cups oil",
-      "1 cup vinegar",
-      "1/4 soy sauce",
-      "2 shallots, peeled and chopped",
-      "3 cloves garlic, peeled and minced",
-      "2 Thai chili peppers, peeled and minced",
-      "salt and pepper to taste"
-    ],
-    "instructions": [
-      "With a knife, scrape any stray hairs on pork leg and trim off nails.",
-      "In a large pot over medium heat, combine pork leg, vinegar, 7-up, enough water to cover, garlic, peppercorns, bay leaves, and ? cup salt. Bring to a boil, skimming scum that may accumulate on top.",
-      "Lower heat, cover, and then simmer for about 1-1/2 to 2 hours or until meat is tender but not falling apart. If the meat is drying before it is fully cooked, add more water in 1 cup increments.",
-      "Drain pork leg, discarding liquid and aromatics. Place on a rack and allow to cool to touch.",
-      "Sprinkle with about 2 tablespoons salt and massage all over. Place in a container with a lid and freeze overnight.",
-      "In a large, tall pot over medium heat, heat about 4 to 5 cups of oil (enough to cover the pork leg during deep-frying) to 350 F.",
-      "Gently add pork leg and deep-fry, turning as needed, until golden.",
-      "Remove pork from the pat and drain on a wire rack set over a baking sheet. Let rest for about 3 to 5 minutes before chopping. Serve hot with dipping sauce.",
-      "In a small bowl, combine vinegar, soy sauce, shallots, garlic, chili peppers, and salt and pepper to taste. Stir well."
-    ],
-    "ingredientNames": [
-      "whole pork leg",
-      "sprite",
-      "peppercorn",
-      "bay leave",
-      "shallot",
-      "thai chili pepper",
-      "salt and pepper"
-    ]
-  },
-  {
     "id": "adobong-sitaw-with-pork",
     "name": "Adobong Sitaw with Pork",
     "prepTime": "15 minutes",
@@ -34549,50 +33785,6 @@
     ]
   },
   {
-    "id": "chicken-binakol",
-    "name": "Chicken Binakol",
-    "prepTime": "15 minutes",
-    "cookTime": "45 minutes",
-    "totalTime": "1 hour",
-    "servings": 4,
-    "ingredients": [
-      "2 stalks lemongrass",
-      "1 tablespoon canola oil",
-      "1 onion, peeled and sliced thinly",
-      "3 cloves garlic, peeled and minced",
-      "1 thumb-size ginger, peeled and julienned",
-      "1 (about 3 to 4 pounds) whole native chicken, cut into serving parts",
-      "1 tablespoon fish sauce",
-      "4 cups coconut juice",
-      "1 cup young coconut meat (buko)",
-      "1 green papaya, peeled and cut into cubes",
-      "1 bunch spinach, stemmed and leaves separated"
-    ],
-    "instructions": [
-      "Cut the stem and leaf ends of the lemongrass. Peel a few layers to get to the white part. Cut into 2-inch lengths and pound until with the back of a knife to release flavor. Set aside.",
-      "In a pot over medium heat, heat oil. Add onions, garlic, and ginger. Cook until softened.",
-      "Add chicken and cook until color changes and juices run clear.",
-      "Add fish sauce and cook for about 1 minute.",
-      "Add coconut juice and bring to a boil, skimming any scum that may float on top.",
-      "Add lemongrass.",
-      "Lower heat, cover and continue to cook for about 20 to 25 minutes or until chicken is cooked through.",
-      "Add papaya and cook for about 3 to 5 minutes or until tender.",
-      "Add coconut meat and cook until heated through.",
-      "Season with salt and pepper to taste.",
-      "Add spinach leaves, pushing down into the broth. Turn off heat and cover pot. Serve hot."
-    ],
-    "ingredientNames": [
-      "lemongrass",
-      "canola oil",
-      "thumb size ginger",
-      "whole native chicken",
-      "coconut juice",
-      "young coconut meat",
-      "green papaya",
-      "spinach"
-    ]
-  },
-  {
     "id": "totsong-bangus",
     "name": "Totsong Bangus",
     "prepTime": "15 minutes",
@@ -34762,44 +33954,6 @@
       "calabasa",
       "long bean",
       "coconut cream",
-      "salt and pepper"
-    ]
-  },
-  {
-    "id": "tinolang-manok-sa-upo",
-    "name": "Tinolang Manok sa Upo",
-    "prepTime": "10 minutes",
-    "cookTime": "25 minutes",
-    "totalTime": "35 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1 tablespoon canola oil",
-      "1 onion, peeled and sliced thinly",
-      "3 cloves garlic, peeled and minced",
-      "2 thumb-sized ginger, peeled and julienned",
-      "2 pounds bone-in chicken, cut into 3-inch pieces",
-      "2 tablespoons fish sauce",
-      "4 cups water",
-      "1 large upo, peeled and cut into 2-inch wedges (about 2 cups)",
-      "1 bunch fresh spinach leaves, stems trimmed",
-      "salt and pepper to taste"
-    ],
-    "instructions": [
-      "In a pot over medium heat, heat oil. Add onions, garlic, and ginger and cook until softened.",
-      "Add chicken and cook, stirring occasionally, for about 2 to 4 minutes or until color changes and juices run clear.",
-      "Add fish sauce and cook, stirring occasionally, for about 1 to 2 minutes.",
-      "Add water and bring to a boil, skimming scum that floats on top.",
-      "Lower heat, cover, and simmer for about 15 to 20 minutes or until chicken is cooked through.",
-      "Add upo and cook for about 2 to 4 minutes or until tender yet crisp.",
-      "Add spinach and push down into the broth. Turn off heat and cover until leaves are just wilted.",
-      "Season with salt and pepper to taste. serve hot."
-    ],
-    "ingredientNames": [
-      "canola oil",
-      "ginger",
-      "in chicken",
-      "2 wedge",
-      "spinach leave",
       "salt and pepper"
     ]
   },
@@ -35620,46 +34774,6 @@
     ]
   },
   {
-    "id": "ginisang-pusit",
-    "name": "Ginisang Pusit",
-    "prepTime": "10 minutes",
-    "cookTime": "20 minutes",
-    "totalTime": "30 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 pounds squid",
-      "1/2 cup vinegar",
-      "4 cloves garlic, peeled and minced",
-      "1/2 teaspoon peppercorns, cracked",
-      "1 bay leaf",
-      "2 tablespoons canola oil",
-      "1 onion, peeled and thinly sliced",
-      "2 large Roma tomatoes, chopped",
-      "1 tablespoon fish sauce",
-      "salt and pepper to taste"
-    ],
-    "instructions": [
-      "Hold the tail tube portion of the squid and with fingers and pull the cuttlebone (the thin, clear cartilage inside the tube) from inside the body, leaving the ink sack intact. Rinse squid thoroughly and drain well.",
-      "In a pot over medium heat, combine squid, vinegar, 2 cloves of the garlic, peppercorns, and bay leaf. Bring to a boil for about 3 to 5 minutes or just until squid changes color.",
-      "Remove from heat and drain, reserving about 1 cup of the liquid.",
-      "In a pan over medium heat, heat 1 tablespoon of the oil. Add onions and the remaining 2 cloves garlic and cook until softened.",
-      "Add tomatoes and cook, mashing with the back of a spoon, until softened.",
-      "Add fish sauce and cook for about 1 to 2 minutes.",
-      "Add squid and cook, stirring regularly, for about 1 minute.",
-      "Add reserved liquid and continue to cook until squid is cooked through and sauce is reduced.",
-      "Add the remaining tablespoon of oil and toss.",
-      "Season with salt and pepper to taste. Serve hot."
-    ],
-    "ingredientNames": [
-      "squid",
-      "peppercorn",
-      "bay leaf",
-      "canola oil",
-      "roma tomato",
-      "salt and pepper"
-    ]
-  },
-  {
     "id": "adobong-talaba",
     "name": "Adobong Talaba",
     "prepTime": "10 minutes",
@@ -35810,58 +34924,6 @@
     ]
   },
   {
-    "id": "chicken-pochero",
-    "name": "Chicken Pochero",
-    "prepTime": "15 minutes",
-    "cookTime": "40 minutes",
-    "totalTime": "55 minutes",
-    "servings": 6,
-    "ingredients": [
-      "1/4 cup canola oil",
-      "3 saba bananas, peeled and halved",
-      "2 medium potatoes, peeled and quartered",
-      "1 onion, peeled and thinly sliced",
-      "2 cloves garlic, peeled and minced",
-      "3 pounds chicken, cut into serving parts",
-      "1 tablespoon fish sauce",
-      "1 cup tomato sauce",
-      "3 cups water",
-      "2 chorizo de bilbao, cut into 1-inch thick pieces",
-      "1 cup garbanzo beans",
-      "12 pieces green beans, ends trimmed",
-      "1/2 napa cabbage, end trimmed and leaves halved",
-      "1 bunch pechay, ends trimmed and leaves separated",
-      "salt and pepper to taste"
-    ],
-    "instructions": [
-      "In a pot over medium heat, heat oil. Add bananas and fry until lightly browned. Remove from pan and drain on paper towels.",
-      "Add potatoes and fry until lightly browned. Remove from pan and drain on paper towels.",
-      "Remove excess oil except for about 2 tablespoons. Add onions and garlic and cook until softened.",
-      "Add chicken and cook, stirring occasionally, until lightly browned and juices run clear.",
-      "Add fish sauce and cook for another 1 to 2 minutes.",
-      "Add tomato sauce and water and bring to a boil, skimming any scum that accumulates on top.",
-      "Lower heat, cover, and cook for about 15 to 20 minutes or until chicken is cooked.",
-      "Add potatoes and cook until tender.",
-      "Add chorizo de bilbao, garbanzo beans, and bananas. Cook until heated through.",
-      "Add green beans and napa cabbage and cook for another 2 to 3 minutes.",
-      "Add pechay and cook for about 1 minute or until vegetables are tender yet crisp. Serve hot.",
-      "Season with salt and pepper to taste."
-    ],
-    "ingredientNames": [
-      "canola oil",
-      "saba banana",
-      "potato",
-      "chicken",
-      "tomato sauce",
-      "chorizo",
-      "garbanzo bean",
-      "sitaw",
-      "napa cabbage",
-      "pechay",
-      "salt and pepper"
-    ]
-  },
-  {
     "id": "pork-bistek",
     "name": "Pork Bistek",
     "prepTime": "15 minutes",
@@ -35930,50 +34992,6 @@
       "finger chili pepper",
       "tendril",
       "salt and pepper"
-    ]
-  },
-  {
-    "id": "adobong-pusit-sa-gata",
-    "name": "Adobong Pusit sa Gata",
-    "prepTime": "20 minutes",
-    "cookTime": "20 minutes",
-    "totalTime": "40 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 pounds squid",
-      "4 cloves garlic, peeled and chopped",
-      "1/2 cup vinegar",
-      "1/2 cup water",
-      "1 bay leaf",
-      "salt and pepper to taste",
-      "1 tablespoon canola oil",
-      "1 onion, peeled and sliced thinly",
-      "1 thumb-sized ginger, peeled and julienned",
-      "2 large Roma tomatoes, chopped",
-      "1 tablespoon fish sauce",
-      "1 cup coconut milk",
-      "2 Thai chili peppers, stemmed and minced"
-    ],
-    "instructions": [
-      "Holding the squid firmly, pull the head from the body including internal parts and tentacles. Pull out the clear cartilage inside the tube and discard.",
-      "Under cold running water, wash the inside and out to remove any debris or excess ink. Drain well and pat dry.",
-      "In a pot over medium heat, combine squid, 2 cloves of the garlic, vinegar, water, and the bay leaf. Bring to a boil, uncovered and without stirring, for about 3 to 5 minutes or just until squid changes color. Remove from heat and drain, reserving about 1 cup of the liquid.",
-      "In a pot over medium heat, heat oil. Add onions, ginger, the remaining 1/2 of the garlic. Cook until softened.",
-      "Add tomatoes and cook, mashing with the back of a spoon, until softened.",
-      "Add fish sauce and cook for about 1 minute.",
-      "Add coconut milk, reserved liquid, and chili peppers. Bring to a simmer and continue cook until liquid is reduced and begins to render fat.",
-      "Add squid and cook for about 3 to 5 minutes or until heated through.",
-      "Season with salt and pepper to taste. Serve hot."
-    ],
-    "ingredientNames": [
-      "squid",
-      "bay leaf",
-      "salt and pepper",
-      "canola oil",
-      "ginger",
-      "roma tomato",
-      "coconut milk",
-      "thai chili pepper"
     ]
   },
   {
@@ -36952,45 +35970,6 @@
       "oyster sauce",
       "pechay",
       "salt and pepper"
-    ]
-  },
-  {
-    "id": "sinampalukang-kambing",
-    "name": "Sinampalukang Kambing",
-    "prepTime": "15 minutes",
-    "cookTime": "2 hours",
-    "totalTime": "3 hours 15 minutes",
-    "servings": 6,
-    "ingredients": [
-      "3 pounds goat head and feet (or other parts), cut into serving pieces",
-      "2 cups vinegar",
-      "salt",
-      "water",
-      "1 onion, peeled and quartered",
-      "2 thumb-size ginger, pounded",
-      "2 tablespoons fish sauce",
-      "1 pound unripe tamarind",
-      "5 finger chili peppers",
-      "1 bunch green onions, stemmed and chopped",
-      "salt to taste"
-    ],
-    "instructions": [
-      "In a large bowl, combine goat meat, vinegar, and 1 tablespoon salt. Marinate in the refrigerator for about 1 hour. Rinse meat and drain well.",
-      "In a pot over medium heat, bring to a boil enough water to cover the meat. Add goat meat and boil for about 7 to 10 minutes or until scum begins to rise.",
-      "In a colander, drain goat meat. Rinse the meat and the pot.",
-      "In the clean pot, combine goat meat and about 6 cups of water. Bring to a boil, skimming scum that floats on top. When the broth has cleared, add onion, ginger, and fish sauce.",
-      "Lower heat, cover, and simmer for about 1 1/2 to 2 hours or until tender. With a slotted spoon, remove ginger and discard.",
-      "Wash tamarind and place in a pot with about 2 cups water. Bring to a boil and cook until soft and outer skins begin to burst. With a fork, mash tamarinds.",
-      "In a fine-mesh strainer set over a bowl, pour tamarind and liquid. Continue to mash with a fork, returning some of the liquid into the strainer once or twice, to fully extract the juice. Discard seeds and skins. Pour tamarind juice into the pot of meat.",
-      "Add chili peppers and continue to cook for about 4 to 5 minutes. Season with salt to taste.",
-      "Add green onions and cook for about 1 minute. Serve hot."
-    ],
-    "ingredientNames": [
-      "goat and feet",
-      "thumb size ginger",
-      "unripe tamarind",
-      "finger chili pepper",
-      "green onion"
     ]
   },
   {
@@ -38122,42 +37101,6 @@
     ]
   },
   {
-    "id": "lechon-kawali",
-    "name": "Lechon Kawali",
-    "prepTime": "10 minutes",
-    "cookTime": "2 hours",
-    "totalTime": "10 hours 10 minutes",
-    "servings": 8,
-    "ingredients": [
-      "4 pounds whole pork belly",
-      "1 head garlic, pounded",
-      "2 tablespoons salt",
-      "1 tablespoon peppercorns",
-      "2 bay leaves",
-      "water",
-      "canola oil"
-    ],
-    "instructions": [
-      "In a deep pot over medium heat, combine pork belly, garlic, salt, peppercorns, bay leaves, and enough water to cover.",
-      "Bring to a boil, skimming scum that floats on top. Lower heat, cover, and continue to cook for about 1 to 1 1/2 hours or until meat is fork-tender but not falling apart.",
-      "Drain pork, discarding liquid. Wipe dry, removing any stray aromatics.",
-      "Allow to cool to touch and  pat dry with paper towels. Score the skin using the tines of a fork.",
-      "Brush the skin with vinegar.",
-      "Season the pork all over with salt and layer the skin with a thin film of salt.",
-      "Place on a wire rack and refrigerate overnight to completely cool and dry. Remove from refrigerator and scrape off the salt.",
-      "In a deep, heavy-bottomed pot, heat enough oil to completely cover meat to about 350 F to 375 F.",
-      "Carefully place the meat in the hot oil and fry, turning as needed, until golden and skin is crisp and puffed.",
-      "Remove meat from pot and drain on a wire rack set over a baking sheet. Let rest for about 5 minutes and cut into serving pieces.",
-      "Serve with choice of dipping sauce."
-    ],
-    "ingredientNames": [
-      "whole pork belly",
-      "peppercorn",
-      "bay leave",
-      "canola oil"
-    ]
-  },
-  {
     "id": "ginataang-munggo-at-baboy",
     "name": "Ginataang Munggo at Baboy",
     "prepTime": "10 minutes",
@@ -38454,74 +37397,6 @@
       "2 cube",
       "tomato",
       "tomato paste",
-      "salt and pepper"
-    ]
-  },
-  {
-    "id": "pancit-malabon",
-    "name": "Pancit Malabon",
-    "prepTime": "20 minutes",
-    "cookTime": "40 minutes",
-    "totalTime": "1 hour",
-    "servings": 6,
-    "ingredients": [
-      "1 package (16 ounces) thick cornstarch or rice noodle sticks",
-      "water",
-      "canola oil",
-      "4 cups napa cabbage, shredded",
-      "1/2 pound pork belly, diced",
-      "1/2 pound squid, cleaned and cut into rings",
-      "1/2 pound large head-on shrimp,",
-      "1 cup tinapa flakes",
-      "1 cup pork cracklings, crushed",
-      "fried garlic bits",
-      "4 hardboiled eggs, peeled and quartered",
-      "1/4 cup green onions, chopped",
-      "calamansi",
-      "5 cups shrimp stock",
-      "1 tablespoon annatto powder",
-      "2 tablespoons shrimp base powder or 2 bouillon cubes",
-      "2 tablespoons fish sauce",
-      "6 tablespoons cornstarch",
-      "2 tablespoons crab fat",
-      "salt and pepper to taste"
-    ],
-    "instructions": [
-      "In a bowl, soak noodles in water just until softened. Drain well.",
-      "In a pot over medium heat, bring about 6 cups of water to a boil. Add noodles and cook for about 5 to 7 minutes or until cooked but firm to bite. Drain well and set aside.",
-      "In a pot over medium heat, bring about 2 cups water to a boil. Add cabbage and cook for about 30 to 35 seconds or until tender yet crisp. With a slotted spoon, remove from pot and submerge into a bowl of iced water until cooled. Drain well and set aside.",
-      "In a pot over medium heat, bring about 1 cup to a boil. Add squid and cook for about 1 to 2 minutes. Using a slotted spoon, remove from the pot and set aside.",
-      "In a pan over medium heat, add pork belly and cook, stirring occasionally, until lightly browned and crisp. Remove from pan and drain on paper towels.",
-      "Peel shrimp, leaving tail intact. Reserve shrimp heads.",
-      "In a pot over medium heat, bring 1 cup water to a boil. Add shrimp and cook for about 1 to 2 minutes or until color changes. With a slotted spoon, remove shrimp from pot and set aside. Reserve liquid.",
-      "In a pan over medium heat, add 1 tablespoon oil. Add tinapa flakes and cook, stirring regularly, for about 1 to 2 minutes or until lightly browned and heated through. Remove from pan and set aside.",
-      "With a knife, coarsely chop reserved shrimp heads. In a pot over medium heat, combine shrimp heads and 5 cups water. Bring to a boil, skimming any foam that rises to top. Lower heat and simmer for about 10 minutes to extract flavor. Using a fine-mesh strainer, strain liquid and discard shrimp solids.",
-      "In a small bowl, combine 1/4 cup of the shrimp stock and annatto powder. Stir well until annatto powder is dissolved and water has changed to orange color.",
-      "In a large saucepot over medium heat, combine shrimp stock (about 4 cups from boiling the shrimp heads and about 1 cup reserved from boiling shrimp), fish sauce, and annatto water.",
-      "Add shrimp base and stir until dissolved. Bring to a boil.",
-      "In a small bowl, combine cornstarch and 1/4 cup water. Stir until smooth. Whisking vigorously, slowly add the cornstarch slurry to shrimp stock and continue to cook for about 5 minutes or until slightly thickened.",
-      "Add crab fat and stir until combined. Season with salt and pepper to taste.",
-      "In a large bowl, combine noodles, cabbage, sauce, chicharon and tinapa flakes. Gently toss and then transfer to serving plate.",
-      "Top with hard boiled eggs, shrimp, pork, toasted garlic bits and green onions. Serve with calamansi wedges."
-    ],
-    "ingredientNames": [
-      "thick cornstarch",
-      "canola oil",
-      "napa cabbage",
-      "pork",
-      "squid",
-      "shrimp",
-      "tinapa flake",
-      "pork crackling",
-      "fried garlic bit",
-      "egg",
-      "green onion",
-      "calamansi",
-      "shrimp stock",
-      "annatto powder",
-      "shrimp base powder",
-      "cornstarch",
-      "crab fat",
       "salt and pepper"
     ]
   },
@@ -38890,41 +37765,6 @@
       "canola oil",
       "potato",
       "salt and pepper"
-    ]
-  },
-  {
-    "id": "chicken-adobo-with-liver-spread",
-    "name": "Chicken Adobo with Liver Spread",
-    "prepTime": "10 minutes",
-    "cookTime": "40 minutes",
-    "totalTime": "50 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1 tablespoon canola oil",
-      "1 head garlic, peeled and minced",
-      "3 pounds chicken, cut into serving parts",
-      "1 cup vinegar",
-      "1/2 cup soy sauce",
-      "1 cup water",
-      "2 bay leaves",
-      "salt and pepper to taste",
-      "1/4 cup liver spread"
-    ],
-    "instructions": [
-      "In a pot over medium heat, heat oil. Add garlic and cook until softened.",
-      "Add chicken and cook, stirring occasionally, until lightly browned and juices run clear.",
-      "Add vinegar and bring to a boil, uncovered and without stirring, for about 3 to 5 minutes.",
-      "Add soy sauce, water, and bay leaves. Continue to boil for about 2 to 3 minutes.",
-      "Lower heat, cover and continue to cook for about 20 to 30 minutes or until chicken is cooked through and sauce is reduced.",
-      "Season with salt and pepper to taste.",
-      "Add liver spread and stir until well-dispersed. Cook for about 2 to 3 minutes or until sauce is thickened. Serve hot."
-    ],
-    "ingredientNames": [
-      "canola oil",
-      "chicken",
-      "bay leave",
-      "salt and pepper",
-      "liver spread"
     ]
   },
   {
@@ -39699,40 +38539,6 @@
       "green onion",
       "fried garlic bit",
       "calamansi"
-    ]
-  },
-  {
-    "id": "corned-beef-sinigang",
-    "name": "Corned Beef Sinigang",
-    "prepTime": "10 minutes",
-    "cookTime": "20 minutes",
-    "totalTime": "30 minutes",
-    "servings": 4,
-    "ingredients": [
-      "5 cups water",
-      "1 small onion, peeled and quartered",
-      "2 Roma tomatoes, quartered",
-      "1 tablespoon fish sauce",
-      "1 6-inch radish, peeled and cut into 1-inch thickness",
-      "1/2 package tamarind soup base mix (about .70 ounce)",
-      "2 bunches bok choy, ends trimmed",
-      "1 can (11.5 ounces) chunky corned beef",
-      "salt to taste"
-    ],
-    "instructions": [
-      "In a soup pot over medium heat, combine water, onion, and tomatoes. Bring to a boil.",
-      "Add radish. Lower heat and cook for about 3 to 5 minutes or until tender-crisp.",
-      "Add tamarind soup base mix and stir until dissolved.",
-      "Add bok choy and cook for about 1 minute.",
-      "Add corned beef and cook, breaking apart into large chunks with a spoon, for about 2 to 3 minutes or until heated through.",
-      "Season with salt to taste. Serve hot."
-    ],
-    "ingredientNames": [
-      "roma tomato",
-      "1 thickness",
-      "tamarind soup base",
-      "bok choy",
-      "chunky"
     ]
   },
   {
@@ -41023,77 +39829,6 @@
     ]
   },
   {
-    "id": "pancit-sotanghon",
-    "name": "Pancit Sotanghon",
-    "prepTime": "20 minutes",
-    "cookTime": "1 hour",
-    "totalTime": "1 hour 20 minutes",
-    "servings": 8,
-    "ingredients": [
-      "2 large chicken leg quarter",
-      "4 cups water",
-      "1 onion, peeled and quartered",
-      "2 cloves garlic, peeled and crushed",
-      "1 thumb-size ginger, , pounded",
-      "1 bay leaf",
-      "1/2 teaspoon peppercorns",
-      "1 tablespoon salt",
-      "4 pieces black fungus (tengang daga)",
-      "2 tablespoons canola oil",
-      "12 pieces snow peas, ends trimmed",
-      "1 onion, peeled and chopped",
-      "2 cloves garlic, peeled and minced",
-      "2 large carrots, peeled and julienned",
-      "4 ribs celery, sliced thinly on a bias",
-      "2 tablespoons fish sauce",
-      "2 cups chicken broth (reserved from cooking the chicken)",
-      "1 teaspoon atsuete powder",
-      "salt and pepper to taste",
-      "10 ounces (about 8 coils) sotanghon",
-      "green onions, ends trimmed and chopped",
-      "fried garlic bits",
-      "calamansi or lemon, cut into wedges"
-    ],
-    "instructions": [
-      "In a pot over medium heat, combine chicken and water. Bring to a boil, skimming scum that floats on top.",
-      "When broth clears, add quartered onions, crushed garlic, ginger, bay leaf, peppercorns, and about 1 tablespoon salt. Lower heat, cover, and simmer for about 20 to 30 minutes or until chicken is cooked through.",
-      "With a slotted spoon, remove chicken and allow to cool. Shred chicken meat and return bones to the pot. Continue to simmer broth for about 10 to 15 minutes or until reduced to about 2 to 3 cups.",
-      "Using a fine-mesh sieve, drain the broth, and discard bones and aromatics.",
-      "In a bowl, combine black fungus and enough warm water to cover. Soak for about 30 minutes or until softened. Drain from water and with hands, squeeze excess liquid. With a knife, slice into very thin strips. Set aside.",
-      "In a wide skillet or wok over medium heat, heat oil. Add snow peas and cook, stirring regularly, for about 10 seconds. Remove from pan and drain on paper towels.",
-      "Add onions and garlic and cook until softened.",
-      "Add mushrooms and cook for about 1 minute.",
-      "Add celery and carrots and cook, stirring regularly, for about 1 to 2 minutes or until half-done.",
-      "Add fish sauce and cook for another minute.",
-      "Remove vegetable mixture from the pan and keep warm.",
-      "Add broth to the pan and bring to a boil.",
-      "Add atsuete powder and stir until well dispersed. Season with salt and pepper to taste.",
-      "Add sotanghon noodles and using tongs, toss in the broth to loosen.",
-      "Continue to toss for about 3 to 5 minutes or until noodles are cooked through but firm to bite. Add more of the reserved if needed.",
-      "Add the shredded chicken and vegetable mixture, Toss to redistribute and cook until vegetables are tender-crisp and most of the liquid is absorbed.",
-      "Add snow peas.  Adjust seasonings if needed.",
-      "Transfer to a serving plate and garnish with green onions and fried garlic bits. Serve hot with calamansi on the side."
-    ],
-    "ingredientNames": [
-      "chicken",
-      "thumb size ginger",
-      "bay leaf",
-      "peppercorn",
-      "black fungus",
-      "canola oil",
-      "snow pea",
-      "carrot",
-      "ribs celery",
-      "chicken broth",
-      "powder",
-      "salt and pepper",
-      "coils sotanghon",
-      "green onion",
-      "fried garlic bit",
-      "calamansi"
-    ]
-  },
-  {
     "id": "nilagang-baboy",
     "name": "Nilagang Baboy",
     "prepTime": "15 minutes",
@@ -41200,37 +39935,6 @@
       "fried garlic bit",
       "green onion",
       "calamansi"
-    ]
-  },
-  {
-    "id": "homemade-pork-tocino",
-    "name": "Homemade Pork Tocino",
-    "prepTime": "10 minutes",
-    "cookTime": "20 minutes",
-    "totalTime": "30 minutes",
-    "servings": 8,
-    "ingredients": [
-      "2 pounds pork butt, sliced to 1/4-inch thick",
-      "1 cup sugar",
-      "1 tablespoon salt",
-      "1 tablespoon garlic powder",
-      "1/4 teaspoon pepper",
-      "2 drops red food coloring",
-      "1 cup water",
-      "2 tablespoons canola oil"
-    ],
-    "instructions": [
-      "In a bowl, combine pork, sugar, salt, garlic, pepper, and red food coloring. Massage meat with curing mixture until well-distributed and evenly colored.",
-      "Store in a covered container or ziplock bag and refrigerate overnight to cure.",
-      "In a pan over medium heat, add pork including marinade and enough water to cover. Bring to a boil.",
-      "Lower heat, cover and simmer until meat is tender and cooked through, adding more water in 1/2 cup increments as needed.",
-      "When water is completely absorbed and meat is tender, add oil and cook, stirring regularly, until meat caramelizes. Serve hot."
-    ],
-    "ingredientNames": [
-      "1 4 thick",
-      "garlic powder",
-      "red food coloring",
-      "canola oil"
     ]
   },
   {
@@ -41579,38 +40283,6 @@
     ]
   },
   {
-    "id": "kbl-kadyos-baboy-at-langka-recipe",
-    "name": "KBL (Kadyos, Baboy, at Langka) Recipe",
-    "prepTime": "10 minutes",
-    "cookTime": "1 hour 30 minutes",
-    "totalTime": "1 hour 40 minutes",
-    "servings": 6,
-    "ingredients": [
-      "4 slices pork pata",
-      "5 stalks lemongrass (tanglad) (tied together)",
-      "1/2 cup kadyos (soaked overnight)",
-      "1 Cup fresh jackfruit (langka) (chopped)",
-      "10-12 pieces batwan (or batuan, sliced)",
-      "2-3 pieces green finger chilies (siling mahaba)",
-      "1 medium red onion (chopped)",
-      "2 liters water (more as needed)",
-      "Salt (to taste)",
-      "ground black pepper (to taste)"
-    ],
-    "instructions": [
-      "In a large pot over medium-high heat, boil pork pata in 1 liter water with lemongrass and the kadyos for 20 minutes.",
-      "Add langka, batuan, chilies, onions, and boil together until pork is fork temder (about an hour). Add salt and pepper to taste."
-    ],
-    "ingredientNames": [
-      "pork pata",
-      "stalks lemongrass",
-      "kadyo",
-      "jackfruit",
-      "batwan",
-      "green finger chili"
-    ]
-  },
-  {
     "id": "chicken-pyanggang-chicken-in-blackened-coconut-curry-recipe",
     "name": "Chicken Pyanggang (Chicken in Blackened Coconut Curry) Recipe",
     "prepTime": "30 minutes",
@@ -41747,50 +40419,6 @@
     ]
   },
   {
-    "id": "beef-kare-kare-recipe",
-    "name": "Beef Kare-Kare Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "45 minutes",
-    "totalTime": "1 hour",
-    "servings": 4,
-    "ingredients": [
-      "1 tablespoon vegetable oil",
-      "1 tablespoon Garlic (minced)",
-      "1 Small red onion (chopped)",
-      "1/2 kilo beef cubes",
-      "1/4 Cup Atsuete Seeds (annatto seeds) (soaked in 1 cup water)",
-      "1/4 Cup peanut butter",
-      "2 cups water",
-      "1 Small puso ng saging (banana blossom) (sliced)",
-      "1 piece talong (eggplant) (sliced)",
-      "1 bundle sitaw (string beans) (cut into 2-inch pieces)",
-      "1/2 Cup peanuts (ground into a paste)",
-      "1/4 Cup rice flour",
-      "1 bundle bok choy leaves",
-      "Salt (to taste)",
-      "ground pepper (to taste)"
-    ],
-    "instructions": [
-      "Heat oil in a large pot. Saute garlic and onions until translucent.",
-      "Add beef. Strain annatto seeds from the water, discard the seeds, and add the annatto water to the pot. Add water and peanut butter to the pot.",
-      "Add the vegetables: puso ng saging, talong, and sitaw. Simmer for 30 minutes or until vegetables are tender. Remove vegetables from the pot and set aside.",
-      "Add ground peanuts and ground rice. Stir and simmer until the sauce has thickened.",
-      "Continue to simmer until the beef cubes are tender. Once the beef cubes are tender, add bok choy. Return the vegetables to the pot and simmer until reheated. Season to taste."
-    ],
-    "ingredientNames": [
-      "vegetable oil",
-      "beef cube",
-      "atsuete seeds annatto",
-      "peanut butter",
-      "puso ng",
-      "talong",
-      "sitaw",
-      "peanut",
-      "rice flour",
-      "bok choy"
-    ]
-  },
-  {
     "id": "ginisang-corned-beef-recipe",
     "name": "Ginisang Corned Beef Recipe",
     "prepTime": "8 minutes",
@@ -41814,45 +40442,6 @@
     "ingredientNames": [
       "potato",
       "beef"
-    ]
-  },
-  {
-    "id": "adobo-burrito-recipe",
-    "name": "Adobo Burrito Recipe",
-    "prepTime": "10 minutes",
-    "cookTime": "20 minutes",
-    "totalTime": "30 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1 tablespoon garlic (chopped)",
-      "3 cups rice (cooked)",
-      "1/2 cup leftover adobo sauce",
-      "4 large flour burritos (heated on a dry pan)",
-      "1 cup adobo flakes (shredded)",
-      "1 cup salted egg salsa",
-      "1 piece Salted Egg (itlog na maalat) (finely chopped)",
-      "1/2 cup tomatoes (chopped)",
-      "1/4 cup onion (chopped)",
-      "1 tablespoon cilantro (wansoy) (chopped)",
-      "2 tablespoons ginger (finely chopped)"
-    ],
-    "instructions": [
-      "Saute garlic, rice, and adobo sauce. Set aside.",
-      "Make salted egg salsa: Mix salted egg, tomato, onion,cilantro, and ginger. Set aside.",
-      "Place burrito on a flat board. On top of burrito, layer 1/2 cup adobo rice, 3 tablespoons shredded adobo flakes, 2 tablespoons salted egg salsa.",
-      "Roll up, tucking ends in. Wrap tightly in foil.",
-      "Place in a hotbox until ready to serve."
-    ],
-    "ingredientNames": [
-      "rice",
-      "leftover adobo sauce",
-      "flour burrito",
-      "adobo flake",
-      "egg salsa",
-      "egg",
-      "tomato",
-      "cilantro",
-      "ginger"
     ]
   },
   {
@@ -42002,38 +40591,6 @@
     ]
   },
   {
-    "id": "bulalo-recipe",
-    "name": "Bulalo Recipe",
-    "prepTime": "10 minutes",
-    "cookTime": "3 hours",
-    "totalTime": "3 hours 10 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1 kilo beef shank (bulalo) (bone-in)",
-      "water (as needed)",
-      "1 medium onion (peeled and quartered)",
-      "2 tablespoons fish sauce (patis)",
-      "1 tablespoon peppercorns",
-      "3 pieces corn (husked and cut into 3 pieces)",
-      "1 bunch pechay leaves (leaves separated)",
-      "1 head cabbage ((small, cut into 6 pieces), cut into 6)",
-      "Salt (to taste)"
-    ],
-    "instructions": [
-      "In a large pot over medium heat, put the beef shanks and add water to cover the meat. Boil for about 10 minutes, skimming scum that accumulates on top. Remove meat from water and wash under cold water to remove impurities. Discard liquid and rinse pot.",
-      "Return the meat and add enough water to cover the meat. Bring to a boil. Remove the scum from time to time. Once the broth is clear, add onions, fish sauce, and peppercorns.",
-      "Lower the heat, cover, and let it simmer for 3 hours or until meat is fork-tender.",
-      "Add corn and simmer for 20 minutes. Season with salt to taste. Add the pechay and cabbage, and cook for about 2 to 3 minutes."
-    ],
-    "ingredientNames": [
-      "beef",
-      "peppercorn",
-      "corn",
-      "pechay",
-      "cabbage"
-    ]
-  },
-  {
     "id": "pork-binagoongan-with-talong-recipe",
     "name": "Pork Binagoongan With Talong Recipe",
     "prepTime": "15 minutes",
@@ -42096,41 +40653,6 @@
       "coconut cream",
       "shrimp",
       "tops"
-    ]
-  },
-  {
-    "id": "beef-nilaga-recipe",
-    "name": "Beef Nilaga Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "1 hour 30 minutes",
-    "totalTime": "1 hour 45 minutes",
-    "servings": 4,
-    "ingredients": [
-      "4 cups water",
-      "Salt",
-      "1/2 kilo Beef (use beef brisket or beef cubes)",
-      "2 medium Onions (quartered)",
-      "2 medium Potatoes (quartered)",
-      "1 teaspoon peppercorns",
-      "4 tablespoons Fish sauce",
-      "1  cabbage (quartered)",
-      "1 bundle pechay leaves",
-      "Salt (to season)"
-    ],
-    "instructions": [
-      "In a big casserole, place beef and pour in water. The water level should be just above the meat.Bring to boil and let it simmer for 10 minutes then remove scum (frothy fat) on top while simmering.",
-      "Add onions, cover, and simmer for 1 to 1 and 1/2 hours or until beef is tender.",
-      "Add more water and potatoes, continue to simmer until potatoes are cooked.",
-      "Add peppercorns and fish sauce.",
-      "Place the cabbage then the pechay just when you are about to serve. Do not overcook the vegetables. Adjust the taste with salt."
-    ],
-    "ingredientNames": [
-      "beef",
-      "potato",
-      "peppercorn",
-      "cabbage",
-      "pechay leave",
-      "season"
     ]
   },
   {
@@ -43990,50 +42512,6 @@
     ]
   },
   {
-    "id": "chicken-kare-kare-recipe",
-    "name": "Chicken Kare-Kare Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "1 hour",
-    "totalTime": "1 hour 15 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons vegetable oil",
-      "1 tablespoon Garlic (minced)",
-      "1 Small red onion (chopped)",
-      "1 Small banana blossom (Puso ng saging)",
-      "2 pieces eggplant (sliced)",
-      "1/2 bundle string beans (sitaw) (cut into 2-inch lengths)",
-      "1/4 Cup atsuete seeds (soaked in 1 cup water)",
-      "1/4 Cup peanut butter",
-      "1 1/2 kilo whole chicken (cut into 8 pieces)",
-      "4 cups water",
-      "1/2 Cup ground peanuts",
-      "1/4 Cup rice flour",
-      "1 bundle pechay or bok choy",
-      "Salt (to taste)",
-      "ground black pepper (to taste)",
-      "1/2 Cup shrimp paste (bagoong) (to serve)"
-    ],
-    "instructions": [
-      "Heat oil in a large saucepot. Saute garlic and onions until fragrant.",
-      "Add puso ng saging, eggplant, and string beans.",
-      "Strain annatto seeds and discard. Add annatto water and peanut butter to the pot. Simmer for 5 to 10 minutes.",
-      "Add the chicken, water, ground peanuts, and rice flour. Stir gently and simmer until thick. Once the chicken is cooked, add pechay or bok choy. Season to taste. Serve with bagoong."
-    ],
-    "ingredientNames": [
-      "vegetable oil",
-      "banana blossom",
-      "eggplant",
-      "sitaw",
-      "seeds",
-      "peanut butter",
-      "whole chicken",
-      "peanut",
-      "rice flour",
-      "bok choy"
-    ]
-  },
-  {
     "id": "chicken-adobo-with-potatoes-recipe",
     "name": "Chicken Adobo with Potatoes Recipe",
     "prepTime": "15 minutes",
@@ -44143,39 +42621,6 @@
       "red chily",
       "oyster sauce",
       "sal"
-    ]
-  },
-  {
-    "id": "paksiw-na-pata-recipe",
-    "name": "Paksiw na Pata Recipe",
-    "prepTime": "30 minutes",
-    "cookTime": "1 hour 30 minutes",
-    "totalTime": "1 hour 50 minutes",
-    "servings": 6,
-    "ingredients": [
-      "1 kilo pork pata (sliced into serving pieces)",
-      "10 cups water (divided)",
-      "6 cloves Garlic (crushed)",
-      "1/2 Cup Soy Sauce",
-      "1 tablespoon whole black peppercorns",
-      "1/4 Cup banana blossoms",
-      "1/4 Cup Vinegar",
-      "1/4 Cup brown sugar",
-      "Salt (to taste)",
-      "ground black pepper (to taste)"
-    ],
-    "instructions": [
-      "Boil 5 cups of water in a large pot over medium heat. Add the pork pata and boil the pork for 10 to 15 minutes. Discard the water and clean the pork. Remove any hairs. Set aside.",
-      "Boil another 5 cups of water in the same pot. Add garlic, soy sauce, peppercorns, and bay leaves.",
-      "Return the pork to the pot and simmer for 60 minutes or until the pata is tender.",
-      "Add the vinegar and simmer for 10 minutes. Add the banana blossoms. Simmer for 5 more minutes.",
-      "Add the brown sugar, and salt and pepper to taste. Simmer for 5 minutes. Serve while hot."
-    ],
-    "ingredientNames": [
-      "pork pata",
-      "whole black peppercorn",
-      "banana blossom",
-      "brown sugar"
     ]
   },
   {
@@ -44359,31 +42804,6 @@
       "antenna removed trimmed",
       "any lemon lime soda",
       "rock salt"
-    ]
-  },
-  {
-    "id": "sinaing-na-tulingan-recipe",
-    "name": "Sinaing na Tulingan Recipe",
-    "prepTime": "20 minutes",
-    "cookTime": "4 hours",
-    "totalTime": "4 hours 20 minutes",
-    "servings": 5,
-    "ingredients": [
-      "1 kilo tulingan (or bullet tuna)",
-      "15 pieces kamias (or 10 dried kamias)",
-      "1/4 Cup rock salt",
-      "banana leaves (as needed)"
-    ],
-    "instructions": [
-      "Clean the tulinganwellandremove the gills and innards. (Make sure all the blood has come out.)",
-      "Make a slice alongthe body of the fish, makingone horizontal line. Rub rock salt all over the fishandinside the fish. Wrap each head of the fish with banana leaves.",
-      "Place the fish in the pot and cover the fish with water. Add the kamias, bring to a boil, thenlet it simmer for 4 to 5 hours, covered. Add water as needed until super tender."
-    ],
-    "ingredientNames": [
-      "bullet tuna",
-      "dried kamias",
-      "rock salt",
-      "banana"
     ]
   },
   {
@@ -45634,43 +44054,6 @@
       "green chili",
       "calamansi juice",
       "cornstarch"
-    ]
-  },
-  {
-    "id": "ginataang-manok-recipe",
-    "name": "Ginataang Manok Recipe",
-    "prepTime": "10 minutes",
-    "cookTime": "45 minutes",
-    "totalTime": "55 minutes",
-    "servings": 6,
-    "ingredients": [
-      "4 tablespoons cooking oil",
-      "1/2 thumb-sized ginger (julienned)",
-      "6 cloves Garlic (chopped)",
-      "1 medium white onion (sliced)",
-      "1 1.2 kilogram whole chicken (cut up)",
-      "200 ml coconut milk",
-      "1 piece green chili fingers (siling pang-sigang)",
-      "6 tablespoons Vinegar",
-      "4 tablespoons fish sauce (patis)",
-      "Salt (to taste)",
-      "ground pepper (to taste)"
-    ],
-    "instructions": [
-      "Heat the cooking pot over medium heat, and pour in the oil. Saute the ginger, garlic, and onion.",
-      "Add the chicken and cook until it renders its fat.",
-      "Pour in the coconut milk and bring to boil. At this point you can add green chili and vinegar.",
-      "Lower down heat setting and cover the pan. Cook for 20 to 25 minutes or until chicken is tender.",
-      "Add the fish sauce. Season with salt and pepper.",
-      "Set aside 3/4 of the sauce and reduce the remaining sauce by increasing the heat to High. Wait until sauce curdles and the coconut milk separates into curds and coconut oil.",
-      "Pour the reserved sauce back into the pot, then cook and reduce a little more until the sauce thickens.",
-      "Turn off the heat then transfer to a serving plate. Serve while hot. Best paired with hot rice."
-    ],
-    "ingredientNames": [
-      "ginger",
-      "whole chicken",
-      "coconut milk",
-      "green chili finger"
     ]
   },
   {
@@ -47022,45 +45405,6 @@
     ]
   },
   {
-    "id": "ginataang-alimasag-recipe",
-    "name": "Ginataang Alimasag Recipe",
-    "prepTime": "20 minutes",
-    "cookTime": "30 minutes",
-    "totalTime": "50 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons cooking oil",
-      "5 cloves Garlic (chopped)",
-      "1 Small red onion (chopped)",
-      "1 Cup coconut milk",
-      "1 tablespoons patis (fish sauce)",
-      "2 medium-sized blue crabs (alimasag) (washed, cut in half)",
-      "1/4 Cup kalabasa (squash) (peeled, cubed)",
-      "1/4 Cup okra (halved)",
-      "2 pieces green finger chilies (siling pangsigang)",
-      "1/4 Cup sitaw (string beans) (cut into 3-inch lengths)",
-      "Salt (to taste)",
-      "ground black pepper (to taste)",
-      "steamed rice (to serve)"
-    ],
-    "instructions": [
-      "Heat cooking oil in a large pan. Add then saute onions and garlic until onions are translucent.",
-      "Add coconut milk and patis, and bring to a boil. Cook for 6 minutes.",
-      "Add the crabs and cook for 5 minutes.",
-      "Add the squash and okra. Simmer until vegetables are tender. (You may also add the green finger chili at this point.) Add the string beans.",
-      "Season with salt and pepper. Serve hot with white rice."
-    ],
-    "ingredientNames": [
-      "coconut milk",
-      "blue crab",
-      "kalabasa",
-      "okra",
-      "green finger chili",
-      "3 length",
-      "steamed rice"
-    ]
-  },
-  {
     "id": "skinless-lucban-longganisa-recipe",
     "name": "Skinless Lucban Longganisa Recipe",
     "prepTime": "30 minutes",
@@ -47179,41 +45523,6 @@
     "ingredientNames": [
       "calamansi juice",
       "chicken"
-    ]
-  },
-  {
-    "id": "spicy-ginataang-hipon-recipe",
-    "name": "Spicy Ginataang Hipon Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "20 minutes",
-    "totalTime": "35 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons vegetable oil",
-      "1 medium red onion (chopped)",
-      "6 cloves Garlic (minced)",
-      "1 piece (1 1/2 inch) ginger (sliced into thin strips)",
-      "3 pieces green finger chilies (siling mahaba) (sliced in half)",
-      "3 pieces red birds eye chilies (siling labuyo) (sliced in half)",
-      "1 1/2 tablespoons shrimp paste (bagoong alamang)",
-      "2 cups coconut milk",
-      "500 Grams medium shrimp (cleaned)",
-      "100 Grams string beans (sitaw) (sliced into 2 1/2-inch pieces)"
-    ],
-    "instructions": [
-      "Heat oil in a pot over medium heat. Saute onions, garlic, and ginger until fragrant.",
-      "Add chilies and cook for 1 minute. Add bagoong and saute for 1 more minute.",
-      "Add coconut milk and simmer until the desired consistency is achieved.",
-      "Add shrimps and simmer until cooked. Add string beans and cook for 2 minutes. Serve hot."
-    ],
-    "ingredientNames": [
-      "vegetable oil",
-      "ginger",
-      "green finger chili",
-      "red bird",
-      "coconut milk",
-      "shrimp",
-      "bean"
     ]
   },
   {
@@ -50274,40 +48583,6 @@
     ]
   },
   {
-    "id": "pork-nilaga-recipe",
-    "name": "Pork Nilaga Recipe",
-    "prepTime": "10 minutes",
-    "cookTime": "45 minutes",
-    "totalTime": "55 minutes",
-    "servings": 6,
-    "ingredients": [
-      "1 medium red onion (peeled, quartered)",
-      "1 kilogram pork pigue (adobo cut)",
-      "6 cups water",
-      "2 tablespoons fish sauce (patis) (more to taste)",
-      "1 teaspoon black peppercorns (lightly crushed)",
-      "4 medium potaotes (peeled, quartered)",
-      "1 small head cabbage (quartered)",
-      "1 bunch green beans (Baguio beans) (trimmed)",
-      "calamansi (to serve)",
-      "birds eye chilies (siling labuyo) (to serve)",
-      "Oil (as needed)"
-    ],
-    "instructions": [
-      "Heat oil in a pressure cooker over medium heat. Add onion, and stir to lightly saute. Add pork chunks, water, patis, and black peppercorns. Increase heat to High, and bring to a boil. Remove any scum that rises to the surface. Cover and lock lid, lowering heat to Low. Simmer 30 minutes or until pork is tender.",
-      "Turn off the heat. Release the pressure from the pressure cooker before unlocking and removing the lid. Add potatoes. Bring back to a simmer, and cook potatoes until tender. Add cabbage and green beans. Cook until just tender, about 15 to 20 more minutes. Serve with steamed rice, patis, calamansi, and siling labuyo on the side."
-    ],
-    "ingredientNames": [
-      "pork pigue",
-      "black peppercorn",
-      "potaote",
-      "cabbage",
-      "sitaw",
-      "calamansi",
-      "chily"
-    ]
-  },
-  {
     "id": "homemade-fish-balls-recipe-paano-lutuin-at-mga-sangkap",
     "name": "Homemade Fish Balls Recipe - Paano Lutuin At Mga Sangkap",
     "prepTime": "20 minutes",
@@ -50487,41 +48762,6 @@
       "potato",
       "pimiento",
       "chily"
-    ]
-  },
-  {
-    "id": "pork-mechado-recipe",
-    "name": "Pork Mechado Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "1 hour",
-    "totalTime": "1 hour 15 minutes",
-    "servings": 6,
-    "ingredients": [
-      "2 tablespoons",
-      "1 medium red onion (sliced)",
-      "4 cloves Garlic (chopped)",
-      "1/2 kilogram pork kasim (cubed)",
-      "1/4 Cup Soy Sauce",
-      "4 cups water",
-      "1 250-gram pack Tomato sauce",
-      "2 medium Potatoes (quartered)",
-      "1 medium carrot (cubed)",
-      "1 medium red and green bell pepper, (seeded, sliced)",
-      "1 Cup green peas",
-      "Salt (to taste)",
-      "ground black pepper (to taste)"
-    ],
-    "instructions": [
-      "Heat oil in a large pot placed over medium heat. Saute onion and garlic until fragrant. Add in the pork, and brown on all sides. Add soy sauce, and continue to cook for 2 minutes.",
-      "Pour in the water and tomato sauce, then simmer for 30 minutes or until pork is tender. Add the potato, carrots, bell peppers, and peas. Simmer for another 5 to 7 minutes, or until the potatoes are cooked through. Season with salt and pepper to taste. Serve while hot."
-    ],
-    "ingredientNames": [
-      "pork kasim",
-      "250 tomato sauce",
-      "potato",
-      "carrot",
-      "bell pepper",
-      "green pea"
     ]
   },
   {
@@ -51546,92 +49786,6 @@
     ]
   },
   {
-    "id": "ginataang-tahong-recipe",
-    "name": "Ginataang Tahong Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "20 minutes",
-    "totalTime": "35 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons vegetable oil",
-      "1 Small red onion (sliced)",
-      "3 cloves Garlic (chopped)",
-      "1 1-inch piece ginger (sliced into strips)",
-      "1/2 teapoon ground turmeric",
-      "1 1/2 cups coconut cream (kakang gata)",
-      "1 tablespoon fish sauce (patis)",
-      "3 pieces green finger chilies (siling pangsigang) (halved)",
-      "1 kilo green mussels (tahong) (Cleaned, beards removed)",
-      "1 Cup chili leaves (dahon ng sili)",
-      "Salt (to taste)",
-      "ground black pepper (to taste)"
-    ],
-    "instructions": [
-      "Heat oil in a pan or wok over medium-high heat. Saute onion, garlic, and ginger until fragrant.",
-      "Add turmeric powder and mix. Add coconut cream and simmer over low heat for 5 minutes.",
-      "Add fish sauce and chilies, and mix.",
-      "Add mussels and simmer until cooked and shells open. Discard any shells that don't open.",
-      "Season with salt and pepper. Add dahon ng sili, and stir. Serve immediately."
-    ],
-    "ingredientNames": [
-      "vegetable oil",
-      "1 ginger",
-      "teapoon turmeric",
-      "coconut cream",
-      "green finger chili",
-      "green mussel",
-      "chili"
-    ]
-  },
-  {
-    "id": "seafood-kare-kare-recipe",
-    "name": "Seafood Kare-Kare Recipe",
-    "prepTime": "30 minutes",
-    "cookTime": "1 hour",
-    "totalTime": "1 hour 30 minutes",
-    "servings": 4,
-    "ingredients": [
-      "6 cups water",
-      "2 pieces mud crabs (alimango)",
-      "4 pieces Prawns (Sugpo)",
-      "8 pieces green mussels (tahong)",
-      "1 piece cream dory fillet",
-      "2 tablespoons cooking oil",
-      "1 tablespoon atsuete seeds",
-      "1 medium red onion (chopped)",
-      "6 cloves Garlic (crushed)",
-      "1/4 Cup peanut butter (sweet and creamy)",
-      "1 tablespoon cornstarch dissolved in 2 teaspoons water",
-      "1 bundle sitaw (string beans)",
-      "1 piece banana blossom (Puso ng saging) (sliced diagonally)",
-      "1 medium eggplant (sliced diagonally)",
-      "1 bundle pechay",
-      "Salt (to taste)",
-      "ground black pepper (to taste)",
-      "shrimp paste (bagoong) (to serve)"
-    ],
-    "instructions": [
-      "In a large pot with a steamer insert over medium heat, bring the water to a boil. Season with salt and pepper. Steam the seafood. Once cooked, cut the crabs in half. Slice the cream dory into big cubes. Set aside. Reserve the steaming liquid.",
-      "Meanwhile, heat oil in a large pot then saute the annato seeds for 2 minutes until the oil acquires a deep reddish-orange color. Strain out seeds. Saute onions and garlic until onions are translucent. Add water or steaming liquid.",
-      "Stir in peanut butter, salt, and pepper to taste. If using, mix cornstarch and water together then add to the pot to thicken. Stir and cook until thickened.",
-      "Add the string beans, banana heart, and eggplants, and simmer until these are half cooked. Add the steamed seafood except for cream dory. Simmer for 5 minutes.",
-      "Add the cream dory and pechay. Simmer for another 5 minutes. Serve with bagoong (shrimp paste) on the side."
-    ],
-    "ingredientNames": [
-      "mud crab",
-      "prawn",
-      "green mussel",
-      "cream dory fillet",
-      "seeds",
-      "peanut butter",
-      "cornstarch",
-      "sitaw",
-      "banana blossom",
-      "eggplant",
-      "pechay"
-    ]
-  },
-  {
     "id": "adobong-pusit-recipe-tagalog-version",
     "name": "Adobong Pusit Recipe (Tagalog Version)",
     "prepTime": "15 minutes",
@@ -52161,41 +50315,6 @@
       "coconut milk powder",
       "kangkong",
       "chily"
-    ]
-  },
-  {
-    "id": "tinolang-bangus-recipe",
-    "name": "Tinolang Bangus Recipe",
-    "prepTime": "3 minutes",
-    "cookTime": "22 minutes",
-    "totalTime": "25 minutes",
-    "servings": 4,
-    "ingredients": [
-      "3 tablespoons cooking oil",
-      "3 cloves Garlic (minced)",
-      "1  medium red onion (sliced thinly)",
-      "1 (1-inch) piece ginger (sliced thinly)",
-      "2 pieces medium sayote (or green papaya, sliced)",
-      "5 tablespoons fish sauce (patis)",
-      "3 cups water",
-      "1 kilo bangus (sliced to 5 pieces, scaled, cleaned)",
-      "1 piece chicken bouillon cube",
-      "4 pieces green chili fingers (siling pang-sigang)",
-      "1 bunch pepper leaves (dahon ng sili) (or malunggay leaves)",
-      "1/2 teaspoon ground black pepper (or to taste)",
-      "1/2 teaspoon Salt (or to taste)"
-    ],
-    "instructions": [
-      "In a large pot over medium heat, preheat cooking oil and saute garlic, onions, and ginger. When garlic is golden brown and onions have softened, add sayote or green papaya. Add fish sauce and continue cooking for 2 minutes. Cover and cook until sayote or green papaya is soft enough for a fork to run through easily.",
-      "Add 3 cups water. Boil for about 2 minutes, then add bangus, chicken bouillon cube, and green chili. Let it boil for a minute, then add the dahon ng sili or malunggay leaves. Let it simmer and come to a boil over low fire for 10 seconds. Season to taste with salt and pepper. Remove from the heat. Serve hot."
-    ],
-    "ingredientNames": [
-      "ginger",
-      "green papaya",
-      "bangus",
-      "chicken bouillon cube",
-      "green chili finger",
-      "malunggay leave"
     ]
   },
   {
@@ -52808,101 +50927,6 @@
       "milk",
       "165 processed cheese",
       "egg"
-    ]
-  },
-  {
-    "id": "tinolang-manok-sa-gata-recipe",
-    "name": "Tinolang Manok Sa Gata Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "40 minutes",
-    "totalTime": "55 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1/4 Cup vegetable oil",
-      "1/2 head Garlic (minced)",
-      "1 inch ginger (thinly sliced)",
-      "2 medium red onions (chopped)",
-      "1 kilo Chicken, (tinola cut)",
-      "1/4 Cup fish sauce (patis)",
-      "1 teaspoon ground black pepper (to taste)",
-      "1 medium size green papaya (sliced)",
-      "1 Cup water",
-      "2 tablespoons white vinegar",
-      "1  chicken bouillon cube",
-      "1 50-gram pack coconut milk (gata) powder (dissolved in 1 cup water)",
-      "4 pieces",
-      "1 bunch malunggay leaves"
-    ],
-    "instructions": [
-      "In a large pan over medium heat, preheat oil. Saute the garlic until golden brown. Add ginger then onions. When onions have turned translucent, add your chicken. Add patis and ground black pepper. Stir well together then cover. Cook until chicken turns golden brown, about 10 minutes.",
-      "Pierce the chicken with a fork to make sure that the chicken is cooked all the way through. Then, add green papaya, water, and vinegar. Stir in chicken bouillon cube and cover. When your mixture starts boiling, check if the green papaya is cooked by poking it with a fork. (It should easily go through.) Once the green papaya is cooked, add your gata mixture.",
-      "Once the mixture boils again, add your siling pangsigang and let simmer until the sauce has slightly thickened. Spread your malunggay leaves without mixing on top. Let it cook for 15 seconds and then remove from heat. Serve hot with patis and calamansi as dipping sauce."
-    ],
-    "ingredientNames": [
-      "vegetable oil",
-      "ginger",
-      "chicken",
-      "green papaya",
-      "chicken bouillon cube",
-      "50 coconut milk powder",
-      "malunggay leave"
-    ]
-  },
-  {
-    "id": "lumpiang-sariwa-recipe",
-    "name": "Lumpiang Sariwa Recipe",
-    "prepTime": "1 hour 30 minutes",
-    "cookTime": "30 minutes",
-    "totalTime": "2 hours",
-    "servings": 7,
-    "ingredients": [
-      "2 tablespoons vegetable oil (for sauteing)",
-      "1/2 head Garlic (minced)",
-      "1/2 Cup red onions (minced)",
-      "1/8 kilo ground pork",
-      "Salt (to taste)",
-      "ground black pepper (to taste)",
-      "1 medium singkamas (jicama) (diced)",
-      "1 medium Sweet Potato (diced)",
-      "1  medium carrot (grated)",
-      "1 200-gram pack firm tofu (diced)",
-      "1 Cup green beans (Baguio beans) (cut into 1- inch pieces)",
-      "1 teaspoon chicken-flavored liquid seasoning",
-      "2 1/2 tablespoons cornstarch",
-      "3 cups water",
-      "6 tablespoons Soy Sauce",
-      "5 tablespoons brown sugar",
-      "1/4 Cup peanut butter",
-      "6  large eggs",
-      "1 1/2 cups water",
-      "1/4 teaspoon Salt",
-      "1 1/2 cups cornstarch",
-      "1 bunch iceberg or curly lettuce (leaves separated)",
-      "1/2 head Garlic (minced)",
-      "2 cups roasted peanuts (crushed)"
-    ],
-    "instructions": [
-      "Make the filling: In a large pan or wok over medium heat, preheat oil. Saute garlic, onions, and ground pork together. Add salt and pepper. When pork has lightly browned, add singkamas and sweet potatoes, and keep stirring. When sweet potatoes are slightly soft, add carrots and firm tofu. Mix well. Add Baguio beans. Add liquid seasoning and stir until Baguio beans are half cooked and mixture has dried. Remove from heat and transfer to a bowl. Set aside.",
-      "Make the sauce: In a small casserole pan over medium heat, dissolve cornstarch in water. Add soy sauce and brown sugar. Continue stirring until mixture starts to boil. Lower the heat and stir in peanut butter. Keep on stirring and turn off the heat once mixture has slightly thickened. Set aside to cool.",
-      "Make the lumpia wrapper: Whisk together eggs, water, and salt. Whisk in cornstarch. Set aside. Very lightly grease a non-stick pan and preheat on medium-low heat. Working quickly, pour 1/4 cup of the lumpia wrapper mixture into the pan and immediately swirl the batter to cover the entire surface of the pan. Cook for a minute or two or until edges dry and lift from the pan. Place a plate over the pan and flip to remove from the pan. Repeat with the rest of the mixture. Pile all finished wrappers onto another plate.",
-      "To assemble: Place one lumpia wrapper on a plate. Place a piece of lettuce at its center, with the curly edges at the top. Spread 1/2 cup of the filling onto the lettuce, forming a log shape, leaving two inches at the bottom free. Fold the bottom two inches of the wrapper up. Fold one side of the wrapper over the filling. Fold the other side of the wrapper over the filling and the wrapper fold, and then tuck the top underneath the fold to secure the wrapper. Gently transfer onto a serving plate. Repeat with the remaining filling and wrappers.",
-      "Serve immediately with peanut sauce, freshly minced garlic, and ground peanuts on the side."
-    ],
-    "ingredientNames": [
-      "vegetable oil",
-      "pork",
-      "singkamas",
-      "sweet potato",
-      "carrot",
-      "200 firm tofu",
-      "sitaw",
-      "liquid",
-      "cornstarch",
-      "brown sugar",
-      "peanut butter",
-      "egg",
-      "curly lettuce leave",
-      "peanut"
     ]
   },
   {
@@ -53595,41 +51619,6 @@
       "chili garlic sauce",
       "squid ink",
       "squid",
-      "labuyo"
-    ]
-  },
-  {
-    "id": "squid-sisig-recipe",
-    "name": "Squid Sisig Recipe",
-    "prepTime": "20 minutes",
-    "cookTime": "10 minutes",
-    "totalTime": "30 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons canola oil",
-      "1 Small red onion (peeled, chopped)",
-      "3 cloves Garlic (peeled, chopped)",
-      "1 Small green bell pepper (seeded, cubed small)",
-      "1 Small red bell pepper (seeded, cubed small)",
-      "1/2 kilo squid (cleaned, cut into bite-sized pieces)",
-      "1 teaspoon hot sauce",
-      "2 teaspoons liquid seasoning (or to taste)",
-      "1 tablesooon oyster sauce",
-      "2  siling labuyo (or to taste)"
-    ],
-    "instructions": [
-      "In a medium frying pan over medium heat, heat oil. Add garlic and onions and saute until just softened.",
-      "Add peppers and squid. Stir.",
-      "Add remaining ingredients: hot sauce, liquid seasoning, oyster sauce, and siling labuyo. Stir to toss and coat the squid and peppers until just cooked through.",
-      "Transfer to a sizzling hot plate, if desired, and serve immediately."
-    ],
-    "ingredientNames": [
-      "canola oil",
-      "bell pepper",
-      "squid",
-      "hot sauce",
-      "liquid",
-      "tablesooon oyster sauce",
       "labuyo"
     ]
   },
@@ -54837,36 +52826,6 @@
     ]
   },
   {
-    "id": "dinuguan-recipe",
-    "name": "Dinuguan Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "40 minutes",
-    "totalTime": "55 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1 kilo pork (diced with the fat separated from the meat)",
-      "2 cups water",
-      "1 tablespoon Garlic (crushed)",
-      "salt and pepper (to taste)",
-      "2 pieces birds eye chilies (siling labuyo), (chopped)",
-      "1 1/2 cups pigs blood",
-      "1/2 Cup Iloko vinegar (sukang Iloko)"
-    ],
-    "instructions": [
-      "Place pork fat in a pan and cover with enough water. Boil until all the water has evaporated and the pork fat is rendered.",
-      "Add garlic and saute in the oil. Continue cooking until the pork fats are crisp.",
-      "Season meat with salt and pepper then add to the pan. Cover with enough water. Put the chili in and cook until all the liquid has evaporated. Fry the meat for a few minutes.",
-      "In a bowl, mix pig's blood with vinegar and a pinch of salt. Strain then pour over the meat. Simmer until meat is tender and sauce is slightly thick. Season to taste. Serve warm."
-    ],
-    "ingredientNames": [
-      "the meat",
-      "salt and pepper",
-      "chily",
-      "pigs blood",
-      "iloko vinegar"
-    ]
-  },
-  {
     "id": "filipino-chicken-inasal-recipe",
     "name": "Filipino Chicken Inasal Recipe",
     "prepTime": "1 hour 15 minutes",
@@ -55375,40 +53334,6 @@
     ]
   },
   {
-    "id": "bicol-express-recipe",
-    "name": "Bicol Express Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "30 minutes",
-    "totalTime": "45 minutes",
-    "servings": 6,
-    "ingredients": [
-      "3 to 4 tablespoons cooking oil",
-      "6 cloves Garlic (finely chopped)",
-      "1 large onion (thinly sliced)",
-      "1 thumb-sized piece ginger (finely chopped)",
-      "1/2 kilo leftover adobo",
-      "1 tablespoon shrimp paste",
-      "1 250-ml can coconut cream",
-      "2 medium tomatoes (chopped into cubes)",
-      "12 to 15  green finger chilies (sliced)",
-      "3 to 5  birds eye chili (siling labuyo) (sliced)"
-    ],
-    "instructions": [
-      "Heat oil in a pot over medium heat. Saute garlic, onion, and ginger until fragrant.",
-      "Add leftover adobo and shrimp paste. Simmer for 3 to 5 minutes.",
-      "Add coconut cream and continue simmering for 10 minutes.",
-      "Add tomatoes and chilies. Remove from heat and serve immediately."
-    ],
-    "ingredientNames": [
-      "ginger",
-      "leftover adobo",
-      "cream",
-      "tomato",
-      "green finger chili",
-      "labuyo"
-    ]
-  },
-  {
     "id": "beef-short-ribs-adobo-with-coconut-cream-recipe",
     "name": "Beef Short Ribs Adobo with Coconut Cream Recipe",
     "prepTime": "20 minutes",
@@ -55544,55 +53469,6 @@
       "prawn",
       "malunggay",
       "finger chili"
-    ]
-  },
-  {
-    "id": "beef-kaldereta-recipe",
-    "name": "Beef Kaldereta Recipe",
-    "prepTime": "20 minutes",
-    "cookTime": "2 hours",
-    "totalTime": "3 hours",
-    "servings": 4,
-    "ingredients": [
-      "1 tablespoon cooking oil (plus more, for frying)",
-      "1 kilo beef short ribs (sliced into 2-inch pieces)",
-      "2 tablespoons Garlic (crushed)",
-      "1 Cup Onions (chopped)",
-      "1 1/4 cups Tomato sauce",
-      "2 tablespoons tomato paste",
-      "1 teaspoon Salt",
-      "1/2 teaspoon ground black pepper (or to taste)",
-      "2 teaspoons Fish sauce (or more to taste)",
-      "2  bay leaves",
-      "1 Cup water",
-      "2 tablespoons peanut butter",
-      "1 Cup coconut milk",
-      "3 medium Potatoes (sliced into 2-inch cubes)",
-      "1/3 Cup pimiento strips",
-      "1 to 3  bird's eye chilies (siling labuyo), (Optional)",
-      "2 medium carrots (cubed)",
-      "1/2 Cup green olives (pitted)"
-    ],
-    "instructions": [
-      "Heat oil in a heavy saucepan over medium to high heat. Working in batches, sear the short ribs on all sides. Set aside.",
-      "Add onions and garlic. Saute until just softened.",
-      "Return beef to the pan. Stir and season with salt, pepper, and fish sauce. Add bay leaves.",
-      "Add water, peanut butter, and coconut milk. Bring to a gentle simmer. Lower heat to the lowest possible setting. Cover the pan and simmer until the meat is fork-tender, about 11/2 to 2 hours. Make sure to stir mixture every 15 minutes to avoid a burnt bottom. If needed, add a little water so it doesn't dry out.",
-      "Fry the chopped potatoes and carrots until golden.",
-      "Once the meat is tender, add potatoes, carrots, pimiento slices, olives and chilies, if using. Continue cooking until the vegetables are cooked through. Adjust the seasoning with a little salt or fish sauce, if necessary."
-    ],
-    "ingredientNames": [
-      "beef short rib",
-      "tomato sauce",
-      "tomato paste",
-      "bay leave",
-      "peanut butter",
-      "coconut milk",
-      "potato",
-      "pimiento",
-      "bird's eye chily",
-      "carrot",
-      "green olive"
     ]
   },
   {
@@ -56054,40 +53930,6 @@
       "whole chicken",
       "coconut cream",
       "green chily"
-    ]
-  },
-  {
-    "id": "sinampalukang-manok-recipe",
-    "name": "Sinampalukang Manok Recipe",
-    "prepTime": "10 minutes",
-    "cookTime": "30 minutes",
-    "totalTime": "40 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons cooking oil",
-      "1 medium red onion (sliced)",
-      "2 cloves Garlic",
-      "1 1-inch ginger (sliced)",
-      "1 kilo whole chicken (cut into pieces)",
-      "3 ripe tomatoes (sliced)",
-      "1 tablespoon fish sauce (patis)",
-      "5 cups water",
-      "3 pieces green chilies (siling pangsigang)",
-      "1 Cup tamarind leaves",
-      "Salt (to taste)",
-      "Pepper (to taste)"
-    ],
-    "instructions": [
-      "In a pot over medium heat, heat oil. Add onions, garlic, and ginger and saute. Add chicken and cook, until juices run clear. Add tomatoes and let it cook for 5 minutes.",
-      "Add fish sauce stirring occasionally, for about 2 to 3 minutes. Add water. Lower heat, cover, and simmer until chicken is cooked through.",
-      "Add green chilies and tamarind leaves.Pour tamarind base powder, stirring to dissolve. Season with salt to taste. Serve warm."
-    ],
-    "ingredientNames": [
-      "1 ginger",
-      "whole chicken",
-      "tomato",
-      "green chily",
-      "tamarind leave"
     ]
   },
   {
@@ -56579,38 +54421,6 @@
     ]
   },
   {
-    "id": "lechon-sisig-recipe",
-    "name": "Lechon Sisig Recipe",
-    "prepTime": "5 minutes",
-    "cookTime": "20 minutes",
-    "totalTime": "25 minutes",
-    "servings": 2,
-    "ingredients": [
-      "2 tablespoons Oil",
-      "1 medium red onion (peeled, diced)",
-      "1 slab Pork belly (lechon kawali cut (around 1/2 kg), tenderized, cubed)",
-      "2 tablespoons liquid seasoning",
-      "1 teaspoon Calamansi Juice",
-      "3 pieces siling labuyo (chopped)",
-      "2 large eggs",
-      "calamansi (halved, to serve)",
-      "ground black pepper (to taste)"
-    ],
-    "instructions": [
-      "Heat oil in a large cast iron pan over medium heat. Once hot, add half the onion and cook, stirring, until softened. Add chopped pork. Saute, stirring, until heated through and sizzling.",
-      "Season with liquid seasoning, calamansi juice, and ground black pepper. Stir in remaining onion and sili. Remove from pan and onto a plate. Set aside.",
-      "In the same pan, fry eggs sunny-side up. Top sisig with fried eggs, and serve with calamansi on the side.\r\n \r\nRecipe originally published in the March 2017 issue of Good Housekeeping Philippines."
-    ],
-    "ingredientNames": [
-      "slab pork belly lechon kawali",
-      "liquid",
-      "calamansi juice",
-      "labuyo",
-      "egg",
-      "calamansi"
-    ]
-  },
-  {
     "id": "lechon-pancit-recipe",
     "name": "Lechon Pancit Recipe",
     "prepTime": "10 minutes",
@@ -56976,44 +54786,6 @@
       "saba banana",
       "coconut cream",
       "jackfruit"
-    ]
-  },
-  {
-    "id": "chicken-inasal-recipe",
-    "name": "Chicken Inasal Recipe",
-    "prepTime": "5 minutes",
-    "cookTime": "30 minutes",
-    "totalTime": "35 minutes",
-    "servings": 6,
-    "ingredients": [
-      "6 cloves Garlic (peeled, chopped)",
-      "2 tablespoons ginger (peeled, grated)",
-      "1/4 Cup Calamansi Juice",
-      "1 bunch lemongrass (tanglad) (bulb finely chopped)",
-      "1 whole Chicken (cut into 6 pieces)",
-      "bamboo sticks (for spearing)",
-      "1/4 Cup Oil",
-      "1 teaspoon anatto seeds (atsuete)",
-      "Salt (to taste)",
-      "Soy Sauce (to taste)",
-      "coconut sap vinegar (sukang tuba) (to serve)",
-      "siling labuyo (to serve)"
-    ],
-    "instructions": [
-      "In a large bowl, combine garlic, ginger, calamansi juice, and tanglad. Marinate chicken at least 30 minutes. Soak bamboo sticks in water.",
-      "Meanwhile, in a pan over medium heat, heat oil. Add atsuete seeds and cook, stirring occasionally, to release its color into the oil. Use a slotted spoon to remove and discard seeds.",
-      "Heat up a charcoal grill or preheat a grill pan over medium heat. Remove chicken from marinade. Season with salt and ground black pepper. Spear chicken with soaked bamboo sticks.",
-      "Brush chicken with atsuete oil. Place on the grill and cook until cooked through, basting with atsuete oil regularly. Serve with garlic rice, atsara, and a mixture of soy sauce, sukang tuba, and sili, if desired.\r\n\r\nRecipe originally published in the April 2017 issue of Good Housekeeping Philippines."
-    ],
-    "ingredientNames": [
-      "ginger",
-      "calamansi juice",
-      "lemongrass",
-      "whole chicken",
-      "bamboo",
-      "anatto seed",
-      "coconut sap vinegar",
-      "labuyo"
     ]
   },
   {
@@ -57620,54 +55392,6 @@
     ]
   },
   {
-    "id": "pesang-isda-recipe",
-    "name": "Pesang Isda Recipe",
-    "prepTime": "20 minutes",
-    "cookTime": "25 minutes",
-    "totalTime": "45 minutes",
-    "servings": 4,
-    "ingredients": [
-      "4 pieces (about 500 grams each) white fish steaks (like maya-maya, cleaned)",
-      "Salt",
-      "1 tablespoon vegetable oil",
-      "5 cloves Garlic (peeled and crushed)",
-      "1 Small white onion (sliced)",
-      "2 pieces ginger (Thumb-sized, peeled sliced into thin rounds)",
-      "4 to 5 cups water (or rice washing)",
-      "patis (fish sauce)",
-      "6 to 8  black peppercorns",
-      "1 small head cabbage (cleaned and quartered)",
-      "1 bunch Baguio pechay (cleaned and ends removed)",
-      "4 stalks green onions (trimmed and cut into 1/2-inch pieces)",
-      "1 1/2 tablespoons vegetable oil",
-      "1 (250-gram) block firm tofu (tokwa) (or fermented soybean (tahure), mashed)",
-      "5 cloves Garlic (peeled and crushed)",
-      "1  red onion (small, sliced)",
-      "5  red native tomatoes (medium, sliced)",
-      "Soy Sauce (to taste)"
-    ],
-    "instructions": [
-      "Rub fish with salt. Set aside for about 10 minutes.",
-      "Heat oil in a large pot over medium heat. Saute garlic, onions, and ginger until onions are translucent.",
-      "Add fish and water or rice washing. Boil for about 10 minutes. Season with fish sauce, salt, and black peppercorns. Simmer for about 5 minutes.",
-      "Add cabbage, pechay, and green onions. Simmer for 3 minutes or until vegetables are slightly wilted but still crisp.",
-      "Taste and adjust seasoning. Remove from heat and transfer to a serving bowl.",
-      "Make the dipping sauce: Heat oil in a pan over medium heat. Saute mashed tofu, garlic, onions, and tomatoes until tofu is soft. Season with soy sauce to give tofu a light brown color. Transfer to a bowl and serve as a dipping sauce on the side."
-    ],
-    "ingredientNames": [
-      "white fish steak",
-      "vegetable oil",
-      "thumb sized",
-      "rice water",
-      "black peppercorn",
-      "cabbage",
-      "baguio pechay",
-      "stalks green onion",
-      "block firm tofu",
-      "red native tomato"
-    ]
-  },
-  {
     "id": "laing-recipe",
     "name": "Laing Recipe",
     "prepTime": "15 minutes",
@@ -58203,38 +55927,6 @@
       "canola oil",
       "pork pigue",
       "chili garlic sauce"
-    ]
-  },
-  {
-    "id": "pork-tinola-recipe",
-    "name": "Pork Tinola Recipe",
-    "prepTime": "10 minutes",
-    "cookTime": "40 minutes",
-    "totalTime": "50 minutes",
-    "servings": 6,
-    "ingredients": [
-      "2 tablespoonsq canola oil",
-      "1 Small red onion (peeled, quartered)",
-      "1 1-inch piece ginger (peeled, cut into sticks)",
-      "1/2 kilo pork pigue (cubed)",
-      "4 cups water (hugas bigas)",
-      "2 pieces chayote (or 1 green papaya, peeled, cut into wedges)",
-      "1 tablespoons patis (or tobaaste)",
-      "1 Cup malunggay leaves",
-      "ground black pepper (to taste)"
-    ],
-    "instructions": [
-      "In a medium-size pressure cooker over medium heat, heat oil. Saute onion and ginger until fragrant.",
-      "Add pork cubes. Lightly brown pork pieces on all sides. Pour in hugas bigas or just enough water to cover 1 inch over the meat. Bring to a boil, then simmer, skimming off scum as it rises to the surface. Cover, then lock lid; simmer 20 minutes or until just tender. Release pressure before opening pot.",
-      "Add chayote (or papaya). Bring back to a boil, and simmer only until vegetables are tender. Season liquid with patis, to taste. Stir in malunggay leaves just before serving. Serve with steamed rice while hot. Recipe originally published in the April 2016 issue of Good Housekeeping."
-    ],
-    "ingredientNames": [
-      "tablespoonsq canola oil",
-      "1 ginger",
-      "pork pigue",
-      "green papaya",
-      "tobaaste",
-      "malunggay leave"
     ]
   },
   {
@@ -59154,48 +56846,6 @@
     ]
   },
   {
-    "id": "sinigang-na-salmon-recipe",
-    "name": "Sinigang na Salmon Recipe",
-    "prepTime": "20 minutes",
-    "cookTime": "40 minutes",
-    "totalTime": "1 hour",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons vegetable oil (divded)",
-      "2 medium onion (chopped)",
-      "3 tablespoons Garlic (minced)",
-      "1 thumb-sized piece ginger (chopped)",
-      "3 native tomatoes (chopped)",
-      "1/2 Cup bottled tamarind pulp (or 1 small sachet sinigang na sampaloc mix)",
-      "3 tablespoons miso paste (local)",
-      "500 Grams salmon (use salmon steaks)",
-      "1 medium radish (labanos) (sliced)",
-      "5  green finger chili (siling pangsigang) (or to taste)",
-      "1/2 Cup cilantro (wansoy) (chopped, plus extra to garnish)",
-      "Salt (to taste)",
-      "black pepper (to taste)",
-      "fish sauce (patis) (to taste)",
-      "2 bunches Mustard Leaves (Mustasa)"
-    ],
-    "instructions": [
-      "Heat oil in a heavy-bottomed pot. Saute onions, garlic, and ginger just until fragrant.",
-      "Add tomatoes and saute until soft. Add 4 to 5 cups water and simmer. Add remaining ingredients except mustard greens. Simmer over low heat until fish is cooked, about 10 to 15 minutes. Season with salt, pepper, and fish sauce.",
-      "Once fish is almost cooked, add mustard greens and cook for about 2 minutes. Top with more cilantro. Serve hot."
-    ],
-    "ingredientNames": [
-      "vegetable oil",
-      "ginger",
-      "native tomato",
-      "sinigang na sampaloc mix",
-      "miso paste",
-      "salmon steak",
-      "radish",
-      "green finger chili",
-      "cilantro",
-      "mustard leave"
-    ]
-  },
-  {
     "id": "laing-with-crispy-shrimp-recipe",
     "name": "Laing with Crispy Shrimp Recipe",
     "prepTime": "15 minutes",
@@ -59897,44 +57547,6 @@
     ]
   },
   {
-    "id": "ginataang-gulay-recipe",
-    "name": "Ginataang Gulay Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "40 minutes",
-    "totalTime": "55 minutes",
-    "servings": 8,
-    "ingredients": [
-      "500 Grams squash (kalabasa) (peeled and cut into 2-inch cubes, about 3 cups)",
-      "2 tablespoons vegetable oil (divided)",
-      "Salt (to taste)",
-      "Pepper (to taste)",
-      "5 medium eggplant",
-      "1 Cup red onion (diced)",
-      "1 head Garlic (sliced, divided)",
-      "3 tablespoons ginger (finely chopped)",
-      "2  siling labuyo (birds eye chili)",
-      "200 Grams yard-long beans (sitaw) (sliced into 3-inch pieces, about 2 cups)",
-      "1 1/2 cups coconut milk (gata) (preferably fresh)"
-    ],
-    "instructions": [
-      "Preheat oven to 425 degrees.",
-      "Toss squash with 1 tablespoon oil. Season with pinches of salt and pepper. Spread on a baking sheet and roast for 30 minutes or until golden brown. Set aside.",
-      "Prick eggplants all over with a fork. Grill over coal or directly on the flames of a gas stove, turning occasionally, until skin turns black. Set aside and let cool. Peel and cut into 1-inch cubes.",
-      "Heat remaining oil in a pot over medium heat. Saute onions with pinches of salt and pepper until onions are translucent, about 5 minutes. Add half the garlic, ginger, chilies; season with salt and pepper. Cook for 3 to 4 minutes.",
-      "Add beans and 1/4 cup water, scraping the bottom of the pot. Cover and cook for about 3 minutes or until beans turn vibrant green.",
-      "Add eggplant, squash, coconut milk, and 1/4 to 1/2 cup water. Bring to a simmer and season with salt and pepper. Stir in the rest of the garlic. Serve immediately."
-    ],
-    "ingredientNames": [
-      "2 cube",
-      "vegetable oil",
-      "eggplant",
-      "ginger",
-      "labuyo",
-      "sitaw",
-      "coconut milk"
-    ]
-  },
-  {
     "id": "pinoy-eggs-benedict-recipe",
     "name": "Pinoy Eggs Benedict Recipe",
     "prepTime": "10 minutes",
@@ -60137,39 +57749,6 @@
     "ingredientNames": [
       "bacon",
       "long bean"
-    ]
-  },
-  {
-    "id": "adobong-kangkong-recipe",
-    "name": "Adobong Kangkong Recipe",
-    "prepTime": "5 minutes",
-    "cookTime": "15 minutes",
-    "totalTime": "20 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1 Small white onion (thinly sliced)",
-      "6 to 7 cloves Garlic (minced)",
-      "1 tablespoon cooking oil",
-      "100 Grams Chicken (sliced into 1/4-inch-thick strips)",
-      "1/4 Cup Soy Sauce",
-      "1/2 Cup Vinegar",
-      "1/2 Cup water",
-      "1 bundle kangkong (water spinach) leaves",
-      "1 native red tomatoes (diced)",
-      "1/2 Cup kesong puti (white cheese) (cubed)",
-      "1  Salted Egg (itlog na maalat) (diced (optional))"
-    ],
-    "instructions": [
-      "Saute white onion and garlic in oil in a saucepot until browned and fragrant. Add chicken thigh fillets; cook for 1 minute.",
-      "Add soy sauce, vinegar, and water; simmer until reduced to half. Add stems (3-inch lengths) from 1 bundle kangkong; cook for 1 minute. Add leaves; cook for a few seconds.",
-      "Top with native tomato and kesong puti. You can add 1 salted egg, if desired."
-    ],
-    "ingredientNames": [
-      "1 4 thick",
-      "kangkong",
-      "native red tomatoes",
-      "kesong puti",
-      "egg"
     ]
   },
   {
@@ -60449,44 +58028,6 @@
       "ginger",
       "coconut sap vinegar",
       "kasim"
-    ]
-  },
-  {
-    "id": "lechon-paksiw-recipe",
-    "name": "Lechon Paksiw Recipe",
-    "prepTime": "3 minutes",
-    "cookTime": "20 minutes",
-    "totalTime": "23 minutes",
-    "servings": 2,
-    "ingredients": [
-      "500 g leftover lechon",
-      "2 tablespoons canola oil",
-      "2 tablepoons white onion (chopped)",
-      "4 pieces Garlic (peeled and crushed)",
-      "1/2 tablespoon ginger (sliced)",
-      "1 piece laurel leaf",
-      "1/2 tablespoon peppercorns",
-      "2 tablespoons Vinegar",
-      "1 Cup lechon sauce",
-      "1/2 Cup water",
-      "1 teaspoon brown sugar",
-      "1 teaspoon Soy Sauce",
-      "Salt (to season)"
-    ],
-    "instructions": [
-      "Heat canola oil over medium heat in a pot. Saute onions, garlic, ginger, laurel leaf, and peppercorns for 1 minute. Add the vinegar and allow to boil for 2 minutes. Add the lechon and cook for another 2 minutes.",
-      "Add the lechon sauce, water, brown sugar, and soy sauce. Bring to a boil. Simmer over low heat for 15 minutes. Season to taste as desired."
-    ],
-    "ingredientNames": [
-      "leftover lechon",
-      "canola oil",
-      "tablepoons onion",
-      "ginger",
-      "laurel leaf",
-      "peppercorn",
-      "lechon sauce",
-      "brown sugar",
-      "season"
     ]
   },
   {
@@ -60850,37 +58391,6 @@
       "cabbage",
       "bell pepper",
       "white rice"
-    ]
-  },
-  {
-    "id": "pork-asado-recipe",
-    "name": "Pork Asado Recipe",
-    "prepTime": "10 minutes",
-    "cookTime": "45 minutes",
-    "totalTime": "55 minutes",
-    "servings": 2,
-    "ingredients": [
-      "1 kilo pork (use pork chops or spare ribs)",
-      "1 Cup water",
-      "2 tablespoons Soy Sauce",
-      "1/2 Cup brown sugar",
-      "1 tablespoon Salt",
-      "1 tablespoon peppercorns",
-      "2 pieces bay leaf",
-      "5 cloves Garlic (minced)",
-      "3 pieces star anise"
-    ],
-    "instructions": [
-      "In a big pot, boil pork and ingredients and let it simmer until pork is tender and cooked.",
-      "Boil over low fire until sauce thickens for about 30 minutes. Let the meat rest for around 10 minutes.",
-      "Slice the pork pieces and transfer to a serving plate. Pour sauce over the pork pieces and serve warm."
-    ],
-    "ingredientNames": [
-      "spare rib",
-      "brown sugar",
-      "peppercorn",
-      "bay leaf",
-      "star anise"
     ]
   },
   {
@@ -61816,33 +59326,6 @@
     ]
   },
   {
-    "id": "ginataang-monggo-recipe",
-    "name": "Ginataang Monggo Recipe",
-    "prepTime": "5 minutes",
-    "cookTime": "40 minutes",
-    "totalTime": "45 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1/3 Cup yellow monggo beans (mung beans) (dry roasted on a pan)",
-      "1 1/2 cups coconut milk (gata)",
-      "1/2 Cup coconut cream (kakang gata)",
-      "1/2 Cup bigas malagkit (sticky rice) (rinsed)",
-      "3/4 cups white sugar",
-      "1/4 to 1/2 Cup water (as needed)"
-    ],
-    "instructions": [
-      "Pound beans on a mortar and pestle until roughly ground.",
-      "Boil coconut milk and coconut cream together in a pot. Add the sticky rice and the ground monggo beans and let simmer, while constantly stirring, for about 30 minutes or so, or until the rice and the monggo are cooked as desired..",
-      "Sweeten with sugar. Water may be added if consistency gets too thick. Serve hot"
-    ],
-    "ingredientNames": [
-      "yellow monggo bean",
-      "coconut milk",
-      "coconut cream",
-      "bigas malagkit"
-    ]
-  },
-  {
     "id": "spicy-chicken-in-gata-recipe",
     "name": "Spicy Chicken in Gata Recipe",
     "prepTime": "10 minutes",
@@ -62394,40 +59877,6 @@
       "green langka",
       "sea salt",
       "labuyo"
-    ]
-  },
-  {
-    "id": "pancit-miki-guisado-recipe",
-    "name": "Pancit Miki Guisado Recipe",
-    "prepTime": "30 minutes",
-    "cookTime": "1 hour 30 minutes",
-    "totalTime": "2 hours",
-    "servings": 8,
-    "ingredients": [
-      "2 tablespoons cooking oil",
-      "1/4 kilo pork (sliced)",
-      "2 cloves Garlic (chopped)",
-      "1 medium onion (sliced)",
-      "1/2 teaspoon Salt",
-      "1/2 teaspoon black pepper",
-      "5 tablespoons Soy Sauce",
-      "1 tabespoon oyster sauce",
-      "2 cups cabbage",
-      "1 Cup carrot (julienned)",
-      "1 kilo miki noodles"
-    ],
-    "instructions": [
-      "Heat oil in a wok. Add the pork belly and cook until the fat comes out. Stir in the garlic and onions and cook until slightly brown.",
-      "Add salt, pepper, soy sauce, and oyster sauce. Stir and cook for 6 to 8 minutes. Add a bit of water if sauce is too dry.",
-      "Add the cabbage and carrots. Cook vegetables for 3 to 5 minutes.",
-      "Add the miki noodles, and then saute. Cook for another 3 minutes. Then transfer to a serving dish."
-    ],
-    "ingredientNames": [
-      "pork",
-      "tabespoon oyster sauce",
-      "cabbage",
-      "carrot",
-      "miki noodle"
     ]
   },
   {
@@ -63240,43 +60689,6 @@
     ]
   },
   {
-    "id": "chicken-inasal-recipe",
-    "name": "Chicken Inasal Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "30 minutes",
-    "totalTime": "45 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1 thumb-sized piece ginger",
-      "4 tablespoons Garlic (chopped)",
-      "1 2-inch piece turmeric (luyang dilaw)",
-      "6 stalks lemongrass (tanglad) (white, fleshy part only)",
-      "2 tablespoons sea salt",
-      "1/2 teaspoon Achuete Powder (annatto powder)",
-      "1 1/2 teaspoons black pepper",
-      "2 tablespoons coconut oil (plus extra for brushing)",
-      "1 tablespoon Calamansi Juice",
-      "3 tablespoons pure vinegar (sukang tuba)",
-      "4  Chicken ((use fillets), bone-in, skinless)"
-    ],
-    "instructions": [
-      "Combine ginger, garlic, turmeric, lemongrass, salt, annatto powder, and pepper in a food processor; whiz into a paste.",
-      "Transfer paste to a large bowl. Add coconut oil, calamansi juice, and vinegar; mix well. Marinate chicken in mixture for at least 1 hour in the fridge.",
-      "Heat a grill pan. Brush with coconut oil. Remove excess marinade from chicken to prevent it from burning while cooking. Grill chicken over high heat until grill marks appear. Move to the cooler part of the grill; continue cooking for 8 to 10 minutes until cooked through, turning once or twice."
-    ],
-    "ingredientNames": [
-      "ginger",
-      "2 turmeric",
-      "stalks lemongrass white",
-      "sea salt",
-      "powder",
-      "coconut oil",
-      "calamansi juice",
-      "pure vinegar",
-      "chicken"
-    ]
-  },
-  {
     "id": "savory-sticky-rice-recipe",
     "name": "Savory Sticky Rice Recipe",
     "prepTime": "15 minutes",
@@ -63438,46 +60850,6 @@
     ]
   },
   {
-    "id": "arroz-caldo-recipe",
-    "name": "Arroz Caldo Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "1 hour",
-    "totalTime": "1 hour 15 minutes",
-    "servings": 6,
-    "ingredients": [
-      "1 tablespoon Oil",
-      "1 Small red onion (sliced thinly)",
-      "3 cloves Garlic (minced)",
-      "4 tablespoons fresh ginger (minced)",
-      "1 1/4 kilo Chicken (use breast part)",
-      "1 tablespoon fish sauce (patis)",
-      "7 cups water",
-      "1 Cup rice (uncooked)",
-      "Salt (to taste)",
-      "4  Egg ((hardboiled), peeled and halved)",
-      "fried garlic bits ((we used 1 head of garlic, peeled and minced))",
-      "1/4 Cup green onion (chopped)",
-      "calamansi (cut into wedges)",
-      "fish sauce (patis)"
-    ],
-    "instructions": [
-      "In a pot over medium heat, heat oil then add onions, ginger and garlic. Saute for 5 minutes or until the onions are translucent.",
-      "Add the chicken and cook, stirring constantly, until lightly browned and have rendered juices. Add fish sauce and continue to cook for around 1 to 2 minutes. Remove the chicken and set aside.",
-      "Add the 7 cups of water and bring to a boil. Add the rice and let it boil then simmer under medium heat. Season with salt and pepper to taste. Stir occasionally until the rice is softened.",
-      "While waiting for the rice to cook and soften, shred the chicken into pieces. Place the shredded chicken back into the pot. Stir and simmer for around 5 minutes.",
-      "Ladle onto bowls. Add boiled egg and garnish with green onions and toasted garlic. Serve hot with calamansi and additional fish sauce on the side."
-    ],
-    "ingredientNames": [
-      "ginger",
-      "breast part",
-      "rice",
-      "halved",
-      "fried garlic",
-      "green onion",
-      "calamansi"
-    ]
-  },
-  {
     "id": "nilagang-manok-boiled-chicken-soup-recipe",
     "name": "Nilagang Manok (Boiled Chicken Soup) Recipe",
     "prepTime": "15 minutes",
@@ -63502,40 +60874,6 @@
       "whole chicken",
       "potato",
       "chicken bouillon cube"
-    ]
-  },
-  {
-    "id": "bangus-sisig-recipe",
-    "name": "Bangus Sisig Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "15 minutes",
-    "totalTime": "30 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1/4 Cup unsalted butter",
-      "1 large red onion (chopped)",
-      "3 pieces green chili (siling tagalog) (sliced)",
-      "2 teaspoons ginger (minced)",
-      "1 large boneless bangus  (milkfish) ((fried), bones removed and flaked)",
-      "1/2 tablespoon mayonnaise",
-      "1/2 teaspoon black pepper",
-      "1 tablespoon Soy Sauce",
-      "1/2 teaspoon Salt",
-      "1 tablespoon red chili pepper (siling labuyo) ((labuyo or Thai chili, optional))"
-    ],
-    "instructions": [
-      "Melt butter in a large pan. Add the onion and cook for 3 minutes. Add the green chili and ginger and saute for 2 minutes.",
-      "Add the bangus flakes then saute until cooked.",
-      "Add the mayonnaise then season with soy sauce, salt, and black pepper.",
-      "Transfer to a serving plate. Then top with red chili, if desired."
-    ],
-    "ingredientNames": [
-      "butter",
-      "green chili",
-      "ginger",
-      "bangus",
-      "mayonnaise",
-      "red chili pepper"
     ]
   },
   {
@@ -63830,48 +61168,6 @@
     ]
   },
   {
-    "id": "fish-escabeche-recipe",
-    "name": "Fish Escabeche Recipe",
-    "prepTime": "10 minutes",
-    "cookTime": "30 minutes",
-    "totalTime": "40 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1 whole Maya-Maya (Grouper)",
-      "1 teaspoon Salt",
-      "1 teaspoon Pepper",
-      "1 tablespoon Flour (for dredging)",
-      "cooking oil (for deep-frying)",
-      "1 teaspoon Garlic",
-      "1 tablespoon ginger root (julienned)",
-      "2 medium red onion (sliced)",
-      "2 pieces green bell pepper (sliced into strips)",
-      "2 tablespoons cooking oil",
-      "2 cups water",
-      "1/4 Cup Vinegar",
-      "1/4 Cup brown sugar",
-      "2 tablespoons Soy Sauce",
-      "2 tablespoons cornstarch (dissolved in 3 tablespoons water)",
-      "1 medium carrot (julienned)"
-    ],
-    "instructions": [
-      "Rub the fish with salt and pepper. Dredge with flour and then deep-fry in very hot oil. Set aside.",
-      "In a wok, lightly saute garlic, ginger, onions, carrots, and bell peppers in oil.",
-      "Add the water, vinegar, sugar, soy sauce, and cornstarch. Simmer for about 5 minutes or until the starch is cooked and sauce is thick.",
-      "Place the fish on a platter and pour the sauce over the fish. Serve warm. READ THESE: MORE FISH RECIPES Easy Sweet and Sour Fish Recipe Crispy Whole Fish in Thai Sweet Chili Sauce Recipe"
-    ],
-    "ingredientNames": [
-      "whole maya",
-      "flour",
-      "deep frying",
-      "ginger root",
-      "bell pepper",
-      "brown sugar",
-      "cornstarch",
-      "carrot"
-    ]
-  },
-  {
     "id": "ginataang-galunggong-fish-cooked-in-coconut-milk-recipe",
     "name": "Ginataang Galunggong (Fish Cooked in Coconut Milk) Recipe",
     "prepTime": "10 minutes",
@@ -63895,38 +61191,6 @@
       "coconut milk",
       "lady finger green chilies",
       "1 ginger"
-    ]
-  },
-  {
-    "id": "dinakdakan-recipe",
-    "name": "Dinakdakan Recipe",
-    "prepTime": "10 minutes",
-    "cookTime": "1 hour 30 minutes",
-    "totalTime": "1 hour 40 minutes",
-    "servings": 6,
-    "ingredients": [
-      "1 kilo pig ears",
-      "1 kilo pig face (maskara)",
-      "1/4 kilo pigs brain",
-      "1 medium red onion (sliced)",
-      "6  Green Chili Pepper  (sliced)",
-      "4 tablespoons Vinegar (use Sukang Iloko)",
-      "Salt (to taste)",
-      "Pepper (to taste)"
-    ],
-    "instructions": [
-      "Pour 6 to 8 cups water in a cooking pot. Let boil. Add salt and pepper. Add-in the pig ears and face. Set the heat to low and continue to boil for 50 to 60 minutes or until meat is fork tender. Strain and set aside.",
-      "Boil the pig s brains using a strainer (or a plastic container to avoid brain from disintegrating) and cook for 10 minutes or until they turn white. Remove cooked brains from heat and set aside.",
-      "Heat the grill. Grill the ears and face for 4 to 6 minutes per side or until it turns a bit crisp, but not burnt.",
-      "Remove the grilled pig parts from the grill. Let it cool down and start chopping into bite-size pieces.",
-      "Combine pig s brain and vinegar in a mixing bowl. Season with salt and pepper. Add the ginger, chili, onion, and salt, if needed. Add the chopped pig s face and ears. Tansfer to a serving plate. [ArticleReco:{\"articles\":[\"10270\"]}]"
-    ],
-    "ingredientNames": [
-      "pig ear",
-      "pig face",
-      "pigs brain",
-      "green chili pepper",
-      "sukang iloko"
     ]
   },
   {
@@ -64314,39 +61578,6 @@
       "season",
       "vermicelli noodle",
       "finger chili"
-    ]
-  },
-  {
-    "id": "ginataang-langka-young-jackfruit-in-coconut-milk",
-    "name": "Ginataang Langka (Young Jackfruit in Coconut Milk)",
-    "prepTime": "30 minutes",
-    "cookTime": "45 minutes",
-    "totalTime": "1 hour 15 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1 kilo unripe jackfruit (langka) (sliced)",
-      "2 tablespoons cooking oil",
-      "5 cloves Garlic (minced)",
-      "1 tablespoon ginger",
-      "1 medium-sized onion (sliced)",
-      "3 tablespoons shrimp paste (bagoong alamang)",
-      "1/2 kilo pork ((use kasim), cut into 1/2-inch cubes)",
-      "3 cups fresh coconut milk (gata)",
-      "Salt (to taste)",
-      "5 pieces Red Pepper Chilies (Siling Labuyo) (sliced)"
-    ],
-    "instructions": [
-      "Place jackfruit in a saucepan and add enough water to cover. Boil for 15 minutes or until tender. Drain and set aside.",
-      "Add oil to a preheated pan. Saute garlic, ginger, and onions until soft and fragrant. Add shrimp paste and pork; cook for 5 minutes.",
-      "Add boiled jackfruit and coconut milk. Boil until sauce thickens.",
-      "Season with salt and pepper. Add sliced chilies and serve hot."
-    ],
-    "ingredientNames": [
-      "unripe jackfruit",
-      "ginger",
-      "1 2 cube",
-      "coconut milk",
-      "red pepper chily"
     ]
   },
   {
@@ -65173,52 +62404,6 @@
     ]
   },
   {
-    "id": "hototay-soup-recipe",
-    "name": "Hototay Soup Recipe",
-    "prepTime": "10 minutes",
-    "cookTime": "10 minutes",
-    "totalTime": "20 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons canola oil",
-      "2 tablespoos white onion (chopped)",
-      "1 tablespoon Garlic (chopped)",
-      "1/4 Cup Leeks (sliced)",
-      "150 Grams pork (sliced)",
-      "150 Grams Chicken ((use fillets), sliced)",
-      "1/4 Cup carrot (sliced)",
-      "4 pieces fresh shiitake mushrooms",
-      "6 pieces Chinese straw mushrooms",
-      "2 tablespoons wood ear mushrooms (tengang daga) (rehydrated)",
-      "6 cups water",
-      "1/2 cube chicken bouillon cube",
-      "1/2 Cup cabbage (sliced)",
-      "1  Egg",
-      "Salt (to taste)",
-      "kinchay (parsley) (for garnish)"
-    ],
-    "instructions": [
-      "Heat oil in a pot over medium high heat and saute onions, garlic, leeks and ginger for 1 minute. Add the chicken and the pork and continue to saute for another 1 to 2 minutes. Add the carrots and the mushrooms.",
-      "Pour water into the pot and bring to a boil, reduce heat and simmer for 5 minutes while continuously skimming scum off the top. Add the chicken bouillon cube and the cabbage then simmer for 2 minutes.",
-      "Season to taste with salt and pepper. Turn off the heat and add a fresh egg to the soup, mix well. Garnish with kinchay leaves."
-    ],
-    "ingredientNames": [
-      "canola oil",
-      "tablespoos onion",
-      "leek",
-      "pork",
-      "chicken",
-      "carrot",
-      "shiitake mushroom",
-      "chinese straw mushroom",
-      "wood ear mushroom",
-      "chicken bouillon cube",
-      "cabbage",
-      "egg",
-      "kinchay"
-    ]
-  },
-  {
     "id": "tinola-paella-recipe",
     "name": "Tinola Paella Recipe",
     "prepTime": "20 minutes",
@@ -65618,41 +62803,6 @@
     ]
   },
   {
-    "id": "pata-hamonado",
-    "name": "Pata Hamonado",
-    "prepTime": "20 minutes",
-    "cookTime": "1 hour 30 minutes",
-    "totalTime": "1 hour 50 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons vegetable oil",
-      "1 teaspoon Garlic (minced)",
-      "1 medium red onion (diced)",
-      "1 teaspoon peppercorns",
-      "1 kilo Ham Hock (Pata Front) (sliced into 2-inch thick pieces)",
-      "3 cups pineapple juice",
-      "2 cups water",
-      "3 tablespoons Soy Sauce",
-      "3 pieces bay leaf",
-      "3 tablespoons brown sugar",
-      "1 teaspoon Salt"
-    ],
-    "instructions": [
-      "Heat oil in a deep pot. Saute garlic and onion until garlic is fragrant and onion is translucent. Add peppercorns; mix well.",
-      "Add pata; sear on all sides for about 5 minutes. Pour in pineapple juice and water; bring to a boil.",
-      "Once boiling, add soy sauce and bay leaves. Lower heat, cover, and simmer for 60 to 90 minutes. Add more water, if needed.",
-      "Add brown sugar, stirring well to combine; season with salt. Allow some of the liquid to evaporate until sauce is thick and fat frompatahas been rendered."
-    ],
-    "ingredientNames": [
-      "vegetable oil",
-      "peppercorn",
-      "ham hock",
-      "pineapple juice",
-      "bay leaf",
-      "brown sugar"
-    ]
-  },
-  {
     "id": "royal-fish-fillets",
     "name": "Royal Fish Fillets",
     "prepTime": "5 minutes",
@@ -65771,38 +62921,6 @@
       "curry powder",
       "tulingan",
       "big cube"
-    ]
-  },
-  {
-    "id": "kinilaw-na-tuna",
-    "name": "Kinilaw na Tuna",
-    "prepTime": "20 minutes",
-    "cookTime": "20 minutes",
-    "totalTime": "40 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1/2 kilo sashimi-grade tuna",
-      "1 medium red onion (cubed)",
-      "5 pieces finger chilies (siling pangsigang) (sliced)",
-      "1/4 Cup Coconut Palm Vinegar",
-      "1/4 Cup Calamansi Juice",
-      "1 teaspoon brown sugar",
-      "Salt (to taste)",
-      "Pepper (to taste)",
-      "1 piece red chili pepper (siling labuyo) (chopped)"
-    ],
-    "instructions": [
-      "Combine tuna, onions, and chilies in a bowl.",
-      "Add palm vinegar, calamansi juice, and brown sugar, then season with salt and pepper to taste. add chopped chilies, if using.",
-      "Chill for at least 30 minutes before serving."
-    ],
-    "ingredientNames": [
-      "sashimi grade tuna",
-      "finger chili",
-      "coconut palm vinegar",
-      "calamansi juice",
-      "brown sugar",
-      "red chili pepper"
     ]
   },
   {
@@ -66578,41 +63696,6 @@
     ]
   },
   {
-    "id": "chicken-asado",
-    "name": "Chicken Asado",
-    "prepTime": "15 minutes",
-    "cookTime": "45 minutes",
-    "totalTime": "1 hour",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons cooking oil",
-      "4 cloves Garlic (minced)",
-      "1 medium onion (diced)",
-      "1 kilo Chicken (use bone-in chicken thighs)",
-      "3 tablespoons Soy Sauce",
-      "1 200-gram pack Tomato sauce",
-      "2 tablespoons sugar",
-      "1/2 teaspoon five-spice powder",
-      "4 pieces star anise",
-      "2 cups water",
-      "1/2 teaspoon Salt",
-      "1/4 teaspoon black pepper"
-    ],
-    "instructions": [
-      "Heat the cooking oil in a cooking pot. Saute garlic and onion until browned.",
-      "Add the chicken thighs and cook until browned.",
-      "Pour the soy sauce and tomato sauce, while stirring constantly. Add the 5-spice powder, star anise, and sugar.",
-      "Add 1 to 2 cups of water and let it boil over low heat for about 30 minutes or until the sauce thickens.",
-      "Season with salt and ground black pepper. Serve with warm rice.\r\n\r\nTIP: Do you have a lot of packets of ketchup from fastfood take-outs? You can use this to replace the tomato sauce in this recipe."
-    ],
-    "ingredientNames": [
-      "bone in chicken thigh",
-      "200 tomato sauce",
-      "powder",
-      "star anise"
-    ]
-  },
-  {
     "id": "krispy-palabok",
     "name": "Krispy Palabok",
     "prepTime": "5 minutes",
@@ -66726,38 +63809,6 @@
       "coconut milk",
       "calamansi juice",
       "rice"
-    ]
-  },
-  {
-    "id": "chicken-bicol-express",
-    "name": "Chicken Bicol Express",
-    "prepTime": "5 minutes",
-    "cookTime": "45 minutes",
-    "totalTime": "50 minutes",
-    "servings": 2,
-    "ingredients": [
-      "vegetable oil",
-      "1 medium white onion (chopped)",
-      "5 cloves Garlic (chopped finely)",
-      "30 Grams ginger (peeled and sliced)",
-      "2-3 tablespoons bagoong alamang",
-      "4-5  green finger chili (siling pangsigang) (sliced on the diagonal, plus more for garnish)",
-      "300 Grams Chicken (sliced into chunks)",
-      "1 250-ml can coconut milk (gata)"
-    ],
-    "instructions": [
-      "Heat a wok over medium-high heat. Add a couple of swirls of oil. When oil is hot, add onions, garlic, and ginger. Saute until onions are soft, translucent, and fragrant.",
-      "Addbagoongand chilies to the pan. Saute for about 2 to 3 minutes to allow the flavors to blend.",
-      "Add chicken to the pan and fry until seared, about 1 to 2 minutes.",
-      "Add coconut milk and simmer for 20 to 30 minutes or until chicken is tender and sauce is thick. Adjust seasoning, if needed, by adding a little morebagoong. Garnish with sliced chilies, if desired.TIP: Instead of chicken, try fish or shrimp if you want a seafood version, or vegetables if you want a vegetarian option. Don't forget to adjust the cooking time accordingly."
-    ],
-    "ingredientNames": [
-      "vegetable oil",
-      "ginger",
-      "shrimp paste shrimp paste",
-      "green finger chili",
-      "chicken",
-      "milk"
     ]
   },
   {
@@ -67084,49 +64135,6 @@
     ]
   },
   {
-    "id": "crispy-pata",
-    "name": "Crispy Pata",
-    "prepTime": "20 minutes",
-    "cookTime": "1 hour 20 minutes",
-    "totalTime": "7 hours 40 minutes",
-    "servings": 1,
-    "ingredients": [
-      "1  pork (cleaned and stray hairs removed)",
-      "1 250-ml bottle clear soda",
-      "3  bay leaf",
-      "5 cloves Garlic (smashed)",
-      "1 tablespoon sea salt (for seasoning)",
-      "1 teaspoon peppercorns",
-      "Garlic powder (to season)",
-      "vegetable oil (for shallow-frying)",
-      "1/4 Cup Vinegar",
-      "1 tablespoon Soy Sauce (or to taste)",
-      "1 teaspoon sugar",
-      "1/2 teaspoon black pepper",
-      "1 tablespoon red onion (chopped)",
-      "1  red chili pepper (siling labuyo) (chopped)"
-    ],
-    "instructions": [
-      "Make 3 deep slits on pork. Place pork in a deep casserole, together with soda, bay leaves, garlic, 1 tablespoon salt, and black peppercorns. Fill with water to cover pork. Bring to a boil then reduce to a simmer. Cook for 1 hour or until pork is fork tender.",
-      "Remove pork from casserole and discard water. Let pork cool on a wire rack.",
-      "Dry pork thoroughly with paper towels. Season generously with salt and garlic powder. Wrap tightly in plastic wrap and freeze overnight.",
-      "When ready to cook, heat oil in a deep, heavy-bottomed pot until oil registers 350 degrees on a thermometer. Carefully place frozen pork in pot. Cover pot with a lid or splatter guard (the oil will bubble and splatter). Fry 1 side for 10 minutes or until golden and crisp.",
-      "Meanwhile, make the dipping sauce: Combine all ingredients in a bowl. Stir until sugar dissolves. Taste to adjust seasoning.",
-      "Carefully turn pork to cook the other side. Cover pot and fry for another 10 minutes or until golden and crisp.",
-      "Drain crispy pata on paper towels to remove excess oil. Transfer to a platter and serve whole or remove crispypatafrom the bone and slice into 2-inch pieces. Serve immediately with dipping sauce on the side."
-    ],
-    "ingredientNames": [
-      "stray hair",
-      "250 bottle clear soda",
-      "bay leaf",
-      "sea salt",
-      "peppercorn",
-      "garlic powder",
-      "shallow frying",
-      "red chili pepper"
-    ]
-  },
-  {
     "id": "lumpiang-buko-togue",
     "name": "Lumpiang Buko-Togue",
     "prepTime": "15 minutes",
@@ -67355,44 +64363,6 @@
     ]
   },
   {
-    "id": "beef-pares-recipe",
-    "name": "Beef Pares Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "1 hour",
-    "totalTime": "1 hour 15 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons vegetable oil",
-      "2 tablespoons ginger (minced)",
-      "2 cloves Garlic (crushed)",
-      "1 medium onion (minced)",
-      "1 kilo Beef ((use brisket), cut into cubes)",
-      "1/4 Cup Soy Sauce",
-      "1 teaspoon black pepper",
-      "1/4 Cup sugar",
-      "4 cups water",
-      "1 piece beef cube",
-      "2 pieces star anise",
-      "3 tablespoons green onion (finely chopped)",
-      "Salt"
-    ],
-    "instructions": [
-      "In a pot, saute garlic and ginger until brown. Add the onions and cook until translucent.",
-      "Stir in the beef and cook for 5 minutes.",
-      "Add water, soy sauce, sugar, star anise, beef cube and bring to boil. Let it simmer for about 20 minutes on low heat or until meat is tender.",
-      "Season with salt and pepper. Let it simmer again until the sauce thickens.",
-      "Garnish with scallions. Serve atop a bowl of hot rice, if preferred."
-    ],
-    "ingredientNames": [
-      "vegetable oil",
-      "ginger",
-      "brisket",
-      "beef cube",
-      "star anise",
-      "green onion"
-    ]
-  },
-  {
     "id": "stir-fried-pork-and-peppers-recipe",
     "name": "Stir-Fried Pork and Peppers Recipe",
     "prepTime": "10 minutes",
@@ -67434,46 +64404,6 @@
       "eggplant",
       "garnish",
       "green onion"
-    ]
-  },
-  {
-    "id": "pork-afritada-recipe",
-    "name": "Pork Afritada Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "45 minutes",
-    "totalTime": "1 hour",
-    "servings": 5,
-    "ingredients": [
-      "2 tablespoons cooking oil",
-      "4 cloves Garlic (minced)",
-      "2 pieces onion (chopped)",
-      "1 kilo pork (cut into cubes)",
-      "2 medium Potatoes (cubed)",
-      "1 big carrot (cubed)",
-      "3 pieces Hotdog (sliced diagonally)",
-      "1 Pack Tomato sauce",
-      "1 teaspoon black pepper",
-      "1 Cup pork broth",
-      "1-2 Cups water",
-      "1 medium red bell pepper (sliced)",
-      "Salt (to taste)"
-    ],
-    "instructions": [
-      "Heat the cooking oil in a pan and saute the garlic and onions until browned.",
-      "Add the pork and saute until the pork is browned on all sides.",
-      "Pour the pork broth, water, and tomato sauce. Stir and simmer until the pork is tender (around 30 to 40 minutes).",
-      "Add the potatoes, hotdogs, and carrots and cook for 5 to 8 minutes.",
-      "Add the bell peppers and cook for 3 minutes.",
-      "Season with salt and pepper to taste."
-    ],
-    "ingredientNames": [
-      "cubes",
-      "potato",
-      "big carrot",
-      "hotdog",
-      "tomato sauce",
-      "pork broth",
-      "bell pepper"
     ]
   },
   {
@@ -68087,29 +65017,6 @@
       "pork blood",
       "brown sugar",
       "long green chily"
-    ]
-  },
-  {
-    "id": "daing-na-bangus-recipe",
-    "name": "Daing na Bangus Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "15 minutes",
-    "totalTime": "30 minutes",
-    "servings": 3,
-    "ingredients": [
-      "3 pieces boneless bangus (milkfish) (butterflied with skin-on)",
-      "1/2 Cup Vinegar",
-      "1 teaspoon Salt",
-      "1/4 teaspoon black pepper (freshly ground)",
-      "4 cloves Garlic (crushed)",
-      "4 tablespoons cooking oil"
-    ],
-    "instructions": [
-      "Marinate the boneless bangus in vinegar, salt, black pepper and crushed garlic for about an hour or overnight.",
-      "Heat oil in a medium-sized frying pan. Pan-fry the fish, skin side first for 4 to 5 minutes before turning the milkfish on the other side. Fry the other side for 4 to 5 minutes. Serve warm."
-    ],
-    "ingredientNames": [
-      "bangus"
     ]
   },
   {
@@ -68732,107 +65639,6 @@
     ]
   },
   {
-    "id": "pork-estofado-recipe",
-    "name": "Pork Estofado Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "45 minutes",
-    "totalTime": "1 hour",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons cooking oil",
-      "5 tablespoons Garlic (minced)",
-      "1 kilo pork (sliced)",
-      "1 Cup Tomato sauce",
-      "3/4 Cup Soy Sauce",
-      "3 tablespoons brown sugar",
-      "1 Cup water",
-      "3 pieces dried bay leaf",
-      "1 tablespoon peppercorns",
-      "1 1/2 Cup carrot (sliced)",
-      "1 Cup Potatoes (sliced into half-inch thick pieces)",
-      "Salt (to taste)"
-    ],
-    "instructions": [
-      "Saute garlic in a pan with oil.",
-      "Add the pork and cook for 10 minutes.",
-      "Add the tomato sauce, soy sauce, brown sugar, water, bay leaves and whole peppercorns. Reduce to a simmer for 20 minutes or until pork is tender.",
-      "Add the carrots and potatoes, cook for another 10 to 15 minutes.",
-      "Season with salt and let it simmer for 5 minutes."
-    ],
-    "ingredientNames": [
-      "pork",
-      "tomato sauce",
-      "brown sugar",
-      "dried bay leaf",
-      "peppercorn",
-      "carrot",
-      "half thick"
-    ]
-  },
-  {
-    "id": "lechon-kawali-recipe",
-    "name": "Lechon Kawali Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "1 hour 20 minutes",
-    "totalTime": "1 hour 35 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1 1/2 kilogram pork (use pork belly)",
-      "1 tablespoon fish sauce (patis)",
-      "Salt (to season)"
-    ],
-    "instructions": [
-      "Season the pork belly with fish sauce, salt and pepper.",
-      "Marinate for 20 minutes.",
-      "In a turbo broiler, place the pork in the middle of the pot with the skin side on top.",
-      "Set the timer to 40 minutes at 200C.",
-      "Check the pork from time to time. Once the pork is cooked, set the timer again to 20 minutes then increase the temperature to 250C. This will make the skin pop and crispy.",
-      "Chop while still hot and serve immediately."
-    ],
-    "ingredientNames": [
-      "pork",
-      "season"
-    ]
-  },
-  {
-    "id": "pork-menudo-recipe",
-    "name": "Pork Menudo Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "45 minutes",
-    "totalTime": "1 hour",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons cooking oil",
-      "3 cloves Garlic (minced)",
-      "1  onion (chopped)",
-      "1 kilo pork",
-      "1/2 Cup Soy Sauce",
-      "1 teaspoon sugar",
-      "3/4 Cup Tomato sauce",
-      "1 Cup water",
-      "2 to 3 pieces dried bay leaf",
-      "1/4 kilo pig liver",
-      "1 Cup Potatoes (diced)",
-      "1 Cup carrot (diced)",
-      "Salt (to taste)"
-    ],
-    "instructions": [
-      "In a saucepan, saute garlic and onion in oil.",
-      "Add the pork. Cook for 5 minutes.",
-      "Pour in soy sauce, sugar, tomato sauce and water and then add the bay leaves. Simmer for 30 minutes or until the pork is tender.",
-      "Add the the liver and cook for 5 minutes.",
-      "Add potatoes, carrots, then season with salt, and pepper. Stir and cook for 15 minutes. READ THESE: MORE MENUDO RECIPES WATCH: This Is How You Cook Chicken Menudo Beef Menudo With Hot Dogs Recipe"
-    ],
-    "ingredientNames": [
-      "pork",
-      "tomato sauce",
-      "dried bay leaf",
-      "pig liver",
-      "potato",
-      "carrot"
-    ]
-  },
-  {
     "id": "pancit-lomi-recipe",
     "name": "Pancit Lomi Recipe",
     "prepTime": "15 minutes",
@@ -68868,69 +65674,6 @@
       "cabbage",
       "egg",
       "onion leek"
-    ]
-  },
-  {
-    "id": "beef-mechado-recipe",
-    "name": "Beef Mechado Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "1 hour 20 minutes",
-    "totalTime": "1 hour 35 minutes",
-    "servings": 6,
-    "ingredients": [
-      "3 tablespoons cooking oil",
-      "1/2 large red onion (chopped)",
-      "4 cloves Garlic (minced)",
-      "1 kilo Beef ((use brisket), cut into large chunks)",
-      "2 cups Tomato sauce",
-      "1/2 Cup Soy Sauce",
-      "2 cups beef stock",
-      "3  Potatoes (quartered)",
-      "1  carrot (cut into 1-inch chunks)",
-      "2  bell pepper (sliced)",
-      "Salt (to taste)"
-    ],
-    "instructions": [
-      "Heat cooking oil in a pot then saute the onion and garlic.",
-      "Add the beef and saute until lightly browned.",
-      "Pour in the tomato sauce, soy sauce, beef stock and let it boil for a few minutes.",
-      "Cover and continue to simmer everything over low heat until the beef is tender, approximately 1 hour. Check the pot from time to time if you need to add more stock or water.",
-      "Once the beef is tender, add in the potatoes, carrots and cook for about 10 minutes.",
-      "Add the bell pepper and cook for about 5 minutes just before serving."
-    ],
-    "ingredientNames": [
-      "brisket",
-      "tomato sauce",
-      "beef stock",
-      "potato",
-      "1 chunk",
-      "bell pepper"
-    ]
-  },
-  {
-    "id": "adobong-pusit-recipe-squid-adobo",
-    "name": "Adobong Pusit Recipe (Squid Adobo)",
-    "prepTime": "15 minutes",
-    "cookTime": "15 minutes",
-    "totalTime": "30 minutes",
-    "servings": 4,
-    "ingredients": [
-      "3 tablespoons cooking oil",
-      "4 cloves Garlic (minced)",
-      "1  white onion (finely chopped)",
-      "1 kilogram Squid (Pusit) (sliced with squid ink set aside)",
-      "2 tablespoons Soy Sauce",
-      "4 tablespoons Vinegar",
-      "Salt (to taste)"
-    ],
-    "instructions": [
-      "Saute garlic and onions in a wok with cooking oil.",
-      "Add the sliced squid along with the squid ink and water. Boil until the squid is cooked through, around 2 minutes.",
-      "Add the soy sauce and vinegar. Season with salt and pepper.",
-      "Let it simmer for up to 2-3 minutes or until the sauce is thick."
-    ],
-    "ingredientNames": [
-      "squid ink set"
     ]
   },
   {
@@ -69009,47 +65752,6 @@
       "liquid",
       "green chili pepper",
       "garlic rice"
-    ]
-  },
-  {
-    "id": "pinakbet-recipe",
-    "name": "Pinakbet Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "45 minutes",
-    "totalTime": "1 hour",
-    "servings": 4,
-    "ingredients": [
-      "5 cloves Garlic",
-      "1/8 kilogram shallots (sibuyas Tagalog) (chopped)",
-      "1/4 kilogram tomatoes (chopped)",
-      "2 tablespoons fermented fish (bagoong isda)",
-      "3 tablespoons ginger (sliced thinly)",
-      "1/4 kilogram eggplant (cut into half)",
-      "1/4  kamote (sweet potato) (cut into big cubes)",
-      "1/4 kilogram sitaw (string beans) (sliced into 3-inch pieces)",
-      "1/4 kilogram okra (trimmed and sliced into 3-inch pieces)",
-      "1/8 kilogram Chili Pepper (Siling Pangsigang)",
-      "1/8 kilogram Ampalaya (Bittermelon) (cut into half)"
-    ],
-    "instructions": [
-      "Add garlic, shallots, tomato in a pan and saute until the juice from the tomatoes dries out and the oil separates.",
-      "Add the bagoong isda. Continue to cook to reduce the liquid.",
-      "Layer the vegetables in the palayok or pot in this order: ginger, eggplant, kamote, sitaw, okra, siling duwag. Ampalaya should be on top.",
-      "Lower heat for the vegetables to sweat without browning and leave the pot covered until the vegetables are cooked.",
-      "Hold the pot on both sides, begin to toss the pot in a circular motion to move vegetables around.",
-      "Cook until the sauce thickens. The sauce should not be too thick. It is ready once you see the oil starts to separate from the sauce."
-    ],
-    "ingredientNames": [
-      "shallot",
-      "tomato",
-      "fish",
-      "ginger",
-      "eggplant",
-      "big cube",
-      "sitaw",
-      "okra",
-      "chili pepper",
-      "ampalaya"
     ]
   },
   {
@@ -69562,36 +66264,6 @@
     ]
   },
   {
-    "id": "pork-adobo-paksiw-recipe",
-    "name": "Pork Adobo Paksiw Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "30 minutes",
-    "totalTime": "45 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons Oil",
-      "1 kilo pork (pork cubes (kasim))",
-      "1 head Garlic (minced)",
-      "1 teaspoon black pepper (crushed)",
-      "1 piece bay leaf",
-      "1/2 Cup Vinegar",
-      "1/4 Cup Soy Sauce",
-      "1 Cup lechon sauce",
-      "1 teaspoon white sugar",
-      "1/2 Cup water"
-    ],
-    "instructions": [
-      "Saute the garlic and black pepper in oil. Add the pork cubes then let it brown.",
-      "Add the bayleaf, vinegar, soy sauce, sugar and lechon sauce and let it simmer for 15 minutes. Stir once in awhile. Add water and let it simmer for 5 more minutes until the sauce thickens and the pork is tender.",
-      "Serve warm with rice."
-    ],
-    "ingredientNames": [
-      "pork",
-      "bay leaf",
-      "lechon sauce"
-    ]
-  },
-  {
     "id": "pinoy-style-pork-barbecue-recipe",
     "name": "Pinoy-style Pork Barbecue Recipe",
     "prepTime": "25 minutes",
@@ -69834,105 +66506,6 @@
       "vegetable oil",
       "tomato",
       "egg lighty"
-    ]
-  },
-  {
-    "id": "pochero-recipe",
-    "name": "Pochero Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "1 hour",
-    "totalTime": "1 hour 15 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons cooking oil",
-      "1 piece onion (diced)",
-      "4 cloves Garlic (minced)",
-      "1/2 kilo pork ((use country-style boneless ribs or pork belly), cut into 1-1/2 cubes)",
-      "1/2 kilo Beef ((use chuck or brisket), cubed)",
-      "1/2 kilo Chicken (cut into small parts)",
-      "2 pieces tomatoes (diced)",
-      "2 tablespoons fish sauce (patis)",
-      "2 cups water",
-      "2 pieces Potatoes (quartered and then halved)",
-      "1 can Tomato sauce",
-      "3-4 pieces banana (plantain)",
-      "1 bunch Bok Choy (Chinese leafy cabbage) (baby or regular-sized)",
-      "1 head cabbage",
-      "Salt (to taste)",
-      "2 pieces eggplant (grilled)"
-    ],
-    "instructions": [
-      "Heat the oil in a deep pot. Saute the onion for a minute and then add the garlic. Add the pork cubes, beef and chicken. Stir in the tomatoes and continue to cook until all the meat have browned.",
-      "Pour in the fish sauce. Let it simmer for about 3-5 minutes.",
-      "Add the water and bring to a boil. Simmer while the pot is covered until all the meat is tender (about 30 to 40 minutes).",
-      "Add the potatoes and tomato sauce. Stir. Simmer again for about 5-6 minutes. Season according to your taste by adding either salt or more fish sauce.",
-      "Add the sliced saba and continue to cook until bananas are tender. Add the Bok choy leaves and cabbage, turn off the heat and cover. Let it stand for about 5 minutes.",
-      "Serve with diced eggplant and fish bagoong on the side."
-    ],
-    "ingredientNames": [
-      "country style rib",
-      "brisket",
-      "chicken",
-      "tomato",
-      "potato",
-      "tomato sauce",
-      "banana",
-      "bok choy",
-      "cabbage",
-      "eggplant"
-    ]
-  },
-  {
-    "id": "pancit-palabok-recipe",
-    "name": "Pancit Palabok Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "20 minutes",
-    "totalTime": "35 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1 Pack bihon noodles (thin rice noodles)",
-      "2 tablespoons cooking oil",
-      "3 cloves Garlic",
-      "1 piece onion (chopped)",
-      "1/2 kilo pork (use ground pork)",
-      "3 1/2 cups pork broth",
-      "1 tablespoon Atsuete (annatto) (dissolved in 1/4 cup pork broth)",
-      "1 piece shrimp bouillon cube",
-      "3 tablespoons fish sauce (patis)",
-      "4 tablespoons cornstarch (dissolved in 1/4 cup pork broth)",
-      "1/4 kilo Shrimp ((cooked), shelled)",
-      "1/2 Cup smoked fish (Tinapa) flakes",
-      "1/2 Cup pork chicharon (ground)",
-      "3 pieces Egg ((hardboiled), sliced)",
-      "1-2 cups cabbage (shredded and blanched)",
-      "1 Cup Squid (Pusit) (cook)",
-      "Garlic (fried and minced)",
-      "spring onions",
-      "calamansi"
-    ],
-    "instructions": [
-      "Cook the bihon or palabok noodles according to package directions. Drain and set aside.",
-      "Heat cooking oil in a saucepan and saute garlic and onion.",
-      "Add the ground pork and cook for 5 minutes or until the pork turns brown.",
-      "Add the pork broth (3 cups) and the dissolved annato. Let it boil",
-      "Add shrimp bouillon cube and fish sauce then add the dissolved cornstarch.",
-      "Cook until sauce becomes thick. Set aside.",
-      "To assemble, arrange the noodles then top with the sauce. Arrange all the toppings on top of the noodles and sauce and garnish with spring onions. Serve with sliced calamansi."
-    ],
-    "ingredientNames": [
-      "bihon noodle",
-      "pork",
-      "pork broth",
-      "shrimp bouillon cube",
-      "cornstarch",
-      "shrimp",
-      "fish",
-      "pork chicharon",
-      "egg",
-      "cabbage",
-      "squid",
-      "green onion",
-      "calamansi"
     ]
   },
   {
@@ -70427,42 +67000,6 @@
     ]
   },
   {
-    "id": "chicken-afritada-recipe",
-    "name": "Chicken Afritada Recipe",
-    "prepTime": "10 minutes",
-    "cookTime": "45 minutes",
-    "totalTime": "55 minutes",
-    "servings": 4,
-    "ingredients": [
-      "4 tablespoons cooking oil",
-      "1 medium onion (diced)",
-      "4 cloves Garlic (minced)",
-      "1 kilo Chicken (cut into serving pieces)",
-      "1 pack (200-gram) Tomato sauce",
-      "1 Cup water",
-      "1 large Potatoes (quartered)",
-      "1 large carrot (sliced)",
-      "1 large red bell pepper (sliced)",
-      "1 teaspoon white sugar",
-      "Salt (to taste)",
-      "black pepper (to taste)"
-    ],
-    "instructions": [
-      "Saute the onion and garlic in a preheated pan with cooking oil.",
-      "Stir in the chicken until the color turns light brown.",
-      "Pour-in tomato sauce and water then simmer for 30 to 40 minutes.",
-      "Add the potato and carrots then cook for 7 minutes or until the vegetables are soft.",
-      "Put-in the bell pepper slices. Season with salt, sugar, and ground black pepper then cook for a few minutes. Serve hot."
-    ],
-    "ingredientNames": [
-      "chicken",
-      "tomato sauce",
-      "potato",
-      "carrot",
-      "bell pepper"
-    ]
-  },
-  {
     "id": "chopsuey-recipe",
     "name": "Chopsuey Recipe",
     "prepTime": "10 minutes",
@@ -70895,35 +67432,6 @@
     ]
   },
   {
-    "id": "tortang-talong-recipe",
-    "name": "Tortang Talong Recipe",
-    "prepTime": "30 minutes",
-    "cookTime": "15 minutes",
-    "totalTime": "45 minutes",
-    "servings": 2,
-    "ingredients": [
-      "4 pieces chinese eggplant",
-      "2 pieces Egg",
-      "2 teaspoons Salt",
-      "4 tablespoons cooking oil",
-      "1/2 kilo pork (use ground pork)",
-      "1 clove Garlic (minced)"
-    ],
-    "instructions": [
-      "Grill the eggplant until the color of its skin turns almost black. Let the eggplant cool for a while then peel off the skin. Set aside.",
-      "Saute the ground pork and garlic. Simmer until ground pork is cooked, season with salt, then set aside.",
-      "Place the eggplant on a flat surface and flatten using a fork.",
-      "Add 4 tablespoons of cooked ground pork in the middle of the eggplant.",
-      "Slide the eggplant and pork in a non-stick skillet. Add 1/4 of the egg mixture.",
-      "Fry the eggplant. Makes sure that both sides are cooked. Cook for 5 minutes on each side."
-    ],
-    "ingredientNames": [
-      "chinese eggplant",
-      "egg",
-      "pork"
-    ]
-  },
-  {
     "id": "longganisa-hash-with-tomato-scrambled-eggs",
     "name": "Longganisa Hash with Tomato Scrambled Eggs",
     "prepTime": "15 minutes",
@@ -71111,39 +67619,6 @@
       "chicken",
       "bay leaf",
       "peppercorn"
-    ]
-  },
-  {
-    "id": "pork-giniling-recipe",
-    "name": "Pork Giniling Recipe",
-    "prepTime": "30 minutes",
-    "cookTime": "45 minutes",
-    "totalTime": "1 hour 15 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons Oil",
-      "1 tablespoon Garlic (minced)",
-      "1 medium onion (chopped)",
-      "2 pieces tomatoes (chopped)",
-      "1/2 kilo pork (use ground pork)",
-      "1 1/2 cups water",
-      "2 medium Potatoes (diced)",
-      "2 medium carrot (diced)",
-      "1/2 Cup green peas",
-      "1/2 Cup Tomato sauce",
-      "Salt"
-    ],
-    "instructions": [
-      "In a large pan, heat oil and saute garlic, onion, and tomatoes for a few minutes. Add ground pork, stir. Pour in water and cook for 20 minutes.",
-      "Add potatoes and carrots. Cook for 5 minutes. Add frozen peas, then stir in tomato sauce. Season with salt and pepper. Let simmer for 5 minutes. READ THESE: MORE GINILING RECIPES Pork Giniling with Pineapples Recipe Tortang Giniling Na Baboy Recipe"
-    ],
-    "ingredientNames": [
-      "tomato",
-      "pork",
-      "potato",
-      "carrot",
-      "green pea",
-      "tomato sauce"
     ]
   },
   {
@@ -71483,39 +67958,6 @@
     ]
   },
   {
-    "id": "tinolang-manok-recipe",
-    "name": "Tinolang Manok Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "30 minutes",
-    "totalTime": "45 minutes",
-    "servings": 6,
-    "ingredients": [
-      "1 whole Chicken (cut into serving pieces)",
-      "1/2 piece green papaya (cut into wedges)",
-      "3 cups water",
-      "1 Table Spoon Garlic (minced)",
-      "1 medium onion (minced)",
-      "1 thumb ginger (cut into strips)",
-      "2 tablespoons fish sauce (patis)",
-      "Salt"
-    ],
-    "instructions": [
-      "Saute the garlic, onion, and ginger.",
-      "Put in the chicken and cook until color turns light brown.",
-      "Add the fish sauce and mix well.",
-      "Pour the water andsimmer for 30 minutes.",
-      "Add the green papaya / sayote wedges and simmer for 5 minutes.",
-      "Add the hot pepper leaves.",
-      "Season with salt and pepper."
-    ],
-    "ingredientNames": [
-      "whole chicken",
-      "green papaya",
-      "table spoon garlic",
-      "thumb ginger"
-    ]
-  },
-  {
     "id": "tokwat-baboy-recipe",
     "name": "Tokwa't Baboy Recipe",
     "prepTime": "30 minutes",
@@ -71612,41 +68054,6 @@
       "butter",
       "finger chili",
       "labuyo"
-    ]
-  },
-  {
-    "id": "humba",
-    "name": "Humba",
-    "prepTime": "1 hour 15 minutes",
-    "cookTime": "1 hour",
-    "totalTime": "2 hours 15 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1 kilo pork ((use sliced pork knuckles), cleaned)",
-      "3/4 Cup Vinegar",
-      "1/4 Cup Soy Sauce",
-      "20 whole peppercorns",
-      "1 head Garlic (crushed)",
-      "1/2 Cup brown sugar",
-      "1/4 Cup canola oil",
-      "1 1/2 cups water",
-      "1/2 teaspoon Salt",
-      "2 small packs woodear mushrooms (tengang daga)",
-      "2 small packs Banana Blossoms (Puso ng saging)"
-    ],
-    "instructions": [
-      "Marinate pork knuckles in a mixture of vinegar, soy sauce, peppercorns, and garlic for 1 hour.",
-      "Place the brown sugar on a plate. Coat each pork piece with brown sugar then pan-fry in oil over medium heat until golden brown. Set aside.",
-      "In the same pan used for frying, put back all the meat and pour in the marinade and the water. Bring to a boil then lower heat and simmer until meat is tender. After 45 minutes of simmering, the sauce will start to thicken. Add salt and simmer for another 10 minutes.",
-      "In separate bowls, soak mushrooms and banana blossoms in water for 15 minutes. Once softened add to the cooking pot. Continue cooking until meat is very tender and sauce is thick.\r\nOther cooks prefer usingsababananas instead of banana blossoms. You can add it whenpatais almost done and let it cook until tender."
-    ],
-    "ingredientNames": [
-      "pork knuckle",
-      "whole peppercorn",
-      "brown sugar",
-      "canola oil",
-      "woodear mushroom",
-      "banana blossom"
     ]
   },
   {
@@ -72001,44 +68408,6 @@
       "pandan leaf",
       "sauce",
       "red chili pepper"
-    ]
-  },
-  {
-    "id": "pinakbet-recipe",
-    "name": "Pinakbet Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "20 minutes",
-    "totalTime": "35 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons cooking oil",
-      "1/2 kilo pork (cut into small pieces)",
-      "3 cloves Garlic",
-      "2 pieces ginger (thinly-sliced)",
-      "1 large onion (sliced)",
-      "2 large tomatoes (quartered)",
-      "4 pieces eggplant",
-      "2 pieces bitter melon (ampalaya) (cut in half)",
-      "1/2 bundle string beans (sitaw) (cut into 2 inch length)",
-      "8 pieces okra (cut in half)",
-      "1 1/2 Cup water",
-      "1/2 Cup anchovy sauce (bagoong isda)"
-    ],
-    "instructions": [
-      "Saute pork in a preheated pot with cooking oil. Render the fat then add garlic, ginger and onion.",
-      "Put in the anchovy sauce and wait for the mixture to boil.",
-      "Add the vegetables: okra, bitter melon, eggplant, string beans, and tomatoes.",
-      "Cover the pot and let it simmer for 15 minutes."
-    ],
-    "ingredientNames": [
-      "pork",
-      "ginger",
-      "tomato",
-      "eggplant",
-      "bitter melon",
-      "sitaw",
-      "okra",
-      "anchovy sauce"
     ]
   },
   {
@@ -72578,44 +68947,6 @@
     ]
   },
   {
-    "id": "lechon-manok",
-    "name": "Lechon Manok",
-    "prepTime": "4 hours 15 minutes",
-    "cookTime": "1 hour 30 minutes",
-    "totalTime": "5 hours 45 minutes",
-    "servings": null,
-    "ingredients": [
-      "1 (1.2 kilo) Whole Chicken (washed and dried)",
-      "1 pack (150ml) Barbecue marinade",
-      "1/4 Cup Calamansi Juice",
-      "Salt (to season)",
-      "Pepper (to season)",
-      "4 stalks lemongrass (tanglad) (trimmed, stalks pounded, and leaves tied in a knot)",
-      "4  pandan leaf (tied in a knot)",
-      "2 heads Garlic (smashed)",
-      "1/4 Cup Butter (plus 3 tablespoons melted butter or margarine)",
-      "gravy (to serve (optional))"
-    ],
-    "instructions": [
-      "Marinate chicken in barbecue marinade andcalamansijuice for 4 hours or overnight in the refrigerator.",
-      "Rub chicken skin and cavity with salt and pepper.",
-      "Stuff chicken cavity with lemongrass,pandanleaves, and garlic cloves.",
-      "Spread butter or margarine underneath the skin of the breast and leg parts, being careful not to tear the skin.",
-      "Truss the chicken (position the chicken breast side up on a clean surface. Cross the legs and tie them tightly with kitchen twine then tuck the wings under the breast). Place chicken on a baking rack with a baking sheet or pan underneath.",
-      "Roast in a turbo broiler or in a preheated oven set at 350 degrees fahrenheit for 1 to 1 1/2 hours, occasionally basting the chicken with melted butter. Roast until chicken is golden brown and the juices run clear when the thickest part of the chicken legs or thighs are pierced. If the breast is already cooked but the legs or thighs are not, remove the chicken from the oven or turbo broiler, cover the breast and wings with aluminum foil to keep them from drying out, then place the chicken back in the oven or turbo broiler to cook through. Serve hot with your preferred sauce."
-    ],
-    "ingredientNames": [
-      "whole chicken",
-      "barbecue marinade",
-      "calamansi juice",
-      "season",
-      "stalks lemongrass",
-      "pandan leaf",
-      "margarine",
-      "gravy"
-    ]
-  },
-  {
     "id": "taosi-spareribs-recipe",
     "name": "Taosi Spareribs Recipe",
     "prepTime": "30 minutes",
@@ -73052,40 +69383,6 @@
     ]
   },
   {
-    "id": "sinigang-na-hipon-recipe",
-    "name": "Sinigang na Hipon Recipe",
-    "prepTime": "10 minutes",
-    "cookTime": "30 minutes",
-    "totalTime": "40 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1/2 kilograms Shrimp (deveined)",
-      "100 Grams Tamarind (Sampalok) (boiled and mashed)",
-      "1 piece onion (cut into cubes)",
-      "3 pieces tomatoes (cut into cubes)",
-      "1  radish (labanos) (peeled and sliced)",
-      "1 thin bunch string beans (sitaw) (cut into strips)",
-      "2 pieces long green chilies (siling pangsigang) ((Optional))",
-      "3 teaspoons fish sauce (patis)",
-      "4 cups water"
-    ],
-    "instructions": [
-      "In a pot, boil the tamarind fruits until shell breaks. Strain and mash in a Pyrex mixing bowl.",
-      "In the same pot, add to the tamarind broth the onions, tomatoes and radish and boil. Simmer in a low to medium heat until radish is half-cooked.",
-      "Add the shrimps, string beans and mashed tamarind.",
-      "Add fish sauce depending on your preferred saltiness or until the sourness of tamarind is balanced out. Boil and simmer until shrimp is cooked.",
-      "For a hint of spiciness, add long green pepper when the shrimp is cooked and when the fire is off. You can also substitute kamias or guava fruits to tamarind."
-    ],
-    "ingredientNames": [
-      "shrimp",
-      "tamarind",
-      "tomato",
-      "radish",
-      "thin sitaw",
-      "long green chily"
-    ]
-  },
-  {
     "id": "spicy-eggplant-with-minced-meat-recipe",
     "name": "Spicy Eggplant with Minced Meat Recipe",
     "prepTime": "7 minutes",
@@ -73301,32 +69598,6 @@
       "italian",
       "sweet basil leave",
       "angel hair spaghetti"
-    ]
-  },
-  {
-    "id": "pork-adobo-recipe",
-    "name": "Pork Adobo Recipe",
-    "prepTime": "15 minutes",
-    "cookTime": "45 minutes",
-    "totalTime": "1 hour",
-    "servings": 5,
-    "ingredients": [
-      "1 tablespoon cooking oil",
-      "12 cloves Garlic (crushed)",
-      "1/2 tablespoon peppercorns (cracked)",
-      "2 kilos pork ((use pork belly), chopped into 2-inch cubes)",
-      "1/2 Cup Vinegar",
-      "1/4 Cup Soy Sauce",
-      "water (to cover meat)"
-    ],
-    "instructions": [
-      "Heat oil in a pot over medium heat. saute garlic and black peppercorns until garlic is brown and fragrant.",
-      "Add pork belly and saute until the meat is browned.",
-      "Add vinegar, soy sauce, and water. reduce heat to low, then simmer until oil has been rendered from the pork fat. store leftovers in the refrigerator until ready to use."
-    ],
-    "ingredientNames": [
-      "peppercorn",
-      "pork"
     ]
   },
   {
@@ -73616,65 +69887,6 @@
     ]
   },
   {
-    "id": "pancit-canton-recipe",
-    "name": "Pancit Canton Recipe",
-    "prepTime": "30 minutes",
-    "cookTime": "15 minutes",
-    "totalTime": "45 minutes",
-    "servings": 2,
-    "ingredients": [
-      "3 tablespoons vegetable oil",
-      "1 tablespoons Garlic (minced)",
-      "1 medium sized red onion (thinly sliced)",
-      "1/4 Cup pork ((use pork belly), diced)",
-      "1/4 Cup chicken gizzard (balunbalunan) (sliced into bite-sized pieces)",
-      "1 to 1 1/2 cups chicken stock",
-      "6 to 8 pieces small or medium Shrimp (heads and shells removed, then deveined)",
-      "1/4 Cup pork liver (sliced into thick strips)",
-      "1 piece kikiam (sliced diagonally)",
-      "1/4 Cup cabbage (shredded)",
-      "1/4 Cup carrot (shredded)",
-      "8 pieces snow peas (sitsaro)",
-      "5 pieces Baguio beans (abitsuelas)",
-      "1/2 piece medium-sized red bell pepper (cored and thinly sliced)",
-      "1 to 2 tablespoons Soy Sauce",
-      "Pepper",
-      "1/4 kilo fresh egg noodles (pancit canton)",
-      "1/2 Cup firm tofu (tokwa) (diced and fried)",
-      "4 stalks Chinese parsley (kinchay) (coarsely chopped)",
-      "Salt",
-      "sesame oil",
-      "calamansi"
-    ],
-    "instructions": [
-      "In a wok or frying pan, heat 1 1/2 tablespoons oil. Saute garlic and onion until garlic is golden brown and onions are translucent.",
-      "Add pork and cook over low heat until done. Add chicken gizzard and stir-fry until cooked through. Add a little stock, if needed.",
-      "Add shrimp, liver, and kikiam; cook until half-done. Set aside.",
-      "Using the same pan, increase the heat and add remaining oil. Add vegetables and cook until half-done. Set aside.",
-      "Still using the same pan, add chicken stock, soy sauce, and pepper. Bring to a boil. Add pancit noodles and stir occasionally. Add more stock, if necessary. when the noodles are almost cooked, add pork, gizzard, shrimp, liver, kikiam, and vegetables back to the pan. Mix well.",
-      "Stir in tofu and Chinese parsley. Cook for 3 more minutes. Adjust seasoning with salt and pepper. Toss briefly. Drizzle a little sesame oil and calamansi juice on top before serving, if desired. Serve hot."
-    ],
-    "ingredientNames": [
-      "vegetable oil",
-      "pork",
-      "chicken gizzard",
-      "chicken stock",
-      "shrimp",
-      "pork liver",
-      "kikiam",
-      "cabbage",
-      "carrot",
-      "snow pea",
-      "baguio bean",
-      "bell pepper",
-      "egg noodle",
-      "firm tofu",
-      "stalks chinese parsley",
-      "sesame oil",
-      "calamansi"
-    ]
-  },
-  {
     "id": "cheesy-chicken-pesto-lumpia",
     "name": "Cheesy Chicken Pesto Lumpia",
     "prepTime": "10 minutes",
@@ -73709,54 +69921,6 @@
       "flour",
       "spring roll wrapper",
       "tablspoons cornstarch"
-    ]
-  },
-  {
-    "id": "chicken-inasal",
-    "name": "Chicken Inasal",
-    "prepTime": "1 hour",
-    "cookTime": "30 minutes",
-    "totalTime": "1 hour 30 minutes",
-    "servings": 4,
-    "ingredients": [
-      "1/2 Cup Vinegar (use Sinamak)",
-      "1/4 Cup white vinegar",
-      "1/4 Cup Soy Sauce",
-      "2 stalks lemongrass (tanglad) (pounded)",
-      "2 teaspoons brown sugar",
-      "1 clove Garlic (pounded)",
-      "1 tablespoon patis (fish sauce)",
-      "2 teaspoons Salt",
-      "1 teaspoon black pepper",
-      "1 kilo Chicken (use chicken thighs)",
-      "3/4 Cup Achuete Oil (annatto oil) ((recipe follows))",
-      "1/2 Cup margarine",
-      "2 teaspoons chicken powder",
-      "4 cups rice (cooked)",
-      "1/4 Cup Garlic (minced)",
-      "3 tablespoons canola oil",
-      "Achuete Oil (annatto oil) (for coloring, recipe follows)",
-      "1/2 Cup Achuete Seeds (annatto seeds) (for atsuete oil)",
-      "1/4 Cup water (for atsuete oil)",
-      "1/2 Cup canola oil (for atsuete oil)"
-    ],
-    "instructions": [
-      "Make the marinade: Combine all ingredients in a large bowl.Marinate chicken thighs in the mixture for at least 2 hours or overnight in the refrigerator.",
-      "Thread chicken onto barbecue sticks. Prepare a charcoal grill. When it's ready, cook the chicken over a medium flame. Mix together atsuete oil, star margarine, and chicken powder. Baste the chicken with the atsuete oil mixture every few minutes until the meat is well done and juices run clear.",
-      "Make the atsuete rice: in a frying pan, saute garlic in canola oil over medium heat. When garlic has turned light brown, add rice and continue sauteing. Add atsuete oil a little at a time until you have reached the desired color. Season with salt and pepper. Serve with the chicken.",
-      "Make the atsuete oil: In a saucepan, combine annatto seeds (atsuete) and water. Bring to a boil, then turn off heat and add canola oil. Mix well until the liquid turns red. Strain seeds and discard. use oil as directed."
-    ],
-    "ingredientNames": [
-      "stalks lemongrass",
-      "brown sugar",
-      "chicken",
-      "achuete oil recipe",
-      "margarine",
-      "chicken powder",
-      "rice",
-      "canola oil",
-      "recipe",
-      "achuete seeds annatto"
     ]
   },
   {
@@ -75567,41 +71731,6 @@
     ]
   },
   {
-    "id": "chicken-binakol",
-    "name": "Chicken Binakol",
-    "prepTime": "20 minutes",
-    "cookTime": "30 minutes",
-    "totalTime": "50 minutes",
-    "servings": 5,
-    "ingredients": [
-      "1  coconut (buko) (niyog)",
-      "2 tablespoons Garlic (minced)",
-      "3/4 Cup white onion (sliced)",
-      "2 tablespoons corn oil",
-      "1/2 tablespoon ginger",
-      "2 tablespoons fish sauce (patis)",
-      "2 whole Chicken ((use breast part), deboned and cubed)",
-      "4 to 5 cups homemade chicken stock",
-      "Pepper (to taste)",
-      "spring onions (chopped for garnish)"
-    ],
-    "instructions": [
-      "Crack open coconut; reserve juice and scrape meat. Set aside.",
-      "Saute garlic and onions in corn oil; cook until onions are translucent. Add in ginger and continue cooking until aromatic. Add fish sauce and simmer.",
-      "Add chicken and continue cooking until meat is lightly browned.",
-      "Add stock; boil then simmer for 10 minutes.",
-      "Add coconut juice and meat. Season with salt and pepper. Garnish with spring onion. Serve immediately. Topping tip: For a tasty topping, add toasted garlic before serving."
-    ],
-    "ingredientNames": [
-      "coconut",
-      "corn oil",
-      "ginger",
-      "whole chicken",
-      "homemade chicken stock",
-      "green onion"
-    ]
-  },
-  {
     "id": "adobo-sa-buko",
     "name": "Adobo sa Buko",
     "prepTime": "15 minutes",
@@ -75676,41 +71805,6 @@
       "eggplant",
       "tender stem",
       "green chili"
-    ]
-  },
-  {
-    "id": "sinigang-na-bangus-sa-bayabas",
-    "name": "Sinigang na Bangus sa Bayabas",
-    "prepTime": "15 minutes",
-    "cookTime": "25 minutes",
-    "totalTime": "40 minutes",
-    "servings": 6,
-    "ingredients": [
-      "1 bunch kangkong (water spinach) leaves",
-      "1 medium puso ng saging (banana blossom)",
-      "Calamansi Juice",
-      "6 cups water",
-      "2  tomatoes (halved)",
-      "1 medium onion (quartered)",
-      "6 o 7 Small Guava (bayabas) (peeled and cut in half)",
-      "2 and 1/2 tablespoons fish sauce (patis)",
-      "1 large milkfish (bangus) (scaled, cleaned, and cut into 6 pieces)"
-    ],
-    "instructions": [
-      "Pinch off leaves and tender stems of water spinach (kangkong). Wash and set aside.",
-      "Remove the thick purple-colored pieces of banana blossom (puso ng saging) until only the beige-colored part is left. Cut into chunks then immediately soak in a big bowl of water with calamansi juice to prevent browning. Set aside.",
-      "In a large pot, pour water. Add tomatoes, onion, and guava. Bring to a boil and cook for a few minutes. Mash the tomatoes using the back of a wooden spoon.",
-      "Add fish sauce (patis) and stir. Add milkfish or bangus and reserved banana blossoms. Cover. Let it simmer for 15 minutes.",
-      "Add kangkong leaves and tender stems. Cook for another 5 minutes. Souring tip: You may use a combination of ripe guavas and manibalang guava as a souring agent. Manibalang refers to guava that is halfway between unripe and fully ripe."
-    ],
-    "ingredientNames": [
-      "kangkong",
-      "puso ng",
-      "calamansi juice",
-      "tomato",
-      "o guava",
-      "sauce",
-      "milkfish"
     ]
   },
   {
@@ -76687,49 +72781,6 @@
       "green onion",
       "carrot",
       "bell pepper"
-    ]
-  },
-  {
-    "id": "kalderetang-kambing",
-    "name": "Kalderetang Kambing",
-    "prepTime": "5 minutes",
-    "cookTime": "15 minutes",
-    "totalTime": "20 minutes",
-    "servings": 4,
-    "ingredients": [
-      "2 kilos goat meat (marinated overnight)",
-      "2 cups Vinegar",
-      "1/4 Cup Garlic (chopped)",
-      "Salt",
-      "1/4 Cup Garlic (chopped)",
-      "2  white onion (sliced)",
-      "1 Cup Tomato sauce",
-      "1/2 Cup olive oil",
-      "1 Cup red wine",
-      "1 piece bay leaf",
-      "2  green bell pepper (chopped)",
-      "1 Cup frozen peas",
-      "1/4 kilo pork ((use liver), cooked and chopped)",
-      "1/2 Cup queso de bola (grated)",
-      "5 pieces red chili pepper (siling labuyo)"
-    ],
-    "instructions": [
-      "Prep the marinade: Marinate meat in vinegar, half of the garlic, salt, and pepper overnight. Keep inside the refrigerator.",
-      "The following day, drain the marinade. Fry in oil until brown. Set aside.",
-      "Saute garlic, onions, tomatoes, and tomato sauce in oil. Add marinated goat meat and red wine then bring to a boil.",
-      "Add the rest of the ingredients and season to taste. Serve hot."
-    ],
-    "ingredientNames": [
-      "goat meat",
-      "tomato sauce",
-      "olive oil",
-      "red wine",
-      "bay leaf",
-      "bell pepper",
-      "pea",
-      "liver",
-      "queso",
-      "red chili pepper"
     ]
   },
   {
