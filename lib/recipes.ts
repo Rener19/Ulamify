@@ -1,0 +1,65 @@
+/**
+ * lib/recipes.ts
+ * Server-side utility to load and query the local recipes JSON file.
+ */
+
+import path from "path";
+import fs from "fs";
+import type { Recipe } from "./types";
+
+let _cachedRecipes: Recipe[] | null = null;
+
+/**
+ * Loads the recipes from public/recipes.json (cached after first load).
+ * This must only be called server-side (in Server Components or API routes).
+ */
+export function getAllRecipes(): Recipe[] {
+  if (_cachedRecipes) return _cachedRecipes;
+  const filePath = path.join(process.cwd(), "public", "recipes.json");
+  const raw = fs.readFileSync(filePath, "utf-8");
+  _cachedRecipes = JSON.parse(raw) as Recipe[];
+  return _cachedRecipes;
+}
+
+/**
+ * Returns a single recipe by its slug ID.
+ */
+export function getRecipeById(id: string): Recipe | undefined {
+  return getAllRecipes().find((r) => r.id === id);
+}
+
+/**
+ * Returns a deterministic "recipe of the day" based on the current date.
+ * Rotates daily but is consistent for all users on the same day.
+ */
+export function getDailyRecipe(): Recipe {
+  const recipes = getAllRecipes();
+  const today = new Date();
+  const dayIndex =
+    (today.getFullYear() * 365 + today.getMonth() * 31 + today.getDate()) %
+    recipes.length;
+  return recipes[dayIndex];
+}
+
+/**
+ * Returns n random recipes, excluding any IDs in the exclude list.
+ */
+export function getRandomRecipes(n = 8, excludeIds: string[] = []): Recipe[] {
+  const recipes = getAllRecipes().filter((r) => !excludeIds.includes(r.id));
+  const shuffled = [...recipes].sort(() => Math.random() - 0.5);
+  return shuffled.slice(0, n);
+}
+
+/**
+ * Searches recipes by name or ingredient names.
+ */
+export function searchRecipes(query: string, limit = 20): Recipe[] {
+  const q = query.toLowerCase();
+  return getAllRecipes()
+    .filter(
+      (r) =>
+        r.name.toLowerCase().includes(q) ||
+        r.ingredientNames.some((i) => i.toLowerCase().includes(q))
+    )
+    .slice(0, limit);
+}

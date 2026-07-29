@@ -1,0 +1,204 @@
+"use client";
+
+import { useState } from "react";
+import { RecipeCard } from "@/components/RecipeCard";
+import { IngredientInput } from "@/components/IngredientInput";
+import { RecipeDrawer } from "@/components/RecipeDrawer";
+import styles from "./HomeClient.module.css";
+import type { Recipe, AiRecipe } from "@/lib/types";
+
+interface HomeClientProps {
+  dailyRecipe: Recipe;
+  initialRecipes: Recipe[];
+}
+
+export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
+  const [aiResults, setAiResults] = useState<AiRecipe[] | null>(null);
+  const [aiLoading, setAiLoading] = useState(false);
+  const [aiError, setAiError] = useState<string | null>(null);
+  const [selectedRecipe, setSelectedRecipe] = useState<Recipe | AiRecipe | null>(null);
+
+  async function handleSearch(ingredients: string[]) {
+    setAiLoading(true);
+    setAiError(null);
+    setAiResults(null);
+
+    try {
+      const res = await fetch("/api/suggest", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ingredients }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || "Something went wrong");
+      setAiResults(data.recipes);
+      // Scroll to results
+      document.getElementById("ai-results")?.scrollIntoView({ behavior: "smooth" });
+    } catch (err) {
+      setAiError((err as Error).message);
+    } finally {
+      setAiLoading(false);
+    }
+  }
+
+  return (
+    <>
+      {/* Hero section */}
+      <section className={styles.hero} aria-labelledby="hero-heading">
+        <div className={`container ${styles.heroInner}`}>
+          <div className={styles.heroText}>
+            <p className={styles.heroEyebrow}>Ulam ng Araw 🍲</p>
+            <h1 id="hero-heading" className={styles.heroTitle}>
+              Ano ang ulam<br />
+              <em>ngayon?</em>
+            </h1>
+            <p className={styles.heroSubtitle}>
+              Everyday Filipino recipe discovery — powered by AI.
+              Tell us what's in your kitchen and we'll find the perfect ulam.
+            </p>
+          </div>
+
+          {/* Daily Ulam card */}
+          <div
+            className={styles.dailyCard}
+            onClick={() => setSelectedRecipe(dailyRecipe)}
+            role="button"
+            tabIndex={0}
+            aria-label={`View today's ulam: ${dailyRecipe.name}`}
+            onKeyDown={(e) => e.key === "Enter" && setSelectedRecipe(dailyRecipe)}
+          >
+            <span className={styles.dailyBadge}>Today's Suggestion</span>
+            <h2 className={styles.dailyTitle}>{dailyRecipe.name}</h2>
+            <div className={styles.dailyMeta}>
+              {dailyRecipe.totalTime && (
+                <span className={styles.dailyMetaItem}>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                  {dailyRecipe.totalTime}
+                </span>
+              )}
+              <span className={styles.dailyMetaItem}>
+                {dailyRecipe.ingredients.length} ingredients
+              </span>
+            </div>
+            <div className={styles.dailyIngredients}>
+              {dailyRecipe.ingredientNames.slice(0, 4).map((ing) => (
+                <span key={ing} className="tag">{ing}</span>
+              ))}
+            </div>
+            <button className={`btn btn-primary btn-sm ${styles.dailyCta}`}>
+              View Recipe →
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* AI Ingredient Finder */}
+      <section className={styles.aiSection} aria-labelledby="ai-heading">
+        <div className="container">
+          <div className={styles.aiHeader}>
+            <h2 id="ai-heading" className={styles.sectionTitle}>
+              What's in your ref?
+            </h2>
+            <p className={styles.sectionDesc}>
+              List your available ingredients and our AI will suggest the best Filipino
+              dishes you can cook right now.
+            </p>
+          </div>
+
+          <IngredientInput onSearch={handleSearch} loading={aiLoading} />
+
+          {/* AI Results */}
+          {(aiResults || aiError) && (
+            <div id="ai-results" className={styles.aiResults}>
+              {aiError && (
+                <div className={styles.errorBox} role="alert">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" />
+                    <line x1="12" y1="8" x2="12" y2="12" />
+                    <line x1="12" y1="16" x2="12.01" y2="16" />
+                  </svg>
+                  {aiError}
+                </div>
+              )}
+
+              {aiResults && (
+                <>
+                  <div className={styles.aiResultsHeader}>
+                    <h3 className={styles.aiResultsTitle}>
+                      AI Suggestions
+                      <span className={styles.aiResultsBadge}>{aiResults.length} recipes</span>
+                    </h3>
+                  </div>
+                  <div className={styles.aiGrid}>
+                    {aiResults.map((recipe, i) => (
+                      <div
+                        key={recipe.id}
+                        className={styles.aiResultItem}
+                        style={{ animationDelay: `${i * 60}ms` }}
+                        onClick={() => setSelectedRecipe(recipe)}
+                        role="button"
+                        tabIndex={0}
+                        onKeyDown={(e) => e.key === "Enter" && setSelectedRecipe(recipe)}
+                      >
+                        <RecipeCard recipe={recipe} featured={i === 0} />
+                        {recipe.aiReason && (
+                          <p className={styles.aiReason}>
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                              <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 15h-2v-2h2zm0-4h-2V7h2z" />
+                            </svg>
+                            {recipe.aiReason}
+                          </p>
+                        )}
+                        {recipe.missingIngredients && recipe.missingIngredients.length > 0 && (
+                          <p className={styles.aiMissing}>
+                            Also need: {recipe.missingIngredients.slice(0, 3).join(", ")}
+                          </p>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                </>
+              )}
+            </div>
+          )}
+        </div>
+      </section>
+
+      {/* Browse section */}
+      <section className={`${styles.browseSection} section`} aria-labelledby="browse-heading">
+        <div className="container">
+          <h2 id="browse-heading" className={styles.sectionTitle}>
+            Browse Recipes
+          </h2>
+          <p className={styles.sectionDesc}>
+            Explore {1988}+ authentic Filipino dishes from our collection.
+          </p>
+          <div className={styles.grid}>
+            {initialRecipes.map((recipe, i) => (
+              <div
+                key={recipe.id}
+                className={styles.gridItem}
+                style={{ animationDelay: `${i * 40}ms` }}
+                onClick={() => setSelectedRecipe(recipe)}
+                role="button"
+                tabIndex={0}
+                onKeyDown={(e) => e.key === "Enter" && setSelectedRecipe(recipe)}
+              >
+                <RecipeCard recipe={recipe} />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Recipe Drawer / Detail overlay */}
+      <RecipeDrawer
+        recipe={selectedRecipe}
+        onClose={() => setSelectedRecipe(null)}
+      />
+    </>
+  );
+}
