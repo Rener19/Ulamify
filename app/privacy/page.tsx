@@ -1,6 +1,5 @@
 import React from "react";
 import styles from "./Privacy.module.css";
-import { Navbar } from "@/components/Navbar";
 
 export const metadata = {
   title: "Privacy Policy | Ulamify",
@@ -10,7 +9,6 @@ export const metadata = {
 export default function PrivacyPolicy() {
   return (
     <div className={styles.page}>
-      <Navbar />
       <main className={styles.main}>
         <div className="container">
           <div className={styles.content}>
@@ -20,7 +18,7 @@ export default function PrivacyPolicy() {
             <section className={styles.section}>
               <h2>1. Introduction</h2>
               <p>
-                Welcome to Ulamify ("we," "our," or "us"). We respect your privacy and are committed to protecting it through our compliance with this privacy policy. 
+                Welcome to Ulamify. We respect your privacy and are committed to protecting it through our compliance with this privacy policy.
                 This policy describes the types of information we may collect from you or that you may provide when you visit the Ulamify website or use our mobile application, and our practices for collecting, using, maintaining, protecting, and disclosing that information.
               </p>
             </section>
