@@ -449,12 +449,11 @@
   }
 }
 
-/* Mobile — 640px: responsive card grid */
+/* Mobile — 640px: 2-column card grid */
 @media (max-width: 640px) {
   .grid {
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    justify-content: center;
-    gap: var(--space-4);
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3);
   }
 
   .sectionDesc {
