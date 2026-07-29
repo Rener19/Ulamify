@@ -62,7 +62,10 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
     setAiResults(null);
 
     try {
-      const res = await fetch("/api/suggest", {
+      const isCapacitor = typeof window !== "undefined" && (window as any).Capacitor !== undefined;
+      const apiUrl = isCapacitor ? "https://ulamify.vercel.app/api/suggest" : "/api/suggest";
+
+      const res = await fetch(apiUrl, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ ingredients }),
