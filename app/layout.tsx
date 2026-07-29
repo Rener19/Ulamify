@@ -24,6 +24,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <meta name="google-site-verification" content="XuNs-hMc3r4D_CsdmDYPfxU1kgiULKOGETrkk6vo-eI" />
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
         <meta name="theme-color" content="#c1603a" media="(prefers-color-scheme: light)" />
         <meta name="theme-color" content="#1e1410" media="(prefers-color-scheme: dark)" />

@@ -451,7 +451,8 @@
 
 /* Mobile — 640px: 2-column card grid */
 @media (max-width: 640px) {
-  .grid {
+  .grid,
+  .aiGrid {
     grid-template-columns: 1fr 1fr;
     gap: var(--space-3);
   }
