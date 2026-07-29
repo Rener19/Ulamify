@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: 'export',
+  output: process.env.BUILD_ANDROID === 'true' ? 'export' : undefined,
   images: {
     unoptimized: true,
   },
