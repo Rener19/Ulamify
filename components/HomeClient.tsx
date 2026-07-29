@@ -24,7 +24,7 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
   const [searchQuery, setSearchQuery] = useState("");
   const [page, setPage] = useState(0);
   const [seed, setSeed] = useState(0);
-  const browseRef = useRef<HTMLElement>(null);
+  const browseRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     // Generate a random seed on client mount for deterministic shuffling
