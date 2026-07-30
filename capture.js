@@ -22,8 +22,8 @@ const fs = require('fs');
   await page.evaluate(() => localStorage.setItem('theme', 'light'));
   await page.reload({ waitUntil: 'networkidle2' });
 
-  // Hide scrollbar
-  await page.addStyleTag({ content: 'body { overflow: hidden !important; } ::-webkit-scrollbar { display: none; }' });
+  // Hide scrollbar and Next.js dev indicator
+  await page.addStyleTag({ content: 'body { overflow: hidden !important; } ::-webkit-scrollbar { display: none; } nextjs-portal { display: none !important; } #nextjs-toast { display: none !important; } [data-nextjs-toast] { display: none !important; }' });
 
   const captureDevice = async (name, width, height, dpr = 2) => {
     console.log(`Capturing ${name} screenshots...`);
@@ -67,8 +67,7 @@ const fs = require('fs');
     // Wait for images to render
     await new Promise(r => setTimeout(r, 2000));
     
-    // Hide the Next.js dev indicator
-    await page.addStyleTag({ content: 'nextjs-portal { display: none !important; } #nextjs-toast { display: none !important; } [data-nextjs-toast] { display: none !important; }' });
+    // Hide the Next.js dev indicator (already applied at page load)
 
     // Scroll down to perfectly frame the AI section including the "What's in your ref?" heading
     await page.evaluate(() => {
@@ -85,7 +84,7 @@ const fs = require('fs');
 
     // Reload the page to reset state for the next device
     await page.reload({ waitUntil: 'networkidle2' });
-    await page.addStyleTag({ content: 'body { overflow: hidden !important; } ::-webkit-scrollbar { display: none; }' });
+    await page.addStyleTag({ content: 'body { overflow: hidden !important; } ::-webkit-scrollbar { display: none; } nextjs-portal { display: none !important; } #nextjs-toast { display: none !important; } [data-nextjs-toast] { display: none !important; }' });
   };
 
   if (!fs.existsSync('public/screenshots')) {
