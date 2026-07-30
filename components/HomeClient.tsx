@@ -21,6 +21,7 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
 
   // Browse section state
   const [allRecipes, setAllRecipes] = useState<Recipe[] | null>(null);
+  const [actualDailyRecipe, setActualDailyRecipe] = useState<Recipe>(dailyRecipe);
   const [searchQuery, setSearchQuery] = useState("");
   const [page, setPage] = useState(0);
   const [seed, setSeed] = useState(0);
@@ -33,7 +34,24 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
     // Fetch all recipes for fast client-side searching
     fetch("/recipes.json")
       .then((r) => r.json())
-      .then((data) => setAllRecipes(data))
+      .then((data) => {
+        setAllRecipes(data);
+        
+        // Dynamically calculate the real daily recipe on the client. 
+        // This prevents the Android app from being permanently stuck on the build-date's recipe.
+        const phtDateStr = new Intl.DateTimeFormat('en-US', {
+          timeZone: 'Asia/Manila',
+          year: 'numeric',
+          month: 'numeric',
+          day: 'numeric'
+        }).format(new Date());
+        
+        const [month, day, year] = phtDateStr.split('/').map(Number);
+        const dateInt = year * 10000 + month * 100 + day;
+        const dayIndex = dateInt % data.length;
+        
+        setActualDailyRecipe(data[dayIndex]);
+      })
       .catch(console.error);
 
     // Restore AI results from sessionStorage if available
@@ -66,8 +84,8 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
     }
 
     const shuffled = seededShuffle(allRecipes, seed);
-    return shuffled.filter(r => r.id !== dailyRecipe.id);
-  }, [allRecipes, initialRecipes, searchQuery, seed, dailyRecipe.id]);
+    return shuffled.filter(r => r.id !== actualDailyRecipe.id);
+  }, [allRecipes, initialRecipes, searchQuery, seed, actualDailyRecipe.id]);
 
   const browseRecipes = useMemo(() => {
     return filteredRecipes.slice(page * 16, (page + 1) * 16);
@@ -169,30 +187,30 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
           {/* Daily Ulam card */}
           <div
             className={styles.dailyCard}
-            onClick={() => setSelectedRecipe(dailyRecipe)}
+            onClick={() => setSelectedRecipe(actualDailyRecipe)}
             role="button"
             tabIndex={0}
-            aria-label={`View today's ulam: ${dailyRecipe.name}`}
-            onKeyDown={(e) => e.key === "Enter" && setSelectedRecipe(dailyRecipe)}
+            aria-label={`View today's ulam: ${actualDailyRecipe.name}`}
+            onKeyDown={(e) => e.key === "Enter" && setSelectedRecipe(actualDailyRecipe)}
           >
             <span className={styles.dailyBadge}>Today's Suggestion</span>
-            <h2 className={styles.dailyTitle}>{dailyRecipe.name}</h2>
+            <h2 className={styles.dailyTitle}>{actualDailyRecipe.name}</h2>
             <div className={styles.dailyMeta}>
-              {dailyRecipe.totalTime && (
+              {actualDailyRecipe.totalTime && (
                 <span className={styles.dailyMetaItem}>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <circle cx="12" cy="12" r="10" />
                     <polyline points="12 6 12 12 16 14" />
                   </svg>
-                  {dailyRecipe.totalTime}
+                  {actualDailyRecipe.totalTime}
                 </span>
               )}
               <span className={styles.dailyMetaItem}>
-                {dailyRecipe.ingredients.length} ingredients
+                {actualDailyRecipe.ingredients.length} ingredients
               </span>
             </div>
             <div className={styles.dailyIngredients}>
-              {dailyRecipe.ingredientNames.slice(0, 4).map((ing) => (
+              {actualDailyRecipe.ingredientNames.slice(0, 4).map((ing) => (
                 <span key={ing} className="tag">{ing}</span>
               ))}
             </div>
