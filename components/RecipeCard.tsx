@@ -18,13 +18,13 @@ export function RecipeCard({ recipe, featured = false, variant = "default", onFa
   const [favAnimating, setFavAnimating] = useState(false);
 
   useEffect(() => {
-    setFav(isFavorite(recipe.id));
+    isFavorite(recipe.id).then(setFav);
   }, [recipe.id]);
 
-  function handleFavorite(e: React.MouseEvent) {
+  async function handleFavorite(e: React.MouseEvent) {
     e.preventDefault();
     e.stopPropagation();
-    const next = toggleFavorite(recipe.id);
+    const next = await toggleFavorite(recipe.id);
     setFav(next);
     setFavAnimating(true);
     setTimeout(() => setFavAnimating(false), 400);

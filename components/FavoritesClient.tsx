@@ -17,8 +17,10 @@ export function FavoritesClient({ allRecipes }: FavoritesClientProps) {
   const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
-    setFavorites(getFavoriteRecipes(allRecipes));
-    setLoaded(true);
+    getFavoriteRecipes(allRecipes).then((favs) => {
+      setFavorites(favs);
+      setLoaded(true);
+    });
   }, [allRecipes]);
 
   function handleFavoriteChange(id: string, isFav: boolean) {
