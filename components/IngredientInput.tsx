@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef, KeyboardEvent } from "react";
+import { useState, useRef, useEffect, KeyboardEvent } from "react";
 import styles from "./IngredientInput.module.css";
 
 interface IngredientInputProps {
@@ -23,6 +23,22 @@ export function IngredientInput({ onSearch, loading = false }: IngredientInputPr
   const [activeIndex, setActiveIndex] = useState(-1);
   const inputRef = useRef<HTMLInputElement>(null);
 
+  useEffect(() => {
+    try {
+      const stored = sessionStorage.getItem("ulamify_ai_ingredients");
+      if (stored) {
+        setIngredients(JSON.parse(stored));
+      }
+    } catch (e) {
+      console.error("Failed to restore ingredients", e);
+    }
+  }, []);
+
+  function updateIngredients(newIngredients: string[]) {
+    setIngredients(newIngredients);
+    sessionStorage.setItem("ulamify_ai_ingredients", JSON.stringify(newIngredients));
+  }
+
   const filteredSuggestions = inputValue.length >= 1
     ? SUGGESTIONS.filter(
         (s) =>
@@ -34,14 +50,14 @@ export function IngredientInput({ onSearch, loading = false }: IngredientInputPr
   function addIngredient(val: string) {
     const trimmed = val.trim().toLowerCase();
     if (!trimmed || ingredients.includes(trimmed)) return;
-    setIngredients((prev) => [...prev, trimmed]);
+    updateIngredients([...ingredients, trimmed]);
     setInputValue("");
     setShowSuggestions(false);
     inputRef.current?.focus();
   }
 
   function removeIngredient(ing: string) {
-    setIngredients((prev) => prev.filter((i) => i !== ing));
+    updateIngredients(ingredients.filter((i) => i !== ing));
   }
 
   function handleKeyDown(e: KeyboardEvent<HTMLInputElement>) {
@@ -60,7 +76,7 @@ export function IngredientInput({ onSearch, loading = false }: IngredientInputPr
         addIngredient(inputValue);
       }
     } else if (e.key === "Backspace" && !inputValue && ingredients.length > 0) {
-      setIngredients((prev) => prev.slice(0, -1));
+      updateIngredients(ingredients.slice(0, -1));
     }
   }
 
@@ -171,7 +187,7 @@ export function IngredientInput({ onSearch, loading = false }: IngredientInputPr
           <button
             type="button"
             className="btn btn-ghost btn-sm"
-            onClick={() => setIngredients([])}
+            onClick={() => updateIngredients([])}
           >
             Clear all
           </button>

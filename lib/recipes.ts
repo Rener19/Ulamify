@@ -29,15 +29,26 @@ export function getRecipeById(id: string): Recipe | undefined {
 }
 
 /**
- * Returns a deterministic "recipe of the day" based on the current date.
+ * Returns a deterministic "recipe of the day" based on the current date in Philippine Time.
  * Rotates daily but is consistent for all users on the same day.
  */
 export function getDailyRecipe(): Recipe {
   const recipes = getAllRecipes();
-  const today = new Date();
-  const dayIndex =
-    (today.getFullYear() * 365 + today.getMonth() * 31 + today.getDate()) %
-    recipes.length;
+  
+  // Get current time in Philippines exactly
+  const phtDateStr = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'Asia/Manila',
+    year: 'numeric',
+    month: 'numeric',
+    day: 'numeric'
+  }).format(new Date()); // format is "M/D/YYYY"
+  
+  const [month, day, year] = phtDateStr.split('/').map(Number);
+  
+  // Create a pseudo-integer from the date to pick a consistent recipe
+  const dateInt = year * 10000 + month * 100 + day;
+  const dayIndex = dateInt % recipes.length;
+  
   return recipes[dayIndex];
 }
 

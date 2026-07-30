@@ -35,7 +35,24 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
       .then((r) => r.json())
       .then((data) => setAllRecipes(data))
       .catch(console.error);
+
+    // Restore AI results from sessionStorage if available
+    try {
+      const stored = sessionStorage.getItem("ulamify_ai_results");
+      if (stored) {
+        setAiResults(JSON.parse(stored));
+      }
+    } catch (e) {
+      console.error("Failed to restore AI results", e);
+    }
   }, []);
+
+  // Save AI results to sessionStorage whenever they change
+  useEffect(() => {
+    if (aiResults !== null) {
+      sessionStorage.setItem("ulamify_ai_results", JSON.stringify(aiResults));
+    }
+  }, [aiResults]);
 
   const filteredRecipes = useMemo(() => {
     if (!allRecipes) return initialRecipes;
