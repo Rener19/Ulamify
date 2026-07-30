@@ -89,7 +89,7 @@ export async function POST(req: NextRequest) {
       ingredients: r.ingredientNames,
     }));
 
-    const model = genAI.getGenerativeModel({ model: "gemini-3.5-flash" });
+    const model = genAI.getGenerativeModel({ model: "gemini-3.5-flash-lite" });
 
     // 4. STREAMING JSONL PROMPT
     const prompt = `You are a Filipino cuisine expert. User ingredients: ${userIngs.join(", ")}.
