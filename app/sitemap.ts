@@ -1,6 +1,16 @@
 import { MetadataRoute } from 'next'
+import { getAllRecipes } from '@/lib/recipes'
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const recipes = getAllRecipes();
+  
+  const recipeUrls: MetadataRoute.Sitemap = recipes.map((recipe) => ({
+    url: `https://ulamify.vercel.app/recipe/${recipe.id}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly',
+    priority: 0.6,
+  }));
+
   return [
     {
       url: 'https://ulamify.vercel.app',
@@ -13,7 +23,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: 'weekly',
       priority: 0.8,
-    }
+    },
+    ...recipeUrls
   ]
 }
-export const dynamic = 'force-static';  
+export const dynamic = 'force-static';

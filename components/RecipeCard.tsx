@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect, useMemo } from "react";
 import { isFavorite, toggleFavorite } from "@/lib/storage";
+import Link from "next/link";
 import styles from "./RecipeCard.module.css";
 import type { Recipe } from "@/lib/types";
 
@@ -158,14 +159,20 @@ export function RecipeCard({ recipe, featured = false, variant = "default", onFa
       <div className={styles.body}>
         <header className={styles.header}>
           <h3 className={styles.title}>
-            <button
+            <Link
+              href={`/recipe/${recipe.id}`}
               className={styles.cardAction}
-              onClick={() => onSelect?.(recipe)}
+              onClick={(e) => {
+                if (onSelect) {
+                  e.preventDefault();
+                  onSelect(recipe);
+                }
+              }}
               aria-expanded={false}
               itemProp="name"
             >
               {recipe.name}
-            </button>
+            </Link>
           </h3>
           <button
             id={`fav-btn-${recipe.id}`}
