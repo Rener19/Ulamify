@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useRef, useEffect, useMemo } from "react";
 import { isFavorite, toggleFavorite } from "@/lib/storage";
 import styles from "./RecipeCard.module.css";
 import type { Recipe } from "@/lib/types";
@@ -33,8 +33,117 @@ export function RecipeCard({ recipe, featured = false, variant = "default", onFa
 
   const displayTime = recipe.totalTime || recipe.cookTime || null;
   const ingredientCount = recipe.ingredients.length;
-  // Take the first 3 ingredient names for preview tags
-  const previewIngredients = recipe.ingredientNames.slice(0, 3);
+  
+  // Combine extracted short names with full ingredients to ensure we always have a complete list of tags
+  // to fill the card's available space, even if the dataset is missing some short names.
+  const fullTagList = useMemo(() => {
+    const list = [...(recipe.ingredientNames || [])];
+    const total = recipe.ingredients?.length || 0;
+    for (let i = list.length; i < total; i++) {
+      // Fallback to the raw ingredient string if short name is missing
+      if (recipe.ingredients[i]) {
+        list.push(recipe.ingredients[i]);
+      }
+    }
+    return list;
+  }, [recipe.ingredientNames, recipe.ingredients]);
+  
+  const measureRef = useRef<HTMLDivElement>(null);
+  const [visibleCount, setVisibleCount] = useState<number>(3); // Default to 3 for SSR
+
+  useEffect(() => {
+    if (!measureRef.current) return;
+    
+    const observer = new ResizeObserver((entries) => {
+      for (const entry of entries) {
+        const container = entry.target as HTMLElement;
+        const children = Array.from(container.children) as HTMLElement[];
+        
+        // The last child is the +99 tag
+        const moreTag = children.pop(); 
+        if (!moreTag) continue;
+        
+        const gap = 8; // var(--space-2) is 8px
+        const moreTagWidth = moreTag.offsetWidth;
+        
+        // Use containerHeight of the parent (.tagsContainer) which is flex: 1 and stretched
+        const parent = container.parentElement;
+        if (!parent) return;
+        
+        const containerWidth = parent.clientWidth;
+        const containerHeight = parent.clientHeight;
+        const lineHeight = children.length > 0 ? children[0].offsetHeight : 28;
+        
+        // Pass 1: Can we fit ALL tags perfectly?
+        let totalWidth = 0;
+        for (let i = 0; i < children.length; i++) {
+           totalWidth += children[i].offsetWidth + (i > 0 ? gap : 0);
+        }
+        
+        // If they all fit on one line, or if the container is tall enough to fit them all when wrapped naturally.
+        // We can just simulate the wrapping for ALL of them and see if it fits.
+        let fitsAll = true;
+        let simX = 0;
+        let simY = 0;
+        for (let i = 0; i < children.length; i++) {
+          let nextX = simX + (i > 0 ? gap : 0) + children[i].offsetWidth;
+          if (nextX > containerWidth && i > 0) {
+            nextX = children[i].offsetWidth;
+            simY += lineHeight + gap;
+          }
+          if (simY + lineHeight > containerHeight) {
+            fitsAll = false;
+            break;
+          }
+          simX = nextX;
+        }
+
+        if (fitsAll) {
+           setVisibleCount(children.length);
+           continue;
+        }
+        
+        // Pass 2: Calculate how many fit leaving room for the +X tag
+        let count = 0;
+        let x = 0;
+        let y = 0;
+        
+        for (let i = 0; i < children.length; i++) {
+          const w = children[i].offsetWidth;
+          
+          let testX = x + (count > 0 ? gap : 0) + w;
+          let testY = y;
+          
+          if (testX > containerWidth && count > 0) {
+            testX = w;
+            testY += lineHeight + gap;
+          }
+          
+          let finalX = testX + gap + moreTagWidth;
+          let finalY = testY;
+          if (finalX > containerWidth) {
+            finalY += lineHeight + gap;
+          }
+          
+          if (finalY + lineHeight > containerHeight) {
+            break;
+          }
+          
+          x = testX;
+          y = testY;
+          count++;
+        }
+        
+        setVisibleCount(Math.max(3, count));
+      }
+    });
+    
+    observer.observe(measureRef.current);
+    return () => observer.disconnect();
+  }, [fullTagList]);
+
+  const previewIngredients = fullTagList.slice(0, visibleCount);
+  const remainingCount = recipe.ingredients.length - previewIngredients.length;
 
   return (
     <article
@@ -82,18 +191,33 @@ export function RecipeCard({ recipe, featured = false, variant = "default", onFa
         </header>
 
         {/* Ingredient preview tags */}
-        {previewIngredients.length > 0 && (
-          <div className={styles.tags} aria-label="Key ingredients">
-            {previewIngredients.map((ing) => (
-              <span key={ing} className="tag" itemProp="recipeIngredient">
-                {ing}
-              </span>
-            ))}
-            {recipe.ingredientNames.length > 3 && (
+        {recipe.ingredientNames.length > 0 && (
+          <div className={styles.tagsContainer} aria-label="Key ingredients">
+            {/* Visible rendering */}
+            <div className={styles.tags}>
+              {previewIngredients.map((ing, idx) => (
+                <span key={`visible-${ing}-${idx}`} className="tag" itemProp="recipeIngredient">
+                  {ing}
+                </span>
+              ))}
+              {remainingCount > 0 && (
+                <span className={`tag ${styles.moreTag}`}>
+                  +{remainingCount}
+                </span>
+              )}
+            </div>
+            
+            {/* Hidden Measurement layer */}
+            <div ref={measureRef} className={styles.tagsMeasure} aria-hidden="true">
+              {fullTagList.map((ing, idx) => (
+                <span key={`measure-${ing}-${idx}`} className="tag">
+                  {ing}
+                </span>
+              ))}
               <span className={`tag ${styles.moreTag}`}>
-                +{recipe.ingredientNames.length - 3}
+                +{recipe.ingredients.length}
               </span>
-            )}
+            </div>
           </div>
         )}
 

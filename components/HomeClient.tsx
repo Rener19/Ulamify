@@ -30,13 +30,13 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
   useEffect(() => {
     // Generate a random seed on client mount for deterministic shuffling
     setSeed(Math.floor(Math.random() * 1000000));
-    
+
     // Fetch all recipes for fast client-side searching
     fetch("/recipes.json")
       .then((r) => r.json())
       .then((data) => {
         setAllRecipes(data);
-        
+
         // Dynamically calculate the real daily recipe on the client. 
         // This prevents the Android app from being permanently stuck on the build-date's recipe.
         const phtDateStr = new Intl.DateTimeFormat('en-US', {
@@ -45,11 +45,11 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
           month: 'numeric',
           day: 'numeric'
         }).format(new Date());
-        
+
         const [month, day, year] = phtDateStr.split('/').map(Number);
         const dateInt = year * 10000 + month * 100 + day;
         const dayIndex = dateInt % data.length;
-        
+
         setActualDailyRecipe(data[dayIndex]);
       })
       .catch(console.error);
@@ -77,8 +77,8 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
 
     if (searchQuery.trim()) {
       const q = searchQuery.toLowerCase();
-      return allRecipes.filter((r) => 
-        r.name.toLowerCase().includes(q) || 
+      return allRecipes.filter((r) =>
+        r.name.toLowerCase().includes(q) ||
         r.ingredientNames.some(i => i.toLowerCase().includes(q))
       );
     }
@@ -105,7 +105,7 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ ingredients }),
       });
-      
+
       if (!res.ok) {
         const data = await res.json().catch(() => ({}));
         throw new Error(data.error || "Something went wrong");
@@ -128,11 +128,11 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
         if (done) break;
 
         buffer += decoder.decode(value, { stream: true });
-        
+
         // The server now sends full AiRecipe objects perfectly formatted as JSONL (one per line)
         const lines = buffer.split("\n");
         buffer = lines.pop() || "";
-        
+
         const newResults: AiRecipe[] = [];
         for (const line of lines) {
           const trimmed = line.trim();
@@ -145,7 +145,7 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
             }
           }
         }
-        
+
         if (newResults.length > 0) {
           setAiResults((prev) => {
             // Merge newly arrived recipes with the ones we already have, avoiding duplicates by ID
@@ -175,8 +175,8 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
         <div className={`container ${styles.heroInner}`}>
           <div className={styles.heroText}>
             <h1 id="hero-heading" className={styles.heroTitle}>
-              Today's Ulam<br />
-              <em>Suggestion</em>
+              Today's <em>Suggestion</em>
+
             </h1>
             <p className={styles.heroSubtitle}>
               Everyday Filipino recipe discovery — powered by AI.
@@ -265,10 +265,10 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
                         className={styles.aiResultItem}
                         style={{ animationDelay: `${i * 60}ms` }}
                       >
-                        <RecipeCard 
-                          recipe={recipe} 
+                        <RecipeCard
+                          recipe={recipe}
                           variant="default"
-                          onSelect={setSelectedRecipe} 
+                          onSelect={setSelectedRecipe}
                         />
                         {recipe.aiReason && (
                           <p className={styles.aiReason}>
@@ -305,7 +305,7 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
                 Explore {allRecipes ? allRecipes.length : 1885}+ authentic Filipino dishes from our collection.
               </p>
             </div>
-            
+
             {/* Search Bar */}
             <div className={styles.browseSearch}>
               <div className={styles.searchInputWrapper}>
@@ -341,10 +341,10 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
                 className={styles.gridItem}
                 style={{ animationDelay: `${i * 40}ms` }}
               >
-                <RecipeCard 
-                  recipe={recipe} 
+                <RecipeCard
+                  recipe={recipe}
                   variant="default"
-                  onSelect={setSelectedRecipe} 
+                  onSelect={setSelectedRecipe}
                 />
               </div>
             ))}
@@ -353,16 +353,16 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
           {/* Pagination Controls */}
           {allRecipes && filteredRecipes.length > 16 && (
             <div className={styles.pagination}>
-              <button 
-                className={`btn ${styles.pageBtn}`} 
+              <button
+                className={`btn ${styles.pageBtn}`}
                 disabled={page === 0}
                 onClick={() => setPage(p => Math.max(0, p - 1))}
               >
                 ← Previous
               </button>
               <span className={styles.pageInfo}>Page {page + 1} of {Math.ceil(filteredRecipes.length / 16)}</span>
-              <button 
-                className={`btn btn-primary ${styles.pageBtn}`} 
+              <button
+                className={`btn btn-primary ${styles.pageBtn}`}
                 disabled={page >= Math.floor((filteredRecipes.length - 1) / 16)}
                 onClick={() => {
                   setPage(p => p + 1);
