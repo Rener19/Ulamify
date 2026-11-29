@@ -56,8 +56,6 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
       .then((r) => r.json())
       .then((data: Recipe[]) => {
         if (cancelled) return;
-        setSeed(Math.floor(Math.random() * 1000000));
-        setAllRecipes(data);
 
         // Dynamically calculate the real daily recipe on the client.
         // This prevents the Android app from being permanently stuck on the build-date's recipe.
@@ -72,6 +70,8 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
         const dateInt = year * 10000 + month * 100 + day;
         const dayIndex = dateInt % data.length;
 
+        setSeed(dateInt);
+        setAllRecipes(data);
         setActualDailyRecipe(data[dayIndex]);
       })
       .catch(console.error);
@@ -105,8 +105,14 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
       );
     }
 
-    const shuffled = seededShuffle(allRecipes, seed);
-    return shuffled.filter((r) => r.id !== actualDailyRecipe.id);
+    const featured = initialRecipes.filter(
+      (r) => r.id !== actualDailyRecipe.id
+    );
+    const featuredIds = new Set(featured.map((r) => r.id));
+    const remaining = allRecipes.filter(
+      (r) => r.id !== actualDailyRecipe.id && !featuredIds.has(r.id)
+    );
+    return [...featured, ...seededShuffle(remaining, seed)];
   }, [allRecipes, initialRecipes, searchQuery, seed, actualDailyRecipe.id]);
 
   const browseRecipes = useMemo(() => {
@@ -509,6 +515,106 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
               </button>
             </div>
           )}
+        </div>
+      </section>
+
+      {/* How Ulamify Works & FAQ */}
+      <section
+        className={styles.editorialSection}
+        aria-labelledby="how-it-works-heading"
+      >
+        <div className="container">
+          <h2 id="how-it-works-heading" className={styles.sectionTitle}>
+            How Ulamify Works
+          </h2>
+          <p className={styles.sectionDesc}>
+            Skip the daily &ldquo;Anong ulam?&rdquo; dilemma. Ulamify pairs
+            pantry matching with AI recommendations tailored to Filipino home
+            cooking.
+          </p>
+
+          <ol className={styles.stepsGrid}>
+            <li className={styles.stepCard}>
+              <span className={styles.stepBadge} aria-hidden="true">
+                1
+              </span>
+              <h3 className={styles.stepTitle}>Add Pantry Ingredients</h3>
+              <p className={styles.stepBody}>
+                Type up to 10 items already in your ref or kusina—like pork,
+                chicken, garlic, soy sauce, vinegar, or coconut milk.
+              </p>
+            </li>
+            <li className={styles.stepCard}>
+              <span className={styles.stepBadge} aria-hidden="true">
+                2
+              </span>
+              <h3 className={styles.stepTitle}>Get AI Ulam Picks</h3>
+              <p className={styles.stepBody}>
+                Our AI ranks the closest dishes from 1,885+ Filipino recipes and
+                streams why each dish fits plus any missing ingredients.
+              </p>
+            </li>
+            <li className={styles.stepCard}>
+              <span className={styles.stepBadge} aria-hidden="true">
+                3
+              </span>
+              <h3 className={styles.stepTitle}>Cook &amp; Save Favorites</h3>
+              <p className={styles.stepBody}>
+                Follow step-by-step measurements and cooking times, and heart
+                your go-to dishes for offline access anytime.
+              </p>
+            </li>
+          </ol>
+
+          <div className={styles.faqBlock} aria-labelledby="faq-heading">
+            <h2 id="faq-heading" className={styles.sectionTitle}>
+              Frequently Asked Questions
+            </h2>
+            <div className={styles.faqList}>
+              <details className={styles.faqItem}>
+                <summary className={styles.faqQuestion}>
+                  What is Ulamify?
+                </summary>
+                <p className={styles.faqAnswer}>
+                  Ulamify is a free AI-powered Filipino recipe discovery app
+                  that helps you decide what ulam to cook based on the
+                  ingredients already in your kitchen, featuring over 1,885
+                  authentic Filipino dishes.
+                </p>
+              </details>
+              <details className={styles.faqItem}>
+                <summary className={styles.faqQuestion}>
+                  How does the AI ingredient matcher work?
+                </summary>
+                <p className={styles.faqAnswer}>
+                  Enter up to 10 ingredients from your fridge or pantry—such as
+                  chicken, pork, garlic, soy sauce, or coconut milk—and Ulamify
+                  ranks matching Filipino recipes and streams personalized
+                  recommendations with missing-ingredient notes.
+                </p>
+              </details>
+              <details className={styles.faqItem}>
+                <summary className={styles.faqQuestion}>
+                  Is Ulamify free and does it require an account?
+                </summary>
+                <p className={styles.faqAnswer}>
+                  Yes, Ulamify is completely free to use with no sign-up or
+                  account required. Your saved favorite recipes and theme
+                  preferences are stored locally on your device.
+                </p>
+              </details>
+              <details className={styles.faqItem}>
+                <summary className={styles.faqQuestion}>
+                  Can I use Ulamify on Android?
+                </summary>
+                <p className={styles.faqAnswer}>
+                  Yes. Ulamify works on both desktop and mobile web browsers and
+                  is also packaged as an Android app with offline browsing and
+                  saved favorites.
+                </p>
+              </details>
+            </div>
+          </div>
         </div>
       </section>
 

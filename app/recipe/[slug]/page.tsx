@@ -1,6 +1,10 @@
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getRecipeById, getAllRecipes } from "@/lib/recipes";
+import {
+  getRecipeById,
+  getAllRecipes,
+  FEATURED_RECIPE_ID_SET,
+} from "@/lib/recipes";
 import { parseDurationToIso8601 } from "@/lib/utils";
 import { FavoriteButton } from "@/components/FavoriteButton";
 import styles from "@/components/RecipeDrawer.module.css";
@@ -40,9 +44,12 @@ export async function generateMetadata({
   const details = metaParts.length > 0 ? ` ${metaParts.join(" and ")}.` : "";
   const description = `Learn how to cook ${recipe.name}.${details} Authentic Filipino cuisine on Ulamify.`;
 
+  const isFeatured = FEATURED_RECIPE_ID_SET.has(recipe.id);
+
   return {
     title: `${recipe.name} Recipe - Ulamify`,
     description,
+    ...(isFeatured ? {} : { robots: { index: false, follow: true } }),
     alternates: {
       canonical: `/recipe/${recipe.id}`,
     },

@@ -1,36 +1,31 @@
-import { MetadataRoute } from 'next'
-import { getAllRecipes } from '@/lib/recipes'
+import { MetadataRoute } from "next";
+import { getFeaturedRecipes } from "@/lib/recipes";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const recipes = getAllRecipes();
-  
-  const recipeUrls: MetadataRoute.Sitemap = recipes.map((recipe) => ({
+  const featured = getFeaturedRecipes();
+
+  const recipeUrls: MetadataRoute.Sitemap = featured.map((recipe) => ({
     url: `https://ulamify.vercel.app/recipe/${recipe.id}`,
     lastModified: new Date(),
-    changeFrequency: 'monthly',
-    priority: 0.6,
+    changeFrequency: "monthly",
+    priority: 0.8,
   }));
 
   return [
     {
-      url: 'https://ulamify.vercel.app',
+      url: "https://ulamify.vercel.app",
       lastModified: new Date(),
-      changeFrequency: 'daily',
+      changeFrequency: "daily",
       priority: 1,
     },
+    ...recipeUrls,
     {
-      url: 'https://ulamify.vercel.app/favorites',
+      url: "https://ulamify.vercel.app/privacy",
       lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: 'https://ulamify.vercel.app/privacy',
-      lastModified: new Date(),
-      changeFrequency: 'yearly',
+      changeFrequency: "yearly",
       priority: 0.3,
     },
-    ...recipeUrls
-  ]
+  ];
 }
-export const dynamic = 'force-static';
+
+export const dynamic = "force-static";

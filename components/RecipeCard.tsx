@@ -132,8 +132,6 @@ export function RecipeCard({
         variant === "hero" ? styles.heroCard : ""
       }`}
       aria-label={recipe.name}
-      itemScope
-      itemType="https://schema.org/Recipe"
     >
       {/* Color accent strip derived from recipe id for visual variety */}
       <div className={styles.accentStrip} aria-hidden="true" />
@@ -150,7 +148,6 @@ export function RecipeCard({
                   onSelect(recipe);
                 }
               }}
-              itemProp="name"
             >
               {recipe.name}
             </Link>
@@ -172,7 +169,6 @@ export function RecipeCard({
                 <span
                   key={`visible-${ing}-${idx}`}
                   className="tag"
-                  itemProp="recipeIngredient"
                 >
                   {ing}
                 </span>

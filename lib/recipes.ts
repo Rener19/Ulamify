@@ -10,6 +10,46 @@ import { fisherYatesShuffle } from "./utils";
 
 let _cachedRecipes: Recipe[] | null = null;
 
+export const FEATURED_RECIPE_IDS = [
+  "pork-adobo",
+  "chicken-adobo",
+  "pork-sinigang-sa-kamias",
+  "pork-menudo",
+  "kare-kare-tripas",
+  "lechon-kawali",
+  "pinoy-pork-sisig",
+  "bistek-tagalog-recipe",
+  "tinolang-manok",
+  "bicol-express",
+  "beef-caldereta",
+  "pork-mechado-recipe",
+  "chicken-afritada",
+  "dinuguan",
+  "pinakbet",
+  "laing",
+  "ginisang-monggo",
+  "pancit-canton-recipe",
+  "lumpiang-shanghai",
+  "arroz-caldo",
+  "bulalo",
+  "nilagang-baka",
+  "chicken-inasal",
+  "homemade-pork-tocino",
+  "tortang-talong",
+] as const;
+
+export const FEATURED_RECIPE_ID_SET = new Set<string>(FEATURED_RECIPE_IDS);
+
+/**
+ * Returns the curated signature Filipino recipes in deterministic order.
+ */
+export function getFeaturedRecipes(): Recipe[] {
+  const byId = new Map(getAllRecipes().map((r) => [r.id, r]));
+  return FEATURED_RECIPE_IDS.map((id) => byId.get(id)).filter(
+    (r): r is Recipe => Boolean(r)
+  );
+}
+
 /**
  * Loads the recipes from public/recipes.json (cached after first load).
  * This must only be called server-side (in Server Components or API routes).
