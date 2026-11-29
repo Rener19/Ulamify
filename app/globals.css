@@ -5,8 +5,6 @@
   Typography: Playfair Display (display) + Plus Jakarta Sans (body)
 */
 
-@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
-
 /* ============================================================
    CSS Custom Properties — Design Tokens
    ============================================================ */
@@ -46,8 +44,8 @@
   --shadow-xl:  0 16px 56px oklch(18% 0.02 var(--hue-primary) / 0.18);
 
   /* Typography Scale */
-  --font-display: "Playfair Display", Georgia, serif;
-  --font-body:    "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-display: var(--font-display-loaded), Georgia, serif;
+  --font-body:    var(--font-body-loaded), system-ui, sans-serif;
 
   --text-xs:   clamp(0.7rem,  0.65rem + 0.25vw, 0.8rem);
   --text-sm:   clamp(0.8rem,  0.75rem + 0.3vw,  0.9rem);
@@ -123,34 +121,26 @@
 }
 
 /* ============================================================
-   Theme Transition — smooth color changes
-   All color-bearing properties transition on theme toggle
+   Theme Transition — scoped to toggle window only
    ============================================================ */
 
-*,
-*::before,
-*::after {
+html.theme-transitioning *,
+html.theme-transitioning *::before,
+html.theme-transitioning *::after {
   transition:
     background-color var(--transition-theme),
     border-color var(--transition-theme),
     color var(--transition-theme),
     box-shadow var(--transition-theme),
     fill var(--transition-theme),
-    stroke var(--transition-theme);
+    stroke var(--transition-theme) !important;
 }
 
-/* Disable theme transitions for specific interactive elements 
-   where we want instant feedback, not sluggish delays */
 button,
 a,
 input,
 [role="button"] {
   transition:
-    background-color var(--transition-theme),
-    border-color var(--transition-theme),
-    color var(--transition-theme),
-    box-shadow var(--transition-theme),
-    /* Plus fast interaction transitions */
     transform var(--transition-fast),
     opacity var(--transition-fast);
 }

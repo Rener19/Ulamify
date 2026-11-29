@@ -6,6 +6,7 @@
 import path from "path";
 import fs from "fs";
 import type { Recipe } from "./types";
+import { fisherYatesShuffle } from "./utils";
 
 let _cachedRecipes: Recipe[] | null = null;
 
@@ -57,8 +58,7 @@ export function getDailyRecipe(): Recipe {
  */
 export function getRandomRecipes(n = 8, excludeIds: string[] = []): Recipe[] {
   const recipes = getAllRecipes().filter((r) => !excludeIds.includes(r.id));
-  const shuffled = [...recipes].sort(() => Math.random() - 0.5);
-  return shuffled.slice(0, n);
+  return fisherYatesShuffle(recipes).slice(0, n);
 }
 
 /**

@@ -12,6 +12,11 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Native Android artifacts and standalone helper scripts:
+    "android/**",
+    "scripts/**",
+    "capture.js",
+    "test-stream.js",
   ]),
 ]);
 

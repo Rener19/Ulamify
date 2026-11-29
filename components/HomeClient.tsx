@@ -17,7 +17,9 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
   const [aiResults, setAiResults] = useState<AiRecipe[] | null>(null);
   const [aiLoading, setAiLoading] = useState(false);
   const [aiError, setAiError] = useState<string | null>(null);
-  const [selectedRecipe, setSelectedRecipe] = useState<Recipe | AiRecipe | null>(null);
+  const [selectedRecipe, setSelectedRecipe] = useState<Recipe | AiRecipe | null>(
+    null
+  );
 
   // Browse section state
   const [allRecipes, setAllRecipes] = useState<Recipe[] | null>(null);
@@ -26,27 +28,47 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
   const [page, setPage] = useState(0);
   const [seed, setSeed] = useState(0);
   const browseRef = useRef<HTMLDivElement>(null);
+  const abortControllerRef = useRef<AbortController | null>(null);
 
   useEffect(() => {
-    // Generate a random seed on client mount for deterministic shuffling
-    setSeed(Math.floor(Math.random() * 1000000));
+    let cancelled = false;
+
+    // Restore AI results and URL ?q= query asynchronously to avoid sync setState in effect
+    Promise.resolve().then(() => {
+      if (cancelled) return;
+      const qParam = new URLSearchParams(window.location.search).get("q");
+      if (qParam) {
+        setSearchQuery(qParam);
+      }
+
+      try {
+        const stored = sessionStorage.getItem("ulamify_ai_results");
+        if (stored) {
+          setAiResults(JSON.parse(stored));
+        }
+      } catch (err) {
+        console.error("Failed to restore AI results", err);
+      }
+    });
 
     // Fetch all recipes for fast client-side searching
     fetch("/recipes.json")
       .then((r) => r.json())
-      .then((data) => {
+      .then((data: Recipe[]) => {
+        if (cancelled) return;
+        setSeed(Math.floor(Math.random() * 1000000));
         setAllRecipes(data);
 
-        // Dynamically calculate the real daily recipe on the client. 
+        // Dynamically calculate the real daily recipe on the client.
         // This prevents the Android app from being permanently stuck on the build-date's recipe.
-        const phtDateStr = new Intl.DateTimeFormat('en-US', {
-          timeZone: 'Asia/Manila',
-          year: 'numeric',
-          month: 'numeric',
-          day: 'numeric'
+        const phtDateStr = new Intl.DateTimeFormat("en-US", {
+          timeZone: "Asia/Manila",
+          year: "numeric",
+          month: "numeric",
+          day: "numeric",
         }).format(new Date());
 
-        const [month, day, year] = phtDateStr.split('/').map(Number);
+        const [month, day, year] = phtDateStr.split("/").map(Number);
         const dateInt = year * 10000 + month * 100 + day;
         const dayIndex = dateInt % data.length;
 
@@ -54,21 +76,20 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
       })
       .catch(console.error);
 
-    // Restore AI results from sessionStorage if available
-    try {
-      const stored = sessionStorage.getItem("ulamify_ai_results");
-      if (stored) {
-        setAiResults(JSON.parse(stored));
-      }
-    } catch (e) {
-      console.error("Failed to restore AI results", e);
-    }
+    return () => {
+      cancelled = true;
+      abortControllerRef.current?.abort();
+    };
   }, []);
 
   // Save AI results to sessionStorage whenever they change
   useEffect(() => {
     if (aiResults !== null) {
-      sessionStorage.setItem("ulamify_ai_results", JSON.stringify(aiResults));
+      try {
+        sessionStorage.setItem("ulamify_ai_results", JSON.stringify(aiResults));
+      } catch {
+        // Ignore quota errors
+      }
     }
   }, [aiResults]);
 
@@ -76,15 +97,16 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
     if (!allRecipes) return initialRecipes;
 
     if (searchQuery.trim()) {
-      const q = searchQuery.toLowerCase();
-      return allRecipes.filter((r) =>
-        r.name.toLowerCase().includes(q) ||
-        r.ingredientNames.some(i => i.toLowerCase().includes(q))
+      const q = searchQuery.trim().toLowerCase();
+      return allRecipes.filter(
+        (r) =>
+          r.name.toLowerCase().includes(q) ||
+          r.ingredientNames.some((i) => i.toLowerCase().includes(q))
       );
     }
 
     const shuffled = seededShuffle(allRecipes, seed);
-    return shuffled.filter(r => r.id !== actualDailyRecipe.id);
+    return shuffled.filter((r) => r.id !== actualDailyRecipe.id);
   }, [allRecipes, initialRecipes, searchQuery, seed, actualDailyRecipe.id]);
 
   const browseRecipes = useMemo(() => {
@@ -92,18 +114,27 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
   }, [filteredRecipes, page]);
 
   async function handleSearch(ingredients: string[]) {
+    abortControllerRef.current?.abort();
+    const controller = new AbortController();
+    abortControllerRef.current = controller;
+
     setAiLoading(true);
     setAiError(null);
     setAiResults(null);
 
     try {
-      const isCapacitor = typeof window !== "undefined" && (window as any).Capacitor !== undefined;
-      const apiUrl = isCapacitor ? "https://ulamify.vercel.app/api/suggest" : "/api/suggest";
+      const isCapacitor =
+        typeof window !== "undefined" &&
+        (window as Window & { Capacitor?: unknown }).Capacitor !== undefined;
+      const apiUrl = isCapacitor
+        ? "https://ulamify.vercel.app/api/suggest"
+        : "/api/suggest";
 
       const res = await fetch(apiUrl, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ ingredients }),
+        signal: controller.signal,
       });
 
       if (!res.ok) {
@@ -120,7 +151,9 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
       // Initialize empty array so the results section appears immediately
       setAiResults([]);
       setTimeout(() => {
-        document.getElementById("ai-results")?.scrollIntoView({ behavior: "smooth" });
+        document
+          .getElementById("ai-results")
+          ?.scrollIntoView({ behavior: "smooth" });
       }, 100);
 
       while (true) {
@@ -129,7 +162,7 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
 
         buffer += decoder.decode(value, { stream: true });
 
-        // The server now sends full AiRecipe objects perfectly formatted as JSONL (one per line)
+        // The server sends full AiRecipe objects formatted as JSONL (one per line)
         const lines = buffer.split("\n");
         buffer = lines.pop() || "";
 
@@ -140,7 +173,7 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
             try {
               const recipe: AiRecipe = JSON.parse(trimmed);
               newResults.push(recipe);
-            } catch (e) {
+            } catch {
               // Ignore partial/malformed lines
             }
           }
@@ -148,11 +181,10 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
 
         if (newResults.length > 0) {
           setAiResults((prev) => {
-            // Merge newly arrived recipes with the ones we already have, avoiding duplicates by ID
             const existing = prev || [];
             const merged = [...existing];
             for (const r of newResults) {
-              if (!merged.some(m => m.id === r.id)) {
+              if (!merged.some((m) => m.id === r.id)) {
                 merged.push(r);
               }
             }
@@ -161,11 +193,45 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
         }
       }
 
+      if (buffer.trim().startsWith("{")) {
+        try {
+          const recipe: AiRecipe = JSON.parse(buffer.trim());
+          setAiResults((prev) => {
+            const existing = prev || [];
+            if (existing.some((m) => m.id === recipe.id)) return existing;
+            return [...existing, recipe];
+          });
+        } catch {
+          // Ignore trailing malformed line
+        }
+      }
     } catch (err) {
+      if ((err as Error).name === "AbortError") return;
       setAiError((err as Error).message);
     } finally {
-      setAiLoading(false);
+      if (abortControllerRef.current === controller) {
+        setAiLoading(false);
+      }
     }
+  }
+
+  function handleClearAiResults() {
+    abortControllerRef.current?.abort();
+    setAiLoading(false);
+    setAiResults(null);
+    setAiError(null);
+    try {
+      sessionStorage.removeItem("ulamify_ai_results");
+    } catch {
+      // Ignore storage errors
+    }
+  }
+
+  function scrollToBrowseTop() {
+    const y = browseRef.current
+      ? browseRef.current.getBoundingClientRect().top + window.scrollY - 80
+      : 0;
+    window.scrollTo({ top: y, behavior: "smooth" });
   }
 
   return (
@@ -175,12 +241,11 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
         <div className={`container ${styles.heroInner}`}>
           <div className={styles.heroText}>
             <h1 id="hero-heading" className={styles.heroTitle}>
-              Today's <em>Suggestion</em>
-
+              Today&apos;s <em>Suggestion</em>
             </h1>
             <p className={styles.heroSubtitle}>
-              Everyday Filipino recipe discovery — powered by AI.
-              Tell us what's in your kitchen and we'll find the perfect ulam.
+              Everyday Filipino recipe discovery — powered by AI. Tell us
+              what&apos;s in your kitchen and we&apos;ll find the perfect ulam.
             </p>
           </div>
 
@@ -191,14 +256,29 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
             role="button"
             tabIndex={0}
             aria-label={`View today's ulam: ${actualDailyRecipe.name}`}
-            onKeyDown={(e) => e.key === "Enter" && setSelectedRecipe(actualDailyRecipe)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                setSelectedRecipe(actualDailyRecipe);
+              }
+            }}
           >
-            <span className={styles.dailyBadge}>Today's Suggestion</span>
+            <span className={styles.dailyBadge}>Today&apos;s Suggestion</span>
             <h2 className={styles.dailyTitle}>{actualDailyRecipe.name}</h2>
             <div className={styles.dailyMeta}>
               {actualDailyRecipe.totalTime && (
                 <span className={styles.dailyMetaItem}>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
                     <circle cx="12" cy="12" r="10" />
                     <polyline points="12 6 12 12 16 14" />
                   </svg>
@@ -211,12 +291,17 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
             </div>
             <div className={styles.dailyIngredients}>
               {actualDailyRecipe.ingredientNames.slice(0, 4).map((ing) => (
-                <span key={ing} className="tag">{ing}</span>
+                <span key={ing} className="tag">
+                  {ing}
+                </span>
               ))}
             </div>
-            <button className={`btn btn-primary btn-sm ${styles.dailyCta}`}>
+            <span
+              className={`btn btn-primary btn-sm ${styles.dailyCta}`}
+              aria-hidden="true"
+            >
               View Recipe →
-            </button>
+            </span>
           </div>
         </div>
       </section>
@@ -226,11 +311,11 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
         <div className="container">
           <div className={styles.aiHeader}>
             <h2 id="ai-heading" className={styles.sectionTitle}>
-              What's in your ref?
+              What&apos;s in your ref?
             </h2>
             <p className={styles.sectionDesc}>
-              List your available ingredients and our AI will suggest the best Filipino
-              dishes you can cook right now.
+              List your available ingredients and our AI will suggest the best
+              Filipino dishes you can cook right now.
             </p>
           </div>
 
@@ -241,7 +326,17 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
             <div id="ai-results" className={styles.aiResults}>
               {aiError && (
                 <div className={styles.errorBox} role="alert">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
                     <circle cx="12" cy="12" r="10" />
                     <line x1="12" y1="8" x2="12" y2="12" />
                     <line x1="12" y1="16" x2="12.01" y2="16" />
@@ -255,8 +350,17 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
                   <div className={styles.aiResultsHeader}>
                     <h3 className={styles.aiResultsTitle}>
                       AI Suggestions
-                      <span className={styles.aiResultsBadge}>{aiResults.length} recipes</span>
+                      <span className={styles.aiResultsBadge}>
+                        {aiResults.length} recipes
+                      </span>
                     </h3>
+                    <button
+                      type="button"
+                      className="btn btn-ghost btn-sm"
+                      onClick={handleClearAiResults}
+                    >
+                      Clear results
+                    </button>
                   </div>
                   <div className={styles.aiGrid}>
                     {aiResults.map((recipe, i) => (
@@ -272,17 +376,25 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
                         />
                         {recipe.aiReason && (
                           <p className={styles.aiReason}>
-                            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <svg
+                              width="12"
+                              height="12"
+                              viewBox="0 0 24 24"
+                              fill="currentColor"
+                              aria-hidden="true"
+                            >
                               <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 15h-2v-2h2zm0-4h-2V7h2z" />
                             </svg>
                             {recipe.aiReason}
                           </p>
                         )}
-                        {recipe.missingIngredients && recipe.missingIngredients.length > 0 && (
-                          <p className={styles.aiMissing}>
-                            Also need: {recipe.missingIngredients.slice(0, 3).join(", ")}
-                          </p>
-                        )}
+                        {recipe.missingIngredients &&
+                          recipe.missingIngredients.length > 0 && (
+                            <p className={styles.aiMissing}>
+                              Also need:{" "}
+                              {recipe.missingIngredients.slice(0, 3).join(", ")}
+                            </p>
+                          )}
                       </div>
                     ))}
                   </div>
@@ -294,7 +406,10 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
       </section>
 
       {/* Browse section */}
-      <section className={`${styles.browseSection} section`} aria-labelledby="browse-heading">
+      <section
+        className={`${styles.browseSection} section`}
+        aria-labelledby="browse-heading"
+      >
         <div className="container">
           <div className={styles.browseHeader}>
             <div className={styles.browseTitleArea}>
@@ -302,14 +417,26 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
                 Browse Recipes
               </h2>
               <p className={styles.sectionDesc}>
-                Explore {allRecipes ? allRecipes.length : 1885}+ authentic Filipino dishes from our collection.
+                Explore {allRecipes ? allRecipes.length : 1885}+ authentic
+                Filipino dishes from our collection.
               </p>
             </div>
 
             {/* Search Bar */}
             <div className={styles.browseSearch}>
               <div className={styles.searchInputWrapper}>
-                <svg className={styles.searchIcon} width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <svg
+                  className={styles.searchIcon}
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
                   <circle cx="11" cy="11" r="8" />
                   <line x1="21" y1="21" x2="16.65" y2="16.65" />
                 </svg>
@@ -330,7 +457,9 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
 
           {browseRecipes.length === 0 && searchQuery.trim() && (
             <div className={styles.noResults}>
-              <p>No recipes found matching "{searchQuery}"</p>
+              <p>
+                No recipes found matching &ldquo;{searchQuery}&rdquo;
+              </p>
             </div>
           )}
 
@@ -354,20 +483,26 @@ export function HomeClient({ dailyRecipe, initialRecipes }: HomeClientProps) {
           {allRecipes && filteredRecipes.length > 16 && (
             <div className={styles.pagination}>
               <button
-                className={`btn ${styles.pageBtn}`}
+                type="button"
+                className={`btn btn-secondary ${styles.pageBtn}`}
                 disabled={page === 0}
-                onClick={() => setPage(p => Math.max(0, p - 1))}
+                onClick={() => {
+                  setPage((p) => Math.max(0, p - 1));
+                  scrollToBrowseTop();
+                }}
               >
                 ← Previous
               </button>
-              <span className={styles.pageInfo}>Page {page + 1} of {Math.ceil(filteredRecipes.length / 16)}</span>
+              <span className={styles.pageInfo}>
+                Page {page + 1} of {Math.ceil(filteredRecipes.length / 16)}
+              </span>
               <button
+                type="button"
                 className={`btn btn-primary ${styles.pageBtn}`}
                 disabled={page >= Math.floor((filteredRecipes.length - 1) / 16)}
                 onClick={() => {
-                  setPage(p => p + 1);
-                  const y = browseRef.current ? browseRef.current.getBoundingClientRect().top + window.scrollY - 80 : 0;
-                  window.scrollTo({ top: y, behavior: 'smooth' });
+                  setPage((p) => p + 1);
+                  scrollToBrowseTop();
                 }}
               >
                 Next Page →

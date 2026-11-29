@@ -70,8 +70,8 @@ async function main() {
     fs.mkdirSync(outputDir, { recursive: true });
   }
 
-  // Write JSON file
-  fs.writeFileSync(OUTPUT_PATH, JSON.stringify(allRecipes, null, 2), "utf-8");
+  // Write compact JSON file
+  fs.writeFileSync(OUTPUT_PATH, JSON.stringify(allRecipes), "utf-8");
 
   console.log(`\n✅ Done! Saved ${allRecipes.length} recipes to ${OUTPUT_PATH}`);
 }

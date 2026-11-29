@@ -19,7 +19,7 @@ const fs = require('fs');
 
   // Force Light Mode
   await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
-  await page.evaluate(() => localStorage.setItem('theme', 'light'));
+  await page.evaluate(() => localStorage.setItem('ulamify_theme', 'light'));
   await page.reload({ waitUntil: 'networkidle2' });
 
   // Hide scrollbar and Next.js dev indicator
@@ -32,12 +32,12 @@ const fs = require('fs');
     // Screen 1: Top
     await page.evaluate(() => window.scrollTo(0, 0));
     await new Promise(r => setTimeout(r, 1000));
-    await page.screenshot({ path: `public/screenshots/${name}-1.png` });
+    await page.screenshot({ path: `store-assets/screenshots/${name}-1.png` });
 
     // Screen 2: Scrolled
     await page.evaluate(() => window.scrollTo(0, 600));
     await new Promise(r => setTimeout(r, 1000));
-    await page.screenshot({ path: `public/screenshots/${name}-2.png` });
+    await page.screenshot({ path: `store-assets/screenshots/${name}-2.png` });
 
     // Screen 3: AI Search
     console.log(`  -> Running AI Search for ${name}...`);
@@ -80,15 +80,15 @@ const fs = require('fs');
         window.scrollTo(0, 500); // Fallback if ID is missing
       }
     });
-    await page.screenshot({ path: `public/screenshots/${name}-3.png` });
+    await page.screenshot({ path: `store-assets/screenshots/${name}-3.png` });
 
     // Reload the page to reset state for the next device
     await page.reload({ waitUntil: 'networkidle2' });
     await page.addStyleTag({ content: 'body { overflow: hidden !important; } ::-webkit-scrollbar { display: none; } nextjs-portal { display: none !important; } #nextjs-toast { display: none !important; } [data-nextjs-toast] { display: none !important; }' });
   };
 
-  if (!fs.existsSync('public/screenshots')) {
-    fs.mkdirSync('public/screenshots');
+  if (!fs.existsSync('store-assets/screenshots')) {
+    fs.mkdirSync('store-assets/screenshots', { recursive: true });
   }
 
   const delay = ms => new Promise(res => setTimeout(res, ms));
@@ -103,6 +103,6 @@ const fs = require('fs');
   
   await captureDevice('tablet-10inch', 800, 1280);
 
-  console.log('All screenshots captured successfully in public/screenshots/!');
+  console.log('All screenshots captured successfully in store-assets/screenshots/!');
   await browser.close();
 })();
