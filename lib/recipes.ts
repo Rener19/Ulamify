@@ -7,38 +7,11 @@ import path from "path";
 import fs from "fs";
 import type { Recipe } from "./types";
 import { fisherYatesShuffle } from "./utils";
+import { FEATURED_RECIPE_IDS, FEATURED_RECIPE_ID_SET } from "./featured";
+
+export { FEATURED_RECIPE_IDS, FEATURED_RECIPE_ID_SET };
 
 let _cachedRecipes: Recipe[] | null = null;
-
-export const FEATURED_RECIPE_IDS = [
-  "pork-adobo",
-  "chicken-adobo",
-  "pork-sinigang-sa-kamias",
-  "pork-menudo",
-  "kare-kare-tripas",
-  "lechon-kawali",
-  "pinoy-pork-sisig",
-  "bistek-tagalog-recipe",
-  "tinolang-manok",
-  "bicol-express",
-  "beef-caldereta",
-  "pork-mechado-recipe",
-  "chicken-afritada",
-  "dinuguan",
-  "pinakbet",
-  "laing",
-  "ginisang-monggo",
-  "pancit-canton-recipe",
-  "lumpiang-shanghai",
-  "arroz-caldo",
-  "bulalo",
-  "nilagang-baka",
-  "chicken-inasal",
-  "homemade-pork-tocino",
-  "tortang-talong",
-] as const;
-
-export const FEATURED_RECIPE_ID_SET = new Set<string>(FEATURED_RECIPE_IDS);
 
 /**
  * Returns the curated signature Filipino recipes in deterministic order.

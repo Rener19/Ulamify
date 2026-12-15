@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import {
   getRecipeById,
-  getAllRecipes,
+  getFeaturedRecipes,
   FEATURED_RECIPE_ID_SET,
 } from "@/lib/recipes";
 import { parseDurationToIso8601 } from "@/lib/utils";
@@ -16,20 +16,24 @@ interface RecipePageProps {
   }>;
 }
 
-// Generate static parameters for all 1,885 recipes at build time
+// Return 404 for non-featured recipe slugs so Google drops old scraped URLs quickly
+export const dynamicParams = false;
+
+// Generate static parameters only for the 25 curated flagship recipes
 export async function generateStaticParams() {
-  const recipes = getAllRecipes();
-  return recipes.map((recipe) => ({
+  return getFeaturedRecipes().map((recipe) => ({
     slug: recipe.id,
   }));
 }
 
-// Generate dynamic SEO metadata for each recipe
+// Generate dynamic SEO metadata for each curated recipe
 export async function generateMetadata({
   params,
 }: RecipePageProps): Promise<Metadata> {
   const { slug } = await params;
-  const recipe = getRecipeById(slug);
+  const recipe = FEATURED_RECIPE_ID_SET.has(slug)
+    ? getRecipeById(slug)
+    : undefined;
 
   if (!recipe) {
     return {
@@ -44,12 +48,9 @@ export async function generateMetadata({
   const details = metaParts.length > 0 ? ` ${metaParts.join(" and ")}.` : "";
   const description = `Learn how to cook ${recipe.name}.${details} Authentic Filipino cuisine on Ulamify.`;
 
-  const isFeatured = FEATURED_RECIPE_ID_SET.has(recipe.id);
-
   return {
     title: `${recipe.name} Recipe - Ulamify`,
     description,
-    ...(isFeatured ? {} : { robots: { index: false, follow: true } }),
     alternates: {
       canonical: `/recipe/${recipe.id}`,
     },
@@ -71,7 +72,9 @@ export async function generateMetadata({
 
 export default async function RecipePage({ params }: RecipePageProps) {
   const { slug } = await params;
-  const recipe = getRecipeById(slug);
+  const recipe = FEATURED_RECIPE_ID_SET.has(slug)
+    ? getRecipeById(slug)
+    : undefined;
 
   if (!recipe) {
     notFound();

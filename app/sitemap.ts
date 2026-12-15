@@ -13,7 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     {
-      url: "https://ulamify.vercel.app",
+      url: "https://ulamify.vercel.app/",
       lastModified: new Date(),
       changeFrequency: "daily",
       priority: 1,

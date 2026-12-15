@@ -37,7 +37,7 @@ export default function HomePage() {
     name: "Ulamify",
     applicationCategory: "LifestyleApplication",
     operatingSystem: "Web, Android",
-    url: "https://ulamify.vercel.app",
+    url: "https://ulamify.vercel.app/",
     image: "https://ulamify.vercel.app/feature-graphic-1024.png",
     description:
       "AI-powered Filipino recipe discovery app that matches ingredients in your kitchen to 1,885+ authentic Filipino dishes.",

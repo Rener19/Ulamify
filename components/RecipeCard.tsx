@@ -3,6 +3,7 @@
 import { useState, useRef, useEffect, useMemo } from "react";
 import Link from "next/link";
 import { FavoriteButton } from "@/components/FavoriteButton";
+import { FEATURED_RECIPE_ID_SET } from "@/lib/featured";
 import styles from "./RecipeCard.module.css";
 import type { Recipe } from "@/lib/types";
 
@@ -139,18 +140,28 @@ export function RecipeCard({
       <div className={styles.body}>
         <header className={styles.header}>
           <h3 className={styles.title}>
-            <Link
-              href={`/recipe/${recipe.id}`}
-              className={styles.cardAction}
-              onClick={(e) => {
-                if (onSelect) {
-                  e.preventDefault();
-                  onSelect(recipe);
-                }
-              }}
-            >
-              {recipe.name}
-            </Link>
+            {FEATURED_RECIPE_ID_SET.has(recipe.id) ? (
+              <Link
+                href={`/recipe/${recipe.id}`}
+                className={styles.cardAction}
+                onClick={(e) => {
+                  if (onSelect) {
+                    e.preventDefault();
+                    onSelect(recipe);
+                  }
+                }}
+              >
+                {recipe.name}
+              </Link>
+            ) : (
+              <button
+                type="button"
+                className={styles.cardAction}
+                onClick={() => onSelect?.(recipe)}
+              >
+                {recipe.name}
+              </button>
+            )}
           </h3>
           <FavoriteButton
             id={`fav-btn-${recipe.id}`}
